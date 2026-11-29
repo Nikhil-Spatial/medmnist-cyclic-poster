@@ -121,7 +121,7 @@ class MedMNISTSplit(Dataset):
     def __init__(self, data_path, flag, size, split, limit=0):
         npz = Path(data_path) / (f'{flag}.npz' if size == 28 else f'{flag}_{size}.npz')
         if not npz.exists():
-            raise FileNotFoundError(f'{npz} (download it with the medmnist package, size={size})')
+            raise FileNotFoundError(f'{npz} (run medmnistplus/setup.sh {flag}:{size})')
         self.spec = _array_spec(npz, f'{split}_images.npy', Path(data_path) / 'npy' / npz.stem)
         with np.load(npz) as archive:
             self.labels = archive[f'{split}_labels'].astype(np.int64)

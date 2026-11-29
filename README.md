@@ -2,13 +2,13 @@
 
 **CSE 507 course project, Arizona State University**
 
-We train one ViT-B/16 on the MedMNIST v2 benchmark with Ark-style cyclic training: 12 2D datasets, 6 3D datasets, and all 18 together. A single-dataset ablation then separates the effect of the **training recipe** from **cross-dataset synergy**.
+I train one ViT-B/16 on the MedMNIST v2 benchmark with Ark-style cyclic training: 12 2D datasets, 6 3D datasets, and all 18 together. A single-dataset ablation then separates the effect of the **training recipe** from **cross-dataset synergy**.
 
 **Finding:** the gain of cyclic training comes from the recipe (augmentation, long training, an EMA teacher with a consistency loss), not from the datasets helping each other. Training each dataset alone with that recipe beats every multi-dataset setup, in both 2D and 3D.
 
 ## Poster
 
-[`poster.pptx`](poster.pptx) is 36 × 24 in. **Print it at 200% for a 72 × 48 in poster.** Every shape is named in PowerPoint's Selection Pane, for example `Result 1 table`.
+[`poster.pptx`](poster.pptx) is 36 × 24 in. 
 
 ## Results
 

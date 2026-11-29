@@ -1,0 +1,210 @@
+JOB 2461879 node=sg025 gpu=NVIDIA A100-SXM4-80GB start=Thu Nov 26 14:51:50 MST 2026
+CYCLIC RUN exp=ablation2d_pneumoniamnist seed=252139603 cycles=100 datasets=pneumoniamnist
+	output=/scratch/nugra/medmnistplus_runs/cyclic/ablation2d_pneumoniamnist_seed252139603
+	args={'data_path': '/scratch/nugra/medmnistplus_data', 'output_path': '/scratch/nugra/medmnistplus_runs/cyclic', 'dim': '2d', 'exp': 'ablation2d_pneumoniamnist', 'datasets': ['pneumoniamnist'], 'seed': 252139603, 'size': 224, 'size3d': 28, 'patch3d': 4, 'cycles': 100, 'warmup_cycles': 5, 'lr': 0.0001, 'warmup_lr': 1e-06, 'min_lr': 1e-06, 'weight_decay': 0.01, 'momentum_teacher': 0.9, 'projector_features': 1376, 'clip_grad': None, 'batch_size': 64, 'batch_size_eval': 256, 'workers': 8, 'device': 'cuda', 'amp': True, 'limit': 0, 'print_freq': 200, 'stop_after': 0, 'no_pretrained': False, 'smoke': False}
+	pneumoniamnist  binary-class               classes  2 train/val/test 4708/524/624
+	cycle 1/100 pneumoniamnist head=0 lr=1.00e-06 m=0.90000 w_cons=0.000 [74/74] loss 0.3086 cls 0.3086 cons 0.30387 | 582 img/s
+CYCLE 1 val AUC teacher pneumonia=0.5951 | mean teacher 0.5951 student 0.9771 | best 0.5951 @ 1 | 10s
+	cycle 2/100 pneumoniamnist head=0 lr=2.58e-05 m=0.90002 w_cons=0.000 [74/74] loss 0.1284 cls 0.1283 cons 0.73999 | 703 img/s
+CYCLE 2 val AUC teacher pneumonia=0.8905 | mean teacher 0.8905 student 0.9965 | best 0.8905 @ 2 | 8s
+	cycle 3/100 pneumoniamnist head=0 lr=5.05e-05 m=0.90010 w_cons=0.000 [74/74] loss 0.0979 cls 0.0976 cons 0.69779 | 689 img/s
+CYCLE 3 val AUC teacher pneumonia=0.9746 | mean teacher 0.9746 student 0.9968 | best 0.9746 @ 3 | 8s
+	cycle 4/100 pneumoniamnist head=0 lr=7.52e-05 m=0.90022 w_cons=0.001 [74/74] loss 0.0776 cls 0.0771 cons 0.55523 | 700 img/s
+CYCLE 4 val AUC teacher pneumonia=0.9899 | mean teacher 0.9899 student 0.9955 | best 0.9899 @ 4 | 8s
+	cycle 5/100 pneumoniamnist head=0 lr=1.00e-04 m=0.90039 w_cons=0.002 [74/74] loss 0.1034 cls 0.1027 cons 0.49643 | 688 img/s
+CYCLE 5 val AUC teacher pneumonia=0.9938 | mean teacher 0.9938 student 0.9947 | best 0.9938 @ 5 | 8s
+	cycle 6/100 pneumoniamnist head=0 lr=1.00e-04 m=0.90062 w_cons=0.003 [74/74] loss 0.0663 cls 0.0652 cons 0.42660 | 695 img/s
+CYCLE 6 val AUC teacher pneumonia=0.9958 | mean teacher 0.9958 student 0.9966 | best 0.9958 @ 6 | 8s
+	cycle 7/100 pneumoniamnist head=0 lr=9.99e-05 m=0.90089 w_cons=0.004 [74/74] loss 0.0595 cls 0.0585 cons 0.28696 | 702 img/s
+CYCLE 7 val AUC teacher pneumonia=0.9969 | mean teacher 0.9969 student 0.9974 | best 0.9969 @ 7 | 8s
+	cycle 8/100 pneumoniamnist head=0 lr=9.98e-05 m=0.90120 w_cons=0.006 [74/74] loss 0.0454 cls 0.0444 cons 0.20874 | 709 img/s
+CYCLE 8 val AUC teacher pneumonia=0.9975 | mean teacher 0.9975 student 0.9981 | best 0.9975 @ 8 | 8s
+	cycle 9/100 pneumoniamnist head=0 lr=9.96e-05 m=0.90157 w_cons=0.008 [74/74] loss 0.0402 cls 0.0392 cons 0.16464 | 704 img/s
+CYCLE 9 val AUC teacher pneumonia=0.9976 | mean teacher 0.9976 student 0.9968 | best 0.9976 @ 9 | 8s
+	cycle 10/100 pneumoniamnist head=0 lr=9.93e-05 m=0.90199 w_cons=0.010 [74/74] loss 0.0575 cls 0.0568 cons 0.13156 | 678 img/s
+CYCLE 10 val AUC teacher pneumonia=0.9977 | mean teacher 0.9977 student 0.9967 | best 0.9977 @ 10 | 8s
+	cycle 11/100 pneumoniamnist head=0 lr=9.90e-05 m=0.90245 w_cons=0.012 [74/74] loss 0.0383 cls 0.0372 cons 0.12672 | 706 img/s
+CYCLE 11 val AUC teacher pneumonia=0.9978 | mean teacher 0.9978 student 0.9968 | best 0.9978 @ 11 | 8s
+	cycle 12/100 pneumoniamnist head=0 lr=9.87e-05 m=0.90296 w_cons=0.015 [74/74] loss 0.0459 cls 0.0450 cons 0.10540 | 699 img/s
+CYCLE 12 val AUC teacher pneumonia=0.9979 | mean teacher 0.9979 student 0.9983 | best 0.9979 @ 12 | 8s
+	cycle 13/100 pneumoniamnist head=0 lr=9.83e-05 m=0.90351 w_cons=0.018 [74/74] loss 0.0385 cls 0.0375 cons 0.09407 | 696 img/s
+CYCLE 13 val AUC teacher pneumonia=0.9982 | mean teacher 0.9982 student 0.9990 | best 0.9982 @ 13 | 8s
+	cycle 14/100 pneumoniamnist head=0 lr=9.78e-05 m=0.90411 w_cons=0.021 [74/74] loss 0.0413 cls 0.0404 cons 0.08034 | 692 img/s
+CYCLE 14 val AUC teacher pneumonia=0.9980 | mean teacher 0.9980 student 0.9964 | best 0.9982 @ 13 | 8s
+	cycle 15/100 pneumoniamnist head=0 lr=9.73e-05 m=0.90476 w_cons=0.024 [74/74] loss 0.0317 cls 0.0308 cons 0.07089 | 689 img/s
+CYCLE 15 val AUC teacher pneumonia=0.9978 | mean teacher 0.9978 student 0.9970 | best 0.9982 @ 13 | 8s
+	cycle 16/100 pneumoniamnist head=0 lr=9.68e-05 m=0.90545 w_cons=0.027 [74/74] loss 0.0298 cls 0.0288 cons 0.06569 | 704 img/s
+CYCLE 16 val AUC teacher pneumonia=0.9977 | mean teacher 0.9977 student 0.9954 | best 0.9982 @ 13 | 8s
+	cycle 17/100 pneumoniamnist head=0 lr=9.62e-05 m=0.90618 w_cons=0.031 [74/74] loss 0.0392 cls 0.0385 cons 0.05869 | 703 img/s
+CYCLE 17 val AUC teacher pneumonia=0.9977 | mean teacher 0.9977 student 0.9980 | best 0.9982 @ 13 | 8s
+	cycle 18/100 pneumoniamnist head=0 lr=9.55e-05 m=0.90696 w_cons=0.035 [74/74] loss 0.0484 cls 0.0478 cons 0.06372 | 705 img/s
+CYCLE 18 val AUC teacher pneumonia=0.9977 | mean teacher 0.9977 student 0.9954 | best 0.9982 @ 13 | 8s
+	cycle 19/100 pneumoniamnist head=0 lr=9.48e-05 m=0.90778 w_cons=0.039 [74/74] loss 0.0412 cls 0.0406 cons 0.05635 | 698 img/s
+CYCLE 19 val AUC teacher pneumonia=0.9976 | mean teacher 0.9976 student 0.9974 | best 0.9982 @ 13 | 8s
+	cycle 20/100 pneumoniamnist head=0 lr=9.40e-05 m=0.90865 w_cons=0.043 [74/74] loss 0.0368 cls 0.0359 cons 0.05719 | 693 img/s
+CYCLE 20 val AUC teacher pneumonia=0.9977 | mean teacher 0.9977 student 0.9980 | best 0.9982 @ 13 | 8s
+	cycle 21/100 pneumoniamnist head=0 lr=9.32e-05 m=0.90955 w_cons=0.048 [74/74] loss 0.0330 cls 0.0323 cons 0.04631 | 702 img/s
+CYCLE 21 val AUC teacher pneumonia=0.9978 | mean teacher 0.9978 student 0.9971 | best 0.9982 @ 13 | 8s
+	cycle 22/100 pneumoniamnist head=0 lr=9.24e-05 m=0.91049 w_cons=0.052 [74/74] loss 0.0264 cls 0.0258 cons 0.03781 | 694 img/s
+CYCLE 22 val AUC teacher pneumonia=0.9979 | mean teacher 0.9979 student 0.9987 | best 0.9982 @ 13 | 8s
+	cycle 23/100 pneumoniamnist head=0 lr=9.15e-05 m=0.91147 w_cons=0.057 [74/74] loss 0.0198 cls 0.0187 cons 0.03901 | 705 img/s
+CYCLE 23 val AUC teacher pneumonia=0.9980 | mean teacher 0.9980 student 0.9977 | best 0.9982 @ 13 | 8s
+	cycle 24/100 pneumoniamnist head=0 lr=9.05e-05 m=0.91249 w_cons=0.062 [74/74] loss 0.0370 cls 0.0365 cons 0.04449 | 690 img/s
+CYCLE 24 val AUC teacher pneumonia=0.9981 | mean teacher 0.9981 student 0.9980 | best 0.9982 @ 13 | 8s
+	cycle 25/100 pneumoniamnist head=0 lr=8.96e-05 m=0.91355 w_cons=0.068 [74/74] loss 0.0288 cls 0.0281 cons 0.03855 | 705 img/s
+CYCLE 25 val AUC teacher pneumonia=0.9982 | mean teacher 0.9982 student 0.9982 | best 0.9982 @ 13 | 9s
+	cycle 26/100 pneumoniamnist head=0 lr=8.85e-05 m=0.91464 w_cons=0.073 [74/74] loss 0.0248 cls 0.0243 cons 0.03203 | 708 img/s
+CYCLE 26 val AUC teacher pneumonia=0.9982 | mean teacher 0.9982 student 0.9980 | best 0.9982 @ 13 | 8s
+	cycle 27/100 pneumoniamnist head=0 lr=8.75e-05 m=0.91577 w_cons=0.079 [74/74] loss 0.0236 cls 0.0230 cons 0.03105 | 688 img/s
+CYCLE 27 val AUC teacher pneumonia=0.9982 | mean teacher 0.9982 student 0.9966 | best 0.9982 @ 13 | 8s
+	cycle 28/100 pneumoniamnist head=0 lr=8.64e-05 m=0.91693 w_cons=0.085 [74/74] loss 0.0261 cls 0.0255 cons 0.03230 | 705 img/s
+CYCLE 28 val AUC teacher pneumonia=0.9980 | mean teacher 0.9980 student 0.9970 | best 0.9982 @ 13 | 8s
+	cycle 29/100 pneumoniamnist head=0 lr=8.52e-05 m=0.91813 w_cons=0.091 [74/74] loss 0.0364 cls 0.0364 cons 0.03591 | 696 img/s
+CYCLE 29 val AUC teacher pneumonia=0.9980 | mean teacher 0.9980 student 0.9976 | best 0.9982 @ 13 | 8s
+	cycle 30/100 pneumoniamnist head=0 lr=8.40e-05 m=0.91935 w_cons=0.097 [74/74] loss 0.0204 cls 0.0200 cons 0.02471 | 693 img/s
+CYCLE 30 val AUC teacher pneumonia=0.9979 | mean teacher 0.9979 student 0.9962 | best 0.9982 @ 13 | 8s
+	cycle 31/100 pneumoniamnist head=0 lr=8.28e-05 m=0.92061 w_cons=0.103 [74/74] loss 0.0179 cls 0.0172 cons 0.02392 | 708 img/s
+CYCLE 31 val AUC teacher pneumonia=0.9979 | mean teacher 0.9979 student 0.9964 | best 0.9982 @ 13 | 8s
+	cycle 32/100 pneumoniamnist head=0 lr=8.15e-05 m=0.92190 w_cons=0.109 [74/74] loss 0.0180 cls 0.0173 cons 0.02363 | 706 img/s
+CYCLE 32 val AUC teacher pneumonia=0.9979 | mean teacher 0.9979 student 0.9971 | best 0.9982 @ 13 | 8s
+	cycle 33/100 pneumoniamnist head=0 lr=8.03e-05 m=0.92321 w_cons=0.116 [74/74] loss 0.0244 cls 0.0243 cons 0.02548 | 707 img/s
+CYCLE 33 val AUC teacher pneumonia=0.9980 | mean teacher 0.9980 student 0.9976 | best 0.9982 @ 13 | 8s
+	cycle 34/100 pneumoniamnist head=0 lr=7.89e-05 m=0.92455 w_cons=0.123 [74/74] loss 0.0258 cls 0.0259 cons 0.02532 | 696 img/s
+CYCLE 34 val AUC teacher pneumonia=0.9979 | mean teacher 0.9979 student 0.9955 | best 0.9982 @ 13 | 8s
+	cycle 35/100 pneumoniamnist head=0 lr=7.76e-05 m=0.92591 w_cons=0.130 [74/74] loss 0.0193 cls 0.0187 cons 0.02326 | 703 img/s
+CYCLE 35 val AUC teacher pneumonia=0.9978 | mean teacher 0.9978 student 0.9968 | best 0.9982 @ 13 | 8s
+	cycle 36/100 pneumoniamnist head=0 lr=7.62e-05 m=0.92730 w_cons=0.137 [74/74] loss 0.0209 cls 0.0209 cons 0.02087 | 696 img/s
+CYCLE 36 val AUC teacher pneumonia=0.9978 | mean teacher 0.9978 student 0.9964 | best 0.9982 @ 13 | 8s
+	cycle 37/100 pneumoniamnist head=0 lr=7.48e-05 m=0.92871 w_cons=0.144 [74/74] loss 0.0125 cls 0.0112 cons 0.02045 | 704 img/s
+CYCLE 37 val AUC teacher pneumonia=0.9978 | mean teacher 0.9978 student 0.9969 | best 0.9982 @ 13 | 8s
+	cycle 38/100 pneumoniamnist head=0 lr=7.33e-05 m=0.93014 w_cons=0.151 [74/74] loss 0.0192 cls 0.0187 cons 0.02205 | 706 img/s
+CYCLE 38 val AUC teacher pneumonia=0.9977 | mean teacher 0.9977 student 0.9972 | best 0.9982 @ 13 | 8s
+	cycle 39/100 pneumoniamnist head=0 lr=7.19e-05 m=0.93159 w_cons=0.158 [74/74] loss 0.0177 cls 0.0174 cons 0.01961 | 693 img/s
+CYCLE 39 val AUC teacher pneumonia=0.9976 | mean teacher 0.9976 student 0.9971 | best 0.9982 @ 13 | 8s
+	cycle 40/100 pneumoniamnist head=0 lr=7.04e-05 m=0.93306 w_cons=0.165 [74/74] loss 0.0143 cls 0.0138 cons 0.01716 | 705 img/s
+CYCLE 40 val AUC teacher pneumonia=0.9975 | mean teacher 0.9975 student 0.9961 | best 0.9982 @ 13 | 8s
+	cycle 41/100 pneumoniamnist head=0 lr=6.89e-05 m=0.93455 w_cons=0.173 [74/74] loss 0.0180 cls 0.0177 cons 0.01914 | 708 img/s
+CYCLE 41 val AUC teacher pneumonia=0.9975 | mean teacher 0.9975 student 0.9964 | best 0.9982 @ 13 | 8s
+	cycle 42/100 pneumoniamnist head=0 lr=6.73e-05 m=0.93605 w_cons=0.180 [74/74] loss 0.0170 cls 0.0167 cons 0.01827 | 708 img/s
+CYCLE 42 val AUC teacher pneumonia=0.9975 | mean teacher 0.9975 student 0.9969 | best 0.9982 @ 13 | 8s
+	cycle 43/100 pneumoniamnist head=0 lr=6.58e-05 m=0.93757 w_cons=0.188 [74/74] loss 0.0131 cls 0.0124 cons 0.01636 | 697 img/s
+CYCLE 43 val AUC teacher pneumonia=0.9974 | mean teacher 0.9974 student 0.9948 | best 0.9982 @ 13 | 8s
+	cycle 44/100 pneumoniamnist head=0 lr=6.42e-05 m=0.93909 w_cons=0.195 [74/74] loss 0.0121 cls 0.0113 cons 0.01536 | 696 img/s
+CYCLE 44 val AUC teacher pneumonia=0.9974 | mean teacher 0.9974 student 0.9966 | best 0.9982 @ 13 | 8s
+	cycle 45/100 pneumoniamnist head=0 lr=6.27e-05 m=0.94063 w_cons=0.203 [74/74] loss 0.0091 cls 0.0079 cons 0.01364 | 698 img/s
+CYCLE 45 val AUC teacher pneumonia=0.9973 | mean teacher 0.9973 student 0.9972 | best 0.9982 @ 13 | 8s
+	cycle 46/100 pneumoniamnist head=0 lr=6.11e-05 m=0.94218 w_cons=0.211 [74/74] loss 0.0112 cls 0.0106 cons 0.01371 | 705 img/s
+CYCLE 46 val AUC teacher pneumonia=0.9973 | mean teacher 0.9973 student 0.9973 | best 0.9982 @ 13 | 8s
+	cycle 47/100 pneumoniamnist head=0 lr=5.95e-05 m=0.94373 w_cons=0.219 [74/74] loss 0.0199 cls 0.0207 cons 0.01713 | 709 img/s
+CYCLE 47 val AUC teacher pneumonia=0.9972 | mean teacher 0.9972 student 0.9963 | best 0.9982 @ 13 | 8s
+	cycle 48/100 pneumoniamnist head=0 lr=5.78e-05 m=0.94529 w_cons=0.226 [74/74] loss 0.0150 cls 0.0150 cons 0.01482 | 692 img/s
+CYCLE 48 val AUC teacher pneumonia=0.9970 | mean teacher 0.9970 student 0.9966 | best 0.9982 @ 13 | 9s
+	cycle 49/100 pneumoniamnist head=0 lr=5.62e-05 m=0.94686 w_cons=0.234 [74/74] loss 0.0094 cls 0.0082 cons 0.01323 | 709 img/s
+CYCLE 49 val AUC teacher pneumonia=0.9970 | mean teacher 0.9970 student 0.9966 | best 0.9982 @ 13 | 8s
+	cycle 50/100 pneumoniamnist head=0 lr=5.46e-05 m=0.94843 w_cons=0.242 [74/74] loss 0.0086 cls 0.0075 cons 0.01211 | 706 img/s
+CYCLE 50 val AUC teacher pneumonia=0.9970 | mean teacher 0.9970 student 0.9959 | best 0.9982 @ 13 | 8s
+	cycle 51/100 pneumoniamnist head=0 lr=5.30e-05 m=0.95000 w_cons=0.250 [74/74] loss 0.0092 cls 0.0083 cons 0.01176 | 693 img/s
+CYCLE 51 val AUC teacher pneumonia=0.9970 | mean teacher 0.9970 student 0.9975 | best 0.9982 @ 13 | 8s
+	cycle 52/100 pneumoniamnist head=0 lr=5.13e-05 m=0.95157 w_cons=0.258 [74/74] loss 0.0125 cls 0.0125 cons 0.01273 | 704 img/s
+CYCLE 52 val AUC teacher pneumonia=0.9971 | mean teacher 0.9971 student 0.9974 | best 0.9982 @ 13 | 8s
+	cycle 53/100 pneumoniamnist head=0 lr=4.97e-05 m=0.95314 w_cons=0.266 [74/74] loss 0.0119 cls 0.0114 cons 0.01329 | 688 img/s
+CYCLE 53 val AUC teacher pneumonia=0.9971 | mean teacher 0.9971 student 0.9959 | best 0.9982 @ 13 | 8s
+	cycle 54/100 pneumoniamnist head=0 lr=4.80e-05 m=0.95471 w_cons=0.274 [74/74] loss 0.0107 cls 0.0101 cons 0.01218 | 679 img/s
+CYCLE 54 val AUC teacher pneumonia=0.9970 | mean teacher 0.9970 student 0.9967 | best 0.9982 @ 13 | 8s
+	cycle 55/100 pneumoniamnist head=0 lr=4.64e-05 m=0.95627 w_cons=0.281 [74/74] loss 0.0091 cls 0.0083 cons 0.01093 | 696 img/s
+CYCLE 55 val AUC teacher pneumonia=0.9971 | mean teacher 0.9971 student 0.9966 | best 0.9982 @ 13 | 8s
+	cycle 56/100 pneumoniamnist head=0 lr=4.48e-05 m=0.95782 w_cons=0.289 [74/74] loss 0.0063 cls 0.0049 cons 0.00986 | 687 img/s
+CYCLE 56 val AUC teacher pneumonia=0.9972 | mean teacher 0.9972 student 0.9966 | best 0.9982 @ 13 | 8s
+	cycle 57/100 pneumoniamnist head=0 lr=4.32e-05 m=0.95937 w_cons=0.297 [74/74] loss 0.0053 cls 0.0036 cons 0.00917 | 698 img/s
+CYCLE 57 val AUC teacher pneumonia=0.9971 | mean teacher 0.9971 student 0.9964 | best 0.9982 @ 13 | 8s
+	cycle 58/100 pneumoniamnist head=0 lr=4.15e-05 m=0.96091 w_cons=0.305 [74/74] loss 0.0068 cls 0.0057 cons 0.00942 | 691 img/s
+CYCLE 58 val AUC teacher pneumonia=0.9970 | mean teacher 0.9970 student 0.9969 | best 0.9982 @ 13 | 8s
+	cycle 59/100 pneumoniamnist head=0 lr=3.99e-05 m=0.96243 w_cons=0.312 [74/74] loss 0.0068 cls 0.0059 cons 0.00872 | 688 img/s
+CYCLE 59 val AUC teacher pneumonia=0.9971 | mean teacher 0.9971 student 0.9957 | best 0.9982 @ 13 | 8s
+	cycle 60/100 pneumoniamnist head=0 lr=3.83e-05 m=0.96395 w_cons=0.320 [74/74] loss 0.0055 cls 0.0041 cons 0.00826 | 699 img/s
+CYCLE 60 val AUC teacher pneumonia=0.9971 | mean teacher 0.9971 student 0.9978 | best 0.9982 @ 13 | 8s
+	cycle 61/100 pneumoniamnist head=0 lr=3.68e-05 m=0.96545 w_cons=0.327 [74/74] loss 0.0041 cls 0.0025 cons 0.00749 | 690 img/s
+CYCLE 61 val AUC teacher pneumonia=0.9971 | mean teacher 0.9971 student 0.9975 | best 0.9982 @ 13 | 8s
+	cycle 62/100 pneumoniamnist head=0 lr=3.52e-05 m=0.96694 w_cons=0.335 [74/74] loss 0.0060 cls 0.0052 cons 0.00771 | 698 img/s
+CYCLE 62 val AUC teacher pneumonia=0.9971 | mean teacher 0.9971 student 0.9966 | best 0.9982 @ 13 | 8s
+	cycle 63/100 pneumoniamnist head=0 lr=3.37e-05 m=0.96841 w_cons=0.342 [74/74] loss 0.0083 cls 0.0079 cons 0.00889 | 684 img/s
+CYCLE 63 val AUC teacher pneumonia=0.9970 | mean teacher 0.9970 student 0.9961 | best 0.9982 @ 13 | 8s
+	cycle 64/100 pneumoniamnist head=0 lr=3.21e-05 m=0.96986 w_cons=0.349 [74/74] loss 0.0072 cls 0.0062 cons 0.00896 | 693 img/s
+CYCLE 64 val AUC teacher pneumonia=0.9971 | mean teacher 0.9971 student 0.9970 | best 0.9982 @ 13 | 8s
+	cycle 65/100 pneumoniamnist head=0 lr=3.06e-05 m=0.97129 w_cons=0.356 [74/74] loss 0.0051 cls 0.0038 cons 0.00753 | 694 img/s
+CYCLE 65 val AUC teacher pneumonia=0.9971 | mean teacher 0.9971 student 0.9963 | best 0.9982 @ 13 | 8s
+	cycle 66/100 pneumoniamnist head=0 lr=2.91e-05 m=0.97270 w_cons=0.363 [74/74] loss 0.0049 cls 0.0037 cons 0.00705 | 689 img/s
+CYCLE 66 val AUC teacher pneumonia=0.9971 | mean teacher 0.9971 student 0.9971 | best 0.9982 @ 13 | 8s
+	cycle 67/100 pneumoniamnist head=0 lr=2.77e-05 m=0.97409 w_cons=0.370 [74/74] loss 0.0041 cls 0.0026 cons 0.00655 | 702 img/s
+CYCLE 67 val AUC teacher pneumonia=0.9972 | mean teacher 0.9972 student 0.9971 | best 0.9982 @ 13 | 8s
+	cycle 68/100 pneumoniamnist head=0 lr=2.62e-05 m=0.97545 w_cons=0.377 [74/74] loss 0.0043 cls 0.0031 cons 0.00634 | 694 img/s
+CYCLE 68 val AUC teacher pneumonia=0.9971 | mean teacher 0.9971 student 0.9958 | best 0.9982 @ 13 | 8s
+	cycle 69/100 pneumoniamnist head=0 lr=2.48e-05 m=0.97679 w_cons=0.384 [74/74] loss 0.0032 cls 0.0015 cons 0.00582 | 705 img/s
+CYCLE 69 val AUC teacher pneumonia=0.9971 | mean teacher 0.9971 student 0.9954 | best 0.9982 @ 13 | 8s
+	cycle 70/100 pneumoniamnist head=0 lr=2.34e-05 m=0.97810 w_cons=0.391 [74/74] loss 0.0032 cls 0.0016 cons 0.00562 | 707 img/s
+CYCLE 70 val AUC teacher pneumonia=0.9971 | mean teacher 0.9971 student 0.9950 | best 0.9982 @ 13 | 8s
+	cycle 71/100 pneumoniamnist head=0 lr=2.21e-05 m=0.97939 w_cons=0.397 [74/74] loss 0.0040 cls 0.0028 cons 0.00575 | 680 img/s
+CYCLE 71 val AUC teacher pneumonia=0.9969 | mean teacher 0.9969 student 0.9959 | best 0.9982 @ 13 | 8s
+	cycle 72/100 pneumoniamnist head=0 lr=2.07e-05 m=0.98065 w_cons=0.403 [74/74] loss 0.0027 cls 0.0009 cons 0.00547 | 686 img/s
+CYCLE 72 val AUC teacher pneumonia=0.9971 | mean teacher 0.9971 student 0.9969 | best 0.9982 @ 13 | 8s
+	cycle 73/100 pneumoniamnist head=0 lr=1.95e-05 m=0.98187 w_cons=0.409 [74/74] loss 0.0046 cls 0.0039 cons 0.00563 | 686 img/s
+CYCLE 73 val AUC teacher pneumonia=0.9971 | mean teacher 0.9971 student 0.9968 | best 0.9982 @ 13 | 8s
+	cycle 74/100 pneumoniamnist head=0 lr=1.82e-05 m=0.98307 w_cons=0.415 [74/74] loss 0.0030 cls 0.0013 cons 0.00529 | 700 img/s
+CYCLE 74 val AUC teacher pneumonia=0.9969 | mean teacher 0.9969 student 0.9971 | best 0.9982 @ 13 | 8s
+	cycle 75/100 pneumoniamnist head=0 lr=1.70e-05 m=0.98423 w_cons=0.421 [74/74] loss 0.0034 cls 0.0020 cons 0.00547 | 695 img/s
+CYCLE 75 val AUC teacher pneumonia=0.9971 | mean teacher 0.9971 student 0.9968 | best 0.9982 @ 13 | 8s
+	cycle 76/100 pneumoniamnist head=0 lr=1.58e-05 m=0.98536 w_cons=0.427 [74/74] loss 0.0029 cls 0.0013 cons 0.00505 | 690 img/s
+CYCLE 76 val AUC teacher pneumonia=0.9970 | mean teacher 0.9970 student 0.9972 | best 0.9982 @ 13 | 8s
+	cycle 77/100 pneumoniamnist head=0 lr=1.46e-05 m=0.98645 w_cons=0.432 [74/74] loss 0.0026 cls 0.0008 cons 0.00501 | 694 img/s
+CYCLE 77 val AUC teacher pneumonia=0.9970 | mean teacher 0.9970 student 0.9972 | best 0.9982 @ 13 | 8s
+	cycle 78/100 pneumoniamnist head=0 lr=1.35e-05 m=0.98751 w_cons=0.438 [74/74] loss 0.0030 cls 0.0014 cons 0.00502 | 686 img/s
+CYCLE 78 val AUC teacher pneumonia=0.9972 | mean teacher 0.9972 student 0.9971 | best 0.9982 @ 13 | 8s
+	cycle 79/100 pneumoniamnist head=0 lr=1.25e-05 m=0.98853 w_cons=0.443 [74/74] loss 0.0028 cls 0.0012 cons 0.00480 | 706 img/s
+CYCLE 79 val AUC teacher pneumonia=0.9970 | mean teacher 0.9970 student 0.9975 | best 0.9982 @ 13 | 8s
+	cycle 80/100 pneumoniamnist head=0 lr=1.14e-05 m=0.98951 w_cons=0.448 [74/74] loss 0.0024 cls 0.0005 cons 0.00468 | 694 img/s
+CYCLE 80 val AUC teacher pneumonia=0.9970 | mean teacher 0.9970 student 0.9972 | best 0.9982 @ 13 | 8s
+	cycle 81/100 pneumoniamnist head=0 lr=1.05e-05 m=0.99045 w_cons=0.452 [74/74] loss 0.0021 cls 0.0003 cons 0.00442 | 705 img/s
+CYCLE 81 val AUC teacher pneumonia=0.9970 | mean teacher 0.9970 student 0.9972 | best 0.9982 @ 13 | 8s
+	cycle 82/100 pneumoniamnist head=0 lr=9.51e-06 m=0.99135 w_cons=0.457 [74/74] loss 0.0025 cls 0.0006 cons 0.00463 | 708 img/s
+CYCLE 82 val AUC teacher pneumonia=0.9971 | mean teacher 0.9971 student 0.9975 | best 0.9982 @ 13 | 8s
+	cycle 83/100 pneumoniamnist head=0 lr=8.62e-06 m=0.99222 w_cons=0.461 [74/74] loss 0.0022 cls 0.0003 cons 0.00437 | 697 img/s
+CYCLE 83 val AUC teacher pneumonia=0.9970 | mean teacher 0.9970 student 0.9973 | best 0.9982 @ 13 | 8s
+	cycle 84/100 pneumoniamnist head=0 lr=7.77e-06 m=0.99304 w_cons=0.465 [74/74] loss 0.0038 cls 0.0028 cons 0.00496 | 687 img/s
+CYCLE 84 val AUC teacher pneumonia=0.9971 | mean teacher 0.9971 student 0.9972 | best 0.9982 @ 13 | 8s
+	cycle 85/100 pneumoniamnist head=0 lr=6.97e-06 m=0.99382 w_cons=0.469 [74/74] loss 0.0023 cls 0.0004 cons 0.00451 | 694 img/s
+CYCLE 85 val AUC teacher pneumonia=0.9971 | mean teacher 0.9971 student 0.9968 | best 0.9982 @ 13 | 8s
+	cycle 86/100 pneumoniamnist head=0 lr=6.21e-06 m=0.99455 w_cons=0.473 [74/74] loss 0.0027 cls 0.0012 cons 0.00441 | 697 img/s
+CYCLE 86 val AUC teacher pneumonia=0.9971 | mean teacher 0.9971 student 0.9965 | best 0.9982 @ 13 | 8s
+	cycle 87/100 pneumoniamnist head=0 lr=5.50e-06 m=0.99524 w_cons=0.476 [74/74] loss 0.0039 cls 0.0031 cons 0.00482 | 706 img/s
+CYCLE 87 val AUC teacher pneumonia=0.9971 | mean teacher 0.9971 student 0.9970 | best 0.9982 @ 13 | 8s
+	cycle 88/100 pneumoniamnist head=0 lr=4.85e-06 m=0.99589 w_cons=0.479 [74/74] loss 0.0026 cls 0.0009 cons 0.00445 | 694 img/s
+CYCLE 88 val AUC teacher pneumonia=0.9971 | mean teacher 0.9971 student 0.9967 | best 0.9982 @ 13 | 8s
+	cycle 89/100 pneumoniamnist head=0 lr=4.24e-06 m=0.99649 w_cons=0.482 [74/74] loss 0.0024 cls 0.0004 cons 0.00447 | 689 img/s
+CYCLE 89 val AUC teacher pneumonia=0.9971 | mean teacher 0.9971 student 0.9970 | best 0.9982 @ 13 | 8s
+	cycle 90/100 pneumoniamnist head=0 lr=3.68e-06 m=0.99704 w_cons=0.485 [74/74] loss 0.0026 cls 0.0008 cons 0.00448 | 703 img/s
+CYCLE 90 val AUC teacher pneumonia=0.9971 | mean teacher 0.9971 student 0.9969 | best 0.9982 @ 13 | 8s
+	cycle 91/100 pneumoniamnist head=0 lr=3.18e-06 m=0.99755 w_cons=0.488 [74/74] loss 0.0022 cls 0.0002 cons 0.00430 | 691 img/s
+CYCLE 91 val AUC teacher pneumonia=0.9971 | mean teacher 0.9971 student 0.9968 | best 0.9982 @ 13 | 8s
+	cycle 92/100 pneumoniamnist head=0 lr=2.72e-06 m=0.99801 w_cons=0.490 [74/74] loss 0.0026 cls 0.0008 cons 0.00449 | 695 img/s
+CYCLE 92 val AUC teacher pneumonia=0.9971 | mean teacher 0.9971 student 0.9968 | best 0.9982 @ 13 | 8s
+	cycle 93/100 pneumoniamnist head=0 lr=2.32e-06 m=0.99843 w_cons=0.492 [74/74] loss 0.0037 cls 0.0030 cons 0.00431 | 691 img/s
+CYCLE 93 val AUC teacher pneumonia=0.9971 | mean teacher 0.9971 student 0.9970 | best 0.9982 @ 13 | 8s
+	cycle 94/100 pneumoniamnist head=0 lr=1.97e-06 m=0.99880 w_cons=0.494 [74/74] loss 0.0023 cls 0.0003 cons 0.00434 | 694 img/s
+CYCLE 94 val AUC teacher pneumonia=0.9971 | mean teacher 0.9971 student 0.9970 | best 0.9982 @ 13 | 8s
+	cycle 95/100 pneumoniamnist head=0 lr=1.68e-06 m=0.99911 w_cons=0.496 [74/74] loss 0.0024 cls 0.0004 cons 0.00439 | 702 img/s
+CYCLE 95 val AUC teacher pneumonia=0.9971 | mean teacher 0.9971 student 0.9969 | best 0.9982 @ 13 | 8s
+	cycle 96/100 pneumoniamnist head=0 lr=1.43e-06 m=0.99938 w_cons=0.497 [74/74] loss 0.0022 cls 0.0002 cons 0.00428 | 696 img/s
+CYCLE 96 val AUC teacher pneumonia=0.9971 | mean teacher 0.9971 student 0.9969 | best 0.9982 @ 13 | 8s
+	cycle 97/100 pneumoniamnist head=0 lr=1.24e-06 m=0.99961 w_cons=0.498 [74/74] loss 0.0022 cls 0.0002 cons 0.00421 | 701 img/s
+CYCLE 97 val AUC teacher pneumonia=0.9971 | mean teacher 0.9971 student 0.9968 | best 0.9982 @ 13 | 8s
+	cycle 98/100 pneumoniamnist head=0 lr=1.11e-06 m=0.99978 w_cons=0.499 [74/74] loss 0.0023 cls 0.0004 cons 0.00431 | 703 img/s
+CYCLE 98 val AUC teacher pneumonia=0.9971 | mean teacher 0.9971 student 0.9968 | best 0.9982 @ 13 | 8s
+	cycle 99/100 pneumoniamnist head=0 lr=1.03e-06 m=0.99990 w_cons=0.500 [74/74] loss 0.0029 cls 0.0015 cons 0.00431 | 696 img/s
+CYCLE 99 val AUC teacher pneumonia=0.9971 | mean teacher 0.9971 student 0.9967 | best 0.9982 @ 13 | 8s
+	cycle 100/100 pneumoniamnist head=0 lr=1.00e-06 m=0.99998 w_cons=0.500 [74/74] loss 0.0022 cls 0.0003 cons 0.00412 | 701 img/s
+CYCLE 100 val AUC teacher pneumonia=0.9971 | mean teacher 0.9971 student 0.9968 | best 0.9982 @ 13 | 8s
+
+TEST (%)  AUC / ACC, delta vs single-dataset ViT-B/16 (10-seed mean)
+dataset                         teacher_best(c13)               teacher_last(c100)               student_last(c100)          single
+pneumoniamnist     99.59 ( +2.36)   96.47 (+11.42)   99.73 ( +2.50)   97.60 (+12.55)   99.78 ( +2.55)   98.24 (+13.19)   97.23   85.05
+CYCLIC DONE in 953s this job; results in /scratch/nugra/medmnistplus_runs/cyclic/ablation2d_pneumoniamnist_seed252139603

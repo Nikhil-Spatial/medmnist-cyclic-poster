@@ -1,0 +1,27 @@
+RUN dataset=vesselmnist3d seed=31415 dim=3d node=sg236 gpu=NVIDIA A100-SXM4-80GB
+weights tag: augreg2_in21k_ft_in1k
+	Run Details: dataset=vesselmnist3d size=28 patch=4 seed=31415 task=binary-class classes=2
+		Epoch 0: train loss 0.7599 | val loss 0.4372 ACC 0.8848 AUC 0.5387 | best epoch 0 | 16.9s
+		Epoch 1: train loss 0.3827 | val loss 0.3614 ACC 0.8848 AUC 0.6103 | best epoch 1 | 16.7s
+		Epoch 2: train loss 0.3525 | val loss 0.3650 ACC 0.8848 AUC 0.6740 | best epoch 1 | 16.7s
+		Epoch 3: train loss 0.3519 | val loss 0.3672 ACC 0.8848 AUC 0.7006 | best epoch 1 | 16.6s
+		Epoch 4: train loss 0.3530 | val loss 0.3650 ACC 0.8848 AUC 0.7173 | best epoch 1 | 16.6s
+		Epoch 5: train loss 0.3515 | val loss 0.3516 ACC 0.8848 AUC 0.7340 | best epoch 5 | 16.6s
+		Epoch 6: train loss 0.3470 | val loss 0.3369 ACC 0.8848 AUC 0.7579 | best epoch 6 | 16.6s
+		Epoch 7: train loss 0.3345 | val loss 0.3164 ACC 0.8848 AUC 0.7595 | best epoch 7 | 16.6s
+		Epoch 8: train loss 0.3215 | val loss 0.3159 ACC 0.8848 AUC 0.7665 | best epoch 8 | 16.8s
+		Epoch 9: train loss 0.3212 | val loss 0.3257 ACC 0.8848 AUC 0.7655 | best epoch 8 | 16.7s
+		Epoch 10: train loss 0.3010 | val loss 0.3000 ACC 0.8848 AUC 0.7878 | best epoch 10 | 16.6s
+		Epoch 11: train loss 0.2775 | val loss 0.3026 ACC 0.8848 AUC 0.7805 | best epoch 10 | 16.6s
+		Epoch 12: train loss 0.2516 | val loss 0.2947 ACC 0.8848 AUC 0.7985 | best epoch 12 | 16.7s
+		Epoch 13: train loss 0.2456 | val loss 0.3068 ACC 0.8639 AUC 0.7932 | best epoch 12 | 16.6s
+		Epoch 14: train loss 0.1876 | val loss 0.3420 ACC 0.8743 AUC 0.7959 | best epoch 12 | 16.6s
+		Epoch 15: train loss 0.1924 | val loss 0.3742 ACC 0.8272 AUC 0.7445 | best epoch 12 | 16.6s
+		Epoch 16: train loss 0.1452 | val loss 0.4545 ACC 0.8325 AUC 0.7528 | best epoch 12 | 16.6s
+		Epoch 17: train loss 0.1619 | val loss 0.4845 ACC 0.8848 AUC 0.7612 | best epoch 12 | 16.7s
+	Early stopping!
+	Run the evaluation ...
+			ACC: 0.8795811518324608
+			AUC: 0.7906976744186046
+	Finished current run.
+	Elapsed time: 304.4s

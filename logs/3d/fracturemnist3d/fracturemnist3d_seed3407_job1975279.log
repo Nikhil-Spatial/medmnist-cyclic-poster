@@ -1,0 +1,29 @@
+RUN dataset=fracturemnist3d seed=3407 dim=3d node=sg002 gpu=NVIDIA A100-SXM4-80GB
+weights tag: augreg2_in21k_ft_in1k
+	Run Details: dataset=fracturemnist3d size=28 patch=4 seed=3407 task=multi-class classes=3
+		Epoch 0: train loss 1.4511 | val loss 1.1007 ACC 0.4078 AUC 0.5268 | best epoch 0 | 13.5s
+		Epoch 1: train loss 1.0580 | val loss 1.0736 ACC 0.4854 AUC 0.5664 | best epoch 1 | 15.9s
+		Epoch 2: train loss 1.0845 | val loss 1.0624 ACC 0.4078 AUC 0.6215 | best epoch 2 | 13.2s
+		Epoch 3: train loss 1.0908 | val loss 1.0642 ACC 0.3883 AUC 0.6434 | best epoch 2 | 13.2s
+		Epoch 4: train loss 1.0244 | val loss 1.1567 ACC 0.3883 AUC 0.6141 | best epoch 2 | 13.3s
+		Epoch 5: train loss 1.0808 | val loss 1.1521 ACC 0.4078 AUC 0.6468 | best epoch 2 | 13.1s
+		Epoch 6: train loss 1.0179 | val loss 1.0621 ACC 0.4078 AUC 0.6443 | best epoch 6 | 13.1s
+		Epoch 7: train loss 1.0130 | val loss 1.0250 ACC 0.4466 AUC 0.6582 | best epoch 7 | 13.2s
+		Epoch 8: train loss 0.9919 | val loss 0.9998 ACC 0.4466 AUC 0.6630 | best epoch 8 | 13.1s
+		Epoch 9: train loss 1.0394 | val loss 1.1778 ACC 0.4078 AUC 0.6319 | best epoch 8 | 13.1s
+		Epoch 10: train loss 1.0093 | val loss 0.9974 ACC 0.4660 AUC 0.6817 | best epoch 10 | 13.3s
+		Epoch 11: train loss 0.9914 | val loss 0.9982 ACC 0.4951 AUC 0.6693 | best epoch 10 | 13.1s
+		Epoch 12: train loss 0.9476 | val loss 0.9835 ACC 0.4660 AUC 0.6868 | best epoch 12 | 13.1s
+		Epoch 13: train loss 0.9287 | val loss 0.9877 ACC 0.4951 AUC 0.6848 | best epoch 12 | 13.1s
+		Epoch 14: train loss 0.9368 | val loss 0.9731 ACC 0.4854 AUC 0.6910 | best epoch 14 | 13.1s
+		Epoch 15: train loss 0.8726 | val loss 1.1044 ACC 0.4854 AUC 0.6755 | best epoch 14 | 13.2s
+		Epoch 16: train loss 0.8948 | val loss 1.1356 ACC 0.4175 AUC 0.6521 | best epoch 14 | 13.2s
+		Epoch 17: train loss 0.8832 | val loss 1.1899 ACC 0.4854 AUC 0.6585 | best epoch 14 | 13.2s
+		Epoch 18: train loss 0.8035 | val loss 1.0890 ACC 0.4660 AUC 0.6488 | best epoch 14 | 13.1s
+		Epoch 19: train loss 0.7628 | val loss 1.4327 ACC 0.5243 AUC 0.6296 | best epoch 14 | 13.1s
+	Early stopping!
+	Run the evaluation ...
+			ACC: 0.525
+			AUC: 0.6714796879813424
+	Finished current run.
+	Elapsed time: 269.4s

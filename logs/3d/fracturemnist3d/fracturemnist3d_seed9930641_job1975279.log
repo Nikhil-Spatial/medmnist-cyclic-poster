@@ -1,0 +1,20 @@
+RUN dataset=fracturemnist3d seed=9930641 dim=3d node=sg238 gpu=NVIDIA A100-SXM4-80GB
+weights tag: augreg2_in21k_ft_in1k
+	Run Details: dataset=fracturemnist3d size=28 patch=4 seed=9930641 task=multi-class classes=3
+		Epoch 0: train loss 1.5529 | val loss 1.1242 ACC 0.3883 AUC 0.6168 | best epoch 0 | 13.6s
+		Epoch 1: train loss 1.0350 | val loss 1.1000 ACC 0.4078 AUC 0.6101 | best epoch 1 | 13.2s
+		Epoch 2: train loss 1.0549 | val loss 1.0610 ACC 0.4078 AUC 0.6050 | best epoch 2 | 13.1s
+		Epoch 3: train loss 0.9963 | val loss 1.1739 ACC 0.4078 AUC 0.6000 | best epoch 2 | 13.2s
+		Epoch 4: train loss 1.0380 | val loss 1.0414 ACC 0.4466 AUC 0.6285 | best epoch 4 | 13.2s
+		Epoch 5: train loss 1.0362 | val loss 1.0373 ACC 0.4466 AUC 0.6042 | best epoch 5 | 13.4s
+		Epoch 6: train loss 1.0891 | val loss 1.2237 ACC 0.4272 AUC 0.6065 | best epoch 5 | 13.0s
+		Epoch 7: train loss 1.0014 | val loss 1.0435 ACC 0.4175 AUC 0.6138 | best epoch 5 | 13.1s
+		Epoch 8: train loss 0.9456 | val loss 1.0481 ACC 0.4175 AUC 0.6184 | best epoch 5 | 13.2s
+		Epoch 9: train loss 0.9348 | val loss 1.0494 ACC 0.4272 AUC 0.6174 | best epoch 5 | 13.2s
+		Epoch 10: train loss 0.9633 | val loss 1.0866 ACC 0.3981 AUC 0.6215 | best epoch 5 | 13.2s
+	Early stopping!
+	Run the evaluation ...
+			ACC: 0.48333333333333334
+			AUC: 0.6359823079492114
+	Finished current run.
+	Elapsed time: 149.5s

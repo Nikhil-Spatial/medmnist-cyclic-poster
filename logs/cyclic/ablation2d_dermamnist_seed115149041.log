@@ -1,0 +1,210 @@
+JOB 2461860 node=sg008 gpu=NVIDIA A100-SXM4-80GB start=Thu Nov 26 14:05:27 MST 2026
+CYCLIC RUN exp=ablation2d_dermamnist seed=115149041 cycles=100 datasets=dermamnist
+	output=/scratch/nugra/medmnistplus_runs/cyclic/ablation2d_dermamnist_seed115149041
+	args={'data_path': '/scratch/nugra/medmnistplus_data', 'output_path': '/scratch/nugra/medmnistplus_runs/cyclic', 'dim': '2d', 'exp': 'ablation2d_dermamnist', 'datasets': ['dermamnist'], 'seed': 115149041, 'size': 224, 'size3d': 28, 'patch3d': 4, 'cycles': 100, 'warmup_cycles': 5, 'lr': 0.0001, 'warmup_lr': 1e-06, 'min_lr': 1e-06, 'weight_decay': 0.01, 'momentum_teacher': 0.9, 'projector_features': 1376, 'clip_grad': None, 'batch_size': 64, 'batch_size_eval': 256, 'workers': 8, 'device': 'cuda', 'amp': True, 'limit': 0, 'print_freq': 200, 'stop_after': 0, 'no_pretrained': False, 'smoke': False}
+	dermamnist      multi-class                classes  7 train/val/test 7007/1003/2005
+	cycle 1/100 dermamnist head=0 lr=1.00e-06 m=0.90000 w_cons=0.000 [110/110] loss 1.1647 cls 1.1647 cons 0.42675 | 607 img/s
+CYCLE 1 val AUC teacher derma=0.5531 | mean teacher 0.5531 student 0.8273 | best 0.5531 @ 1 | 14s
+	cycle 2/100 dermamnist head=0 lr=2.58e-05 m=0.90002 w_cons=0.000 [110/110] loss 0.6097 cls 0.6096 cons 1.30231 | 704 img/s
+CYCLE 2 val AUC teacher derma=0.7018 | mean teacher 0.7018 student 0.9686 | best 0.7018 @ 2 | 12s
+	cycle 3/100 dermamnist head=0 lr=5.05e-05 m=0.90010 w_cons=0.000 [110/110] loss 0.4232 cls 0.4228 cons 1.25136 | 703 img/s
+CYCLE 3 val AUC teacher derma=0.8511 | mean teacher 0.8511 student 0.9766 | best 0.8511 @ 3 | 12s
+	cycle 4/100 dermamnist head=0 lr=7.52e-05 m=0.90022 w_cons=0.001 [110/110] loss 0.3710 cls 0.3702 cons 1.13140 | 692 img/s
+CYCLE 4 val AUC teacher derma=0.9291 | mean teacher 0.9291 student 0.9789 | best 0.9291 @ 4 | 12s
+	cycle 5/100 dermamnist head=0 lr=1.00e-04 m=0.90039 w_cons=0.002 [110/110] loss 0.3514 cls 0.3503 cons 0.93013 | 697 img/s
+CYCLE 5 val AUC teacher derma=0.9621 | mean teacher 0.9621 student 0.9764 | best 0.9621 @ 5 | 12s
+	cycle 6/100 dermamnist head=0 lr=1.00e-04 m=0.90062 w_cons=0.003 [110/110] loss 0.2682 cls 0.2666 cons 0.80921 | 699 img/s
+CYCLE 6 val AUC teacher derma=0.9750 | mean teacher 0.9750 student 0.9685 | best 0.9750 @ 6 | 12s
+	cycle 7/100 dermamnist head=0 lr=9.99e-05 m=0.90089 w_cons=0.004 [110/110] loss 0.2290 cls 0.2269 cons 0.70192 | 685 img/s
+CYCLE 7 val AUC teacher derma=0.9812 | mean teacher 0.9812 student 0.9826 | best 0.9812 @ 7 | 12s
+	cycle 8/100 dermamnist head=0 lr=9.98e-05 m=0.90120 w_cons=0.006 [110/110] loss 0.2092 cls 0.2067 cons 0.62151 | 706 img/s
+CYCLE 8 val AUC teacher derma=0.9843 | mean teacher 0.9843 student 0.9763 | best 0.9843 @ 8 | 12s
+	cycle 9/100 dermamnist head=0 lr=9.96e-05 m=0.90157 w_cons=0.008 [110/110] loss 0.1656 cls 0.1628 cons 0.51156 | 688 img/s
+CYCLE 9 val AUC teacher derma=0.9864 | mean teacher 0.9864 student 0.9799 | best 0.9864 @ 9 | 14s
+	cycle 10/100 dermamnist head=0 lr=9.93e-05 m=0.90199 w_cons=0.010 [110/110] loss 0.1395 cls 0.1365 cons 0.43317 | 693 img/s
+CYCLE 10 val AUC teacher derma=0.9881 | mean teacher 0.9881 student 0.9776 | best 0.9881 @ 10 | 12s
+	cycle 11/100 dermamnist head=0 lr=9.90e-05 m=0.90245 w_cons=0.012 [110/110] loss 0.0946 cls 0.0909 cons 0.39202 | 697 img/s
+CYCLE 11 val AUC teacher derma=0.9885 | mean teacher 0.9885 student 0.9798 | best 0.9885 @ 11 | 12s
+	cycle 12/100 dermamnist head=0 lr=9.87e-05 m=0.90296 w_cons=0.015 [110/110] loss 0.1159 cls 0.1125 cons 0.34703 | 697 img/s
+CYCLE 12 val AUC teacher derma=0.9889 | mean teacher 0.9889 student 0.9781 | best 0.9889 @ 12 | 12s
+	cycle 13/100 dermamnist head=0 lr=9.83e-05 m=0.90351 w_cons=0.018 [110/110] loss 0.0883 cls 0.0845 cons 0.30051 | 697 img/s
+CYCLE 13 val AUC teacher derma=0.9892 | mean teacher 0.9892 student 0.9805 | best 0.9892 @ 13 | 12s
+	cycle 14/100 dermamnist head=0 lr=9.78e-05 m=0.90411 w_cons=0.021 [110/110] loss 0.0789 cls 0.0743 cons 0.30022 | 680 img/s
+CYCLE 14 val AUC teacher derma=0.9894 | mean teacher 0.9894 student 0.9762 | best 0.9894 @ 14 | 13s
+	cycle 15/100 dermamnist head=0 lr=9.73e-05 m=0.90476 w_cons=0.024 [110/110] loss 0.0900 cls 0.0860 cons 0.25297 | 696 img/s
+CYCLE 15 val AUC teacher derma=0.9894 | mean teacher 0.9894 student 0.9762 | best 0.9894 @ 15 | 12s
+	cycle 16/100 dermamnist head=0 lr=9.68e-05 m=0.90545 w_cons=0.027 [110/110] loss 0.0748 cls 0.0707 cons 0.22218 | 689 img/s
+CYCLE 16 val AUC teacher derma=0.9892 | mean teacher 0.9892 student 0.9773 | best 0.9894 @ 15 | 12s
+	cycle 17/100 dermamnist head=0 lr=9.62e-05 m=0.90618 w_cons=0.031 [110/110] loss 0.0493 cls 0.0443 cons 0.20366 | 694 img/s
+CYCLE 17 val AUC teacher derma=0.9893 | mean teacher 0.9893 student 0.9823 | best 0.9894 @ 15 | 12s
+	cycle 18/100 dermamnist head=0 lr=9.55e-05 m=0.90696 w_cons=0.035 [110/110] loss 0.0725 cls 0.0679 cons 0.20024 | 691 img/s
+CYCLE 18 val AUC teacher derma=0.9892 | mean teacher 0.9892 student 0.9756 | best 0.9894 @ 15 | 12s
+	cycle 19/100 dermamnist head=0 lr=9.48e-05 m=0.90778 w_cons=0.039 [110/110] loss 0.0888 cls 0.0845 cons 0.19552 | 689 img/s
+CYCLE 19 val AUC teacher derma=0.9893 | mean teacher 0.9893 student 0.9804 | best 0.9894 @ 15 | 12s
+	cycle 20/100 dermamnist head=0 lr=9.40e-05 m=0.90865 w_cons=0.043 [110/110] loss 0.0689 cls 0.0644 cons 0.16911 | 694 img/s
+CYCLE 20 val AUC teacher derma=0.9895 | mean teacher 0.9895 student 0.9828 | best 0.9895 @ 20 | 12s
+	cycle 21/100 dermamnist head=0 lr=9.32e-05 m=0.90955 w_cons=0.048 [110/110] loss 0.0427 cls 0.0371 cons 0.15360 | 703 img/s
+CYCLE 21 val AUC teacher derma=0.9900 | mean teacher 0.9900 student 0.9758 | best 0.9900 @ 21 | 12s
+	cycle 22/100 dermamnist head=0 lr=9.24e-05 m=0.91049 w_cons=0.052 [110/110] loss 0.0412 cls 0.0360 cons 0.13576 | 693 img/s
+CYCLE 22 val AUC teacher derma=0.9902 | mean teacher 0.9902 student 0.9806 | best 0.9902 @ 22 | 12s
+	cycle 23/100 dermamnist head=0 lr=9.15e-05 m=0.91147 w_cons=0.057 [110/110] loss 0.0489 cls 0.0437 cons 0.13326 | 698 img/s
+CYCLE 23 val AUC teacher derma=0.9907 | mean teacher 0.9907 student 0.9810 | best 0.9907 @ 23 | 12s
+	cycle 24/100 dermamnist head=0 lr=9.05e-05 m=0.91249 w_cons=0.062 [110/110] loss 0.0334 cls 0.0276 cons 0.12034 | 701 img/s
+CYCLE 24 val AUC teacher derma=0.9910 | mean teacher 0.9910 student 0.9796 | best 0.9910 @ 24 | 12s
+	cycle 25/100 dermamnist head=0 lr=8.96e-05 m=0.91355 w_cons=0.068 [110/110] loss 0.0438 cls 0.0383 cons 0.11873 | 699 img/s
+CYCLE 25 val AUC teacher derma=0.9911 | mean teacher 0.9911 student 0.9766 | best 0.9911 @ 25 | 12s
+	cycle 26/100 dermamnist head=0 lr=8.85e-05 m=0.91464 w_cons=0.073 [110/110] loss 0.0546 cls 0.0494 cons 0.12020 | 684 img/s
+CYCLE 26 val AUC teacher derma=0.9912 | mean teacher 0.9912 student 0.9792 | best 0.9912 @ 26 | 12s
+	cycle 27/100 dermamnist head=0 lr=8.75e-05 m=0.91577 w_cons=0.079 [110/110] loss 0.0415 cls 0.0356 cons 0.11060 | 697 img/s
+CYCLE 27 val AUC teacher derma=0.9913 | mean teacher 0.9913 student 0.9808 | best 0.9913 @ 27 | 12s
+	cycle 28/100 dermamnist head=0 lr=8.64e-05 m=0.91693 w_cons=0.085 [110/110] loss 0.0407 cls 0.0344 cons 0.10866 | 698 img/s
+CYCLE 28 val AUC teacher derma=0.9914 | mean teacher 0.9914 student 0.9806 | best 0.9914 @ 28 | 12s
+	cycle 29/100 dermamnist head=0 lr=8.52e-05 m=0.91813 w_cons=0.091 [110/110] loss 0.0471 cls 0.0414 cons 0.10375 | 696 img/s
+CYCLE 29 val AUC teacher derma=0.9913 | mean teacher 0.9913 student 0.9797 | best 0.9914 @ 28 | 12s
+	cycle 30/100 dermamnist head=0 lr=8.40e-05 m=0.91935 w_cons=0.097 [110/110] loss 0.0404 cls 0.0346 cons 0.09479 | 698 img/s
+CYCLE 30 val AUC teacher derma=0.9912 | mean teacher 0.9912 student 0.9817 | best 0.9914 @ 28 | 12s
+	cycle 31/100 dermamnist head=0 lr=8.28e-05 m=0.92061 w_cons=0.103 [110/110] loss 0.0302 cls 0.0238 cons 0.08611 | 693 img/s
+CYCLE 31 val AUC teacher derma=0.9911 | mean teacher 0.9911 student 0.9805 | best 0.9914 @ 28 | 12s
+	cycle 32/100 dermamnist head=0 lr=8.15e-05 m=0.92190 w_cons=0.109 [110/110] loss 0.0388 cls 0.0330 cons 0.08613 | 692 img/s
+CYCLE 32 val AUC teacher derma=0.9911 | mean teacher 0.9911 student 0.9819 | best 0.9914 @ 28 | 12s
+	cycle 33/100 dermamnist head=0 lr=8.03e-05 m=0.92321 w_cons=0.116 [110/110] loss 0.0393 cls 0.0327 cons 0.08951 | 692 img/s
+CYCLE 33 val AUC teacher derma=0.9911 | mean teacher 0.9911 student 0.9775 | best 0.9914 @ 28 | 12s
+	cycle 34/100 dermamnist head=0 lr=7.89e-05 m=0.92455 w_cons=0.123 [110/110] loss 0.0335 cls 0.0270 cons 0.08024 | 694 img/s
+CYCLE 34 val AUC teacher derma=0.9908 | mean teacher 0.9908 student 0.9775 | best 0.9914 @ 28 | 12s
+	cycle 35/100 dermamnist head=0 lr=7.76e-05 m=0.92591 w_cons=0.130 [110/110] loss 0.0257 cls 0.0191 cons 0.06989 | 686 img/s
+CYCLE 35 val AUC teacher derma=0.9908 | mean teacher 0.9908 student 0.9767 | best 0.9914 @ 28 | 12s
+	cycle 36/100 dermamnist head=0 lr=7.62e-05 m=0.92730 w_cons=0.137 [110/110] loss 0.0329 cls 0.0268 cons 0.07136 | 699 img/s
+CYCLE 36 val AUC teacher derma=0.9908 | mean teacher 0.9908 student 0.9812 | best 0.9914 @ 28 | 12s
+	cycle 37/100 dermamnist head=0 lr=7.48e-05 m=0.92871 w_cons=0.144 [110/110] loss 0.0188 cls 0.0123 cons 0.05742 | 696 img/s
+CYCLE 37 val AUC teacher derma=0.9908 | mean teacher 0.9908 student 0.9842 | best 0.9914 @ 28 | 12s
+	cycle 38/100 dermamnist head=0 lr=7.33e-05 m=0.93014 w_cons=0.151 [110/110] loss 0.0113 cls 0.0049 cons 0.04787 | 695 img/s
+CYCLE 38 val AUC teacher derma=0.9907 | mean teacher 0.9907 student 0.9857 | best 0.9914 @ 28 | 12s
+	cycle 39/100 dermamnist head=0 lr=7.19e-05 m=0.93159 w_cons=0.158 [110/110] loss 0.0069 cls 0.0010 cons 0.03868 | 702 img/s
+CYCLE 39 val AUC teacher derma=0.9907 | mean teacher 0.9907 student 0.9873 | best 0.9914 @ 28 | 12s
+	cycle 40/100 dermamnist head=0 lr=7.04e-05 m=0.93306 w_cons=0.165 [110/110] loss 0.0181 cls 0.0127 cons 0.04548 | 694 img/s
+CYCLE 40 val AUC teacher derma=0.9907 | mean teacher 0.9907 student 0.9824 | best 0.9914 @ 28 | 12s
+	cycle 41/100 dermamnist head=0 lr=6.89e-05 m=0.93455 w_cons=0.173 [110/110] loss 0.0168 cls 0.0100 cons 0.04925 | 694 img/s
+CYCLE 41 val AUC teacher derma=0.9907 | mean teacher 0.9907 student 0.9790 | best 0.9914 @ 28 | 12s
+	cycle 42/100 dermamnist head=0 lr=6.73e-05 m=0.93605 w_cons=0.180 [110/110] loss 0.0130 cls 0.0061 cons 0.04435 | 697 img/s
+CYCLE 42 val AUC teacher derma=0.9904 | mean teacher 0.9904 student 0.9812 | best 0.9914 @ 28 | 12s
+	cycle 43/100 dermamnist head=0 lr=6.58e-05 m=0.93757 w_cons=0.188 [110/110] loss 0.0216 cls 0.0147 cons 0.05169 | 695 img/s
+CYCLE 43 val AUC teacher derma=0.9904 | mean teacher 0.9904 student 0.9793 | best 0.9914 @ 28 | 12s
+	cycle 44/100 dermamnist head=0 lr=6.42e-05 m=0.93909 w_cons=0.195 [110/110] loss 0.0359 cls 0.0299 cons 0.06069 | 698 img/s
+CYCLE 44 val AUC teacher derma=0.9906 | mean teacher 0.9906 student 0.9851 | best 0.9914 @ 28 | 12s
+	cycle 45/100 dermamnist head=0 lr=6.27e-05 m=0.94063 w_cons=0.203 [110/110] loss 0.0225 cls 0.0155 cons 0.05011 | 696 img/s
+CYCLE 45 val AUC teacher derma=0.9907 | mean teacher 0.9907 student 0.9837 | best 0.9914 @ 28 | 12s
+	cycle 46/100 dermamnist head=0 lr=6.11e-05 m=0.94218 w_cons=0.211 [110/110] loss 0.0218 cls 0.0152 cons 0.04656 | 693 img/s
+CYCLE 46 val AUC teacher derma=0.9908 | mean teacher 0.9908 student 0.9856 | best 0.9914 @ 28 | 12s
+	cycle 47/100 dermamnist head=0 lr=5.95e-05 m=0.94373 w_cons=0.219 [110/110] loss 0.0214 cls 0.0146 cons 0.04588 | 694 img/s
+CYCLE 47 val AUC teacher derma=0.9909 | mean teacher 0.9909 student 0.9843 | best 0.9914 @ 28 | 12s
+	cycle 48/100 dermamnist head=0 lr=5.78e-05 m=0.94529 w_cons=0.226 [110/110] loss 0.0127 cls 0.0053 cons 0.03824 | 697 img/s
+CYCLE 48 val AUC teacher derma=0.9910 | mean teacher 0.9910 student 0.9832 | best 0.9914 @ 28 | 12s
+	cycle 49/100 dermamnist head=0 lr=5.62e-05 m=0.94686 w_cons=0.234 [110/110] loss 0.0189 cls 0.0125 cons 0.03999 | 699 img/s
+CYCLE 49 val AUC teacher derma=0.9912 | mean teacher 0.9912 student 0.9850 | best 0.9914 @ 28 | 12s
+	cycle 50/100 dermamnist head=0 lr=5.46e-05 m=0.94843 w_cons=0.242 [110/110] loss 0.0077 cls 0.0011 cons 0.02857 | 698 img/s
+CYCLE 50 val AUC teacher derma=0.9914 | mean teacher 0.9914 student 0.9887 | best 0.9914 @ 28 | 12s
+	cycle 51/100 dermamnist head=0 lr=5.30e-05 m=0.95000 w_cons=0.250 [110/110] loss 0.0128 cls 0.0062 cons 0.03241 | 698 img/s
+CYCLE 51 val AUC teacher derma=0.9913 | mean teacher 0.9913 student 0.9816 | best 0.9914 @ 28 | 12s
+	cycle 52/100 dermamnist head=0 lr=5.13e-05 m=0.95157 w_cons=0.258 [110/110] loss 0.0145 cls 0.0073 cons 0.03531 | 697 img/s
+CYCLE 52 val AUC teacher derma=0.9914 | mean teacher 0.9914 student 0.9870 | best 0.9914 @ 52 | 12s
+	cycle 53/100 dermamnist head=0 lr=4.97e-05 m=0.95314 w_cons=0.266 [110/110] loss 0.0091 cls 0.0027 cons 0.02690 | 691 img/s
+CYCLE 53 val AUC teacher derma=0.9915 | mean teacher 0.9915 student 0.9879 | best 0.9915 @ 53 | 12s
+	cycle 54/100 dermamnist head=0 lr=4.80e-05 m=0.95471 w_cons=0.274 [110/110] loss 0.0094 cls 0.0027 cons 0.02735 | 697 img/s
+CYCLE 54 val AUC teacher derma=0.9915 | mean teacher 0.9915 student 0.9859 | best 0.9915 @ 53 | 12s
+	cycle 55/100 dermamnist head=0 lr=4.64e-05 m=0.95627 w_cons=0.281 [110/110] loss 0.0111 cls 0.0049 cons 0.02684 | 704 img/s
+CYCLE 55 val AUC teacher derma=0.9914 | mean teacher 0.9914 student 0.9850 | best 0.9915 @ 53 | 11s
+	cycle 56/100 dermamnist head=0 lr=4.48e-05 m=0.95782 w_cons=0.289 [110/110] loss 0.0154 cls 0.0094 cons 0.03034 | 705 img/s
+CYCLE 56 val AUC teacher derma=0.9914 | mean teacher 0.9914 student 0.9836 | best 0.9915 @ 53 | 11s
+	cycle 57/100 dermamnist head=0 lr=4.32e-05 m=0.95937 w_cons=0.297 [110/110] loss 0.0122 cls 0.0053 cons 0.02851 | 702 img/s
+CYCLE 57 val AUC teacher derma=0.9912 | mean teacher 0.9912 student 0.9798 | best 0.9915 @ 53 | 11s
+	cycle 58/100 dermamnist head=0 lr=4.15e-05 m=0.96091 w_cons=0.305 [110/110] loss 0.0138 cls 0.0076 cons 0.02802 | 700 img/s
+CYCLE 58 val AUC teacher derma=0.9912 | mean teacher 0.9912 student 0.9808 | best 0.9915 @ 53 | 12s
+	cycle 59/100 dermamnist head=0 lr=3.99e-05 m=0.96243 w_cons=0.312 [110/110] loss 0.0098 cls 0.0025 cons 0.02568 | 698 img/s
+CYCLE 59 val AUC teacher derma=0.9911 | mean teacher 0.9911 student 0.9841 | best 0.9915 @ 53 | 12s
+	cycle 60/100 dermamnist head=0 lr=3.83e-05 m=0.96395 w_cons=0.320 [110/110] loss 0.0087 cls 0.0026 cons 0.02160 | 700 img/s
+CYCLE 60 val AUC teacher derma=0.9912 | mean teacher 0.9912 student 0.9862 | best 0.9915 @ 53 | 12s
+	cycle 61/100 dermamnist head=0 lr=3.68e-05 m=0.96545 w_cons=0.327 [110/110] loss 0.0111 cls 0.0051 cons 0.02353 | 702 img/s
+CYCLE 61 val AUC teacher derma=0.9911 | mean teacher 0.9911 student 0.9846 | best 0.9915 @ 53 | 12s
+	cycle 62/100 dermamnist head=0 lr=3.52e-05 m=0.96694 w_cons=0.335 [110/110] loss 0.0075 cls 0.0012 cons 0.01989 | 699 img/s
+CYCLE 62 val AUC teacher derma=0.9909 | mean teacher 0.9909 student 0.9804 | best 0.9915 @ 53 | 12s
+	cycle 63/100 dermamnist head=0 lr=3.37e-05 m=0.96841 w_cons=0.342 [110/110] loss 0.0147 cls 0.0082 cons 0.02729 | 697 img/s
+CYCLE 63 val AUC teacher derma=0.9909 | mean teacher 0.9909 student 0.9804 | best 0.9915 @ 53 | 12s
+	cycle 64/100 dermamnist head=0 lr=3.21e-05 m=0.96986 w_cons=0.349 [110/110] loss 0.0094 cls 0.0026 cons 0.02202 | 695 img/s
+CYCLE 64 val AUC teacher derma=0.9908 | mean teacher 0.9908 student 0.9848 | best 0.9915 @ 53 | 12s
+	cycle 65/100 dermamnist head=0 lr=3.06e-05 m=0.97129 w_cons=0.356 [110/110] loss 0.0086 cls 0.0022 cons 0.02032 | 696 img/s
+CYCLE 65 val AUC teacher derma=0.9907 | mean teacher 0.9907 student 0.9859 | best 0.9915 @ 53 | 12s
+	cycle 66/100 dermamnist head=0 lr=2.91e-05 m=0.97270 w_cons=0.363 [110/110] loss 0.0068 cls 0.0005 cons 0.01782 | 693 img/s
+CYCLE 66 val AUC teacher derma=0.9907 | mean teacher 0.9907 student 0.9864 | best 0.9915 @ 53 | 12s
+	cycle 67/100 dermamnist head=0 lr=2.77e-05 m=0.97409 w_cons=0.370 [110/110] loss 0.0063 cls 0.0003 cons 0.01660 | 693 img/s
+CYCLE 67 val AUC teacher derma=0.9906 | mean teacher 0.9906 student 0.9865 | best 0.9915 @ 53 | 12s
+	cycle 68/100 dermamnist head=0 lr=2.62e-05 m=0.97545 w_cons=0.377 [110/110] loss 0.0058 cls 0.0001 cons 0.01505 | 694 img/s
+CYCLE 68 val AUC teacher derma=0.9906 | mean teacher 0.9906 student 0.9868 | best 0.9915 @ 53 | 12s
+	cycle 69/100 dermamnist head=0 lr=2.48e-05 m=0.97679 w_cons=0.384 [110/110] loss 0.0055 cls 0.0001 cons 0.01422 | 694 img/s
+CYCLE 69 val AUC teacher derma=0.9906 | mean teacher 0.9906 student 0.9869 | best 0.9915 @ 53 | 12s
+	cycle 70/100 dermamnist head=0 lr=2.34e-05 m=0.97810 w_cons=0.391 [110/110] loss 0.0054 cls 0.0001 cons 0.01361 | 695 img/s
+CYCLE 70 val AUC teacher derma=0.9906 | mean teacher 0.9906 student 0.9870 | best 0.9915 @ 53 | 12s
+	cycle 71/100 dermamnist head=0 lr=2.21e-05 m=0.97939 w_cons=0.397 [110/110] loss 0.0053 cls 0.0001 cons 0.01329 | 691 img/s
+CYCLE 71 val AUC teacher derma=0.9905 | mean teacher 0.9905 student 0.9870 | best 0.9915 @ 53 | 12s
+	cycle 72/100 dermamnist head=0 lr=2.07e-05 m=0.98065 w_cons=0.403 [110/110] loss 0.0051 cls 0.0001 cons 0.01259 | 695 img/s
+CYCLE 72 val AUC teacher derma=0.9904 | mean teacher 0.9904 student 0.9870 | best 0.9915 @ 53 | 12s
+	cycle 73/100 dermamnist head=0 lr=1.95e-05 m=0.98187 w_cons=0.409 [110/110] loss 0.0066 cls 0.0013 cons 0.01416 | 681 img/s
+CYCLE 73 val AUC teacher derma=0.9903 | mean teacher 0.9903 student 0.9838 | best 0.9915 @ 53 | 12s
+	cycle 74/100 dermamnist head=0 lr=1.82e-05 m=0.98307 w_cons=0.415 [110/110] loss 0.0061 cls 0.0003 cons 0.01424 | 698 img/s
+CYCLE 74 val AUC teacher derma=0.9903 | mean teacher 0.9903 student 0.9855 | best 0.9915 @ 53 | 12s
+	cycle 75/100 dermamnist head=0 lr=1.70e-05 m=0.98423 w_cons=0.421 [110/110] loss 0.0055 cls 0.0001 cons 0.01288 | 701 img/s
+CYCLE 75 val AUC teacher derma=0.9902 | mean teacher 0.9902 student 0.9861 | best 0.9915 @ 53 | 12s
+	cycle 76/100 dermamnist head=0 lr=1.58e-05 m=0.98536 w_cons=0.427 [110/110] loss 0.0053 cls 0.0001 cons 0.01221 | 693 img/s
+CYCLE 76 val AUC teacher derma=0.9901 | mean teacher 0.9901 student 0.9859 | best 0.9915 @ 53 | 12s
+	cycle 77/100 dermamnist head=0 lr=1.46e-05 m=0.98645 w_cons=0.432 [110/110] loss 0.0053 cls 0.0001 cons 0.01204 | 697 img/s
+CYCLE 77 val AUC teacher derma=0.9901 | mean teacher 0.9901 student 0.9861 | best 0.9915 @ 53 | 12s
+	cycle 78/100 dermamnist head=0 lr=1.35e-05 m=0.98751 w_cons=0.438 [110/110] loss 0.0054 cls 0.0003 cons 0.01190 | 699 img/s
+CYCLE 78 val AUC teacher derma=0.9901 | mean teacher 0.9901 student 0.9863 | best 0.9915 @ 53 | 12s
+	cycle 79/100 dermamnist head=0 lr=1.25e-05 m=0.98853 w_cons=0.443 [110/110] loss 0.0051 cls 0.0001 cons 0.01144 | 691 img/s
+CYCLE 79 val AUC teacher derma=0.9901 | mean teacher 0.9901 student 0.9865 | best 0.9915 @ 53 | 12s
+	cycle 80/100 dermamnist head=0 lr=1.14e-05 m=0.98951 w_cons=0.448 [110/110] loss 0.0052 cls 0.0001 cons 0.01143 | 692 img/s
+CYCLE 80 val AUC teacher derma=0.9901 | mean teacher 0.9901 student 0.9867 | best 0.9915 @ 53 | 12s
+	cycle 81/100 dermamnist head=0 lr=1.05e-05 m=0.99045 w_cons=0.452 [110/110] loss 0.0052 cls 0.0001 cons 0.01128 | 691 img/s
+CYCLE 81 val AUC teacher derma=0.9900 | mean teacher 0.9900 student 0.9866 | best 0.9915 @ 53 | 12s
+	cycle 82/100 dermamnist head=0 lr=9.51e-06 m=0.99135 w_cons=0.457 [110/110] loss 0.0051 cls 0.0001 cons 0.01114 | 695 img/s
+CYCLE 82 val AUC teacher derma=0.9900 | mean teacher 0.9900 student 0.9867 | best 0.9915 @ 53 | 12s
+	cycle 83/100 dermamnist head=0 lr=8.62e-06 m=0.99222 w_cons=0.461 [110/110] loss 0.0052 cls 0.0002 cons 0.01099 | 705 img/s
+CYCLE 83 val AUC teacher derma=0.9900 | mean teacher 0.9900 student 0.9857 | best 0.9915 @ 53 | 12s
+	cycle 84/100 dermamnist head=0 lr=7.77e-06 m=0.99304 w_cons=0.465 [110/110] loss 0.0051 cls 0.0001 cons 0.01087 | 692 img/s
+CYCLE 84 val AUC teacher derma=0.9899 | mean teacher 0.9899 student 0.9867 | best 0.9915 @ 53 | 12s
+	cycle 85/100 dermamnist head=0 lr=6.97e-06 m=0.99382 w_cons=0.469 [110/110] loss 0.0050 cls 0.0001 cons 0.01067 | 689 img/s
+CYCLE 85 val AUC teacher derma=0.9899 | mean teacher 0.9899 student 0.9868 | best 0.9915 @ 53 | 12s
+	cycle 86/100 dermamnist head=0 lr=6.21e-06 m=0.99455 w_cons=0.473 [110/110] loss 0.0050 cls 0.0001 cons 0.01055 | 690 img/s
+CYCLE 86 val AUC teacher derma=0.9899 | mean teacher 0.9899 student 0.9867 | best 0.9915 @ 53 | 12s
+	cycle 87/100 dermamnist head=0 lr=5.50e-06 m=0.99524 w_cons=0.476 [110/110] loss 0.0050 cls 0.0001 cons 0.01046 | 699 img/s
+CYCLE 87 val AUC teacher derma=0.9899 | mean teacher 0.9899 student 0.9869 | best 0.9915 @ 53 | 12s
+	cycle 88/100 dermamnist head=0 lr=4.85e-06 m=0.99589 w_cons=0.479 [110/110] loss 0.0052 cls 0.0002 cons 0.01054 | 698 img/s
+CYCLE 88 val AUC teacher derma=0.9899 | mean teacher 0.9899 student 0.9868 | best 0.9915 @ 53 | 12s
+	cycle 89/100 dermamnist head=0 lr=4.24e-06 m=0.99649 w_cons=0.482 [110/110] loss 0.0051 cls 0.0001 cons 0.01050 | 703 img/s
+CYCLE 89 val AUC teacher derma=0.9899 | mean teacher 0.9899 student 0.9870 | best 0.9915 @ 53 | 12s
+	cycle 90/100 dermamnist head=0 lr=3.68e-06 m=0.99704 w_cons=0.485 [110/110] loss 0.0051 cls 0.0001 cons 0.01043 | 698 img/s
+CYCLE 90 val AUC teacher derma=0.9899 | mean teacher 0.9899 student 0.9870 | best 0.9915 @ 53 | 12s
+	cycle 91/100 dermamnist head=0 lr=3.18e-06 m=0.99755 w_cons=0.488 [110/110] loss 0.0051 cls 0.0001 cons 0.01036 | 697 img/s
+CYCLE 91 val AUC teacher derma=0.9899 | mean teacher 0.9899 student 0.9871 | best 0.9915 @ 53 | 12s
+	cycle 92/100 dermamnist head=0 lr=2.72e-06 m=0.99801 w_cons=0.490 [110/110] loss 0.0051 cls 0.0001 cons 0.01032 | 697 img/s
+CYCLE 92 val AUC teacher derma=0.9899 | mean teacher 0.9899 student 0.9872 | best 0.9915 @ 53 | 12s
+	cycle 93/100 dermamnist head=0 lr=2.32e-06 m=0.99843 w_cons=0.492 [110/110] loss 0.0050 cls 0.0001 cons 0.01018 | 702 img/s
+CYCLE 93 val AUC teacher derma=0.9899 | mean teacher 0.9899 student 0.9872 | best 0.9915 @ 53 | 12s
+	cycle 94/100 dermamnist head=0 lr=1.97e-06 m=0.99880 w_cons=0.494 [110/110] loss 0.0051 cls 0.0001 cons 0.01019 | 700 img/s
+CYCLE 94 val AUC teacher derma=0.9899 | mean teacher 0.9899 student 0.9871 | best 0.9915 @ 53 | 12s
+	cycle 95/100 dermamnist head=0 lr=1.68e-06 m=0.99911 w_cons=0.496 [110/110] loss 0.0051 cls 0.0001 cons 0.01027 | 695 img/s
+CYCLE 95 val AUC teacher derma=0.9899 | mean teacher 0.9899 student 0.9871 | best 0.9915 @ 53 | 12s
+	cycle 96/100 dermamnist head=0 lr=1.43e-06 m=0.99938 w_cons=0.497 [110/110] loss 0.0051 cls 0.0001 cons 0.01015 | 702 img/s
+CYCLE 96 val AUC teacher derma=0.9899 | mean teacher 0.9899 student 0.9871 | best 0.9915 @ 53 | 12s
+	cycle 97/100 dermamnist head=0 lr=1.24e-06 m=0.99961 w_cons=0.498 [110/110] loss 0.0053 cls 0.0004 cons 0.01031 | 697 img/s
+CYCLE 97 val AUC teacher derma=0.9899 | mean teacher 0.9899 student 0.9873 | best 0.9915 @ 53 | 12s
+	cycle 98/100 dermamnist head=0 lr=1.11e-06 m=0.99978 w_cons=0.499 [110/110] loss 0.0050 cls 0.0001 cons 0.00997 | 700 img/s
+CYCLE 98 val AUC teacher derma=0.9899 | mean teacher 0.9899 student 0.9872 | best 0.9915 @ 53 | 12s
+	cycle 99/100 dermamnist head=0 lr=1.03e-06 m=0.99990 w_cons=0.500 [110/110] loss 0.0051 cls 0.0001 cons 0.01015 | 698 img/s
+CYCLE 99 val AUC teacher derma=0.9899 | mean teacher 0.9899 student 0.9871 | best 0.9915 @ 53 | 12s
+	cycle 100/100 dermamnist head=0 lr=1.00e-06 m=0.99998 w_cons=0.500 [110/110] loss 0.0051 cls 0.0001 cons 0.01006 | 691 img/s
+CYCLE 100 val AUC teacher derma=0.9899 | mean teacher 0.9899 student 0.9871 | best 0.9915 @ 53 | 12s
+
+TEST (%)  AUC / ACC, delta vs single-dataset ViT-B/16 (10-seed mean)
+dataset                         teacher_best(c53)               teacher_last(c100)               student_last(c100)          single
+dermamnist         98.98 ( +2.57)   92.52 ( +9.91)   99.02 ( +2.61)   92.77 (+10.16)   98.94 ( +2.53)   92.57 ( +9.96)   96.41   82.61
+CYCLIC DONE in 1317s this job; results in /scratch/nugra/medmnistplus_runs/cyclic/ablation2d_dermamnist_seed115149041

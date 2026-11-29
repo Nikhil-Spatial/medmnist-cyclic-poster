@@ -1,0 +1,210 @@
+JOB 2379363 node=sg017 gpu=NVIDIA A100-SXM4-80GB start=Wed Nov 25 09:43:33 MST 2026
+CYCLIC RUN exp=ablation3d_organmnist3d seed=9930641 cycles=100 datasets=organmnist3d
+	output=/scratch/nugra/medmnistplus_runs/cyclic/ablation3d_organmnist3d_seed9930641
+	args={'data_path': '/scratch/nugra/medmnistplus_data', 'output_path': '/scratch/nugra/medmnistplus_runs/cyclic', 'dim': '3d', 'exp': 'ablation3d_organmnist3d', 'datasets': ['organmnist3d'], 'seed': 9930641, 'size': 224, 'size3d': 28, 'patch3d': 4, 'cycles': 100, 'warmup_cycles': 5, 'lr': 0.0001, 'warmup_lr': 1e-06, 'min_lr': 1e-06, 'weight_decay': 0.01, 'momentum_teacher': 0.9, 'projector_features': 1376, 'clip_grad': None, 'batch_size': 64, 'batch_size_eval': 256, 'workers': 8, 'device': 'cuda', 'amp': True, 'limit': 0, 'print_freq': 200, 'stop_after': 0, 'no_pretrained': False, 'smoke': False}
+	organmnist3d    multi-class                classes 11 train/val/test 971/161/610
+	cycle 1/100 organmnist3d head=0 lr=1.00e-06 m=0.90000 w_cons=0.000 [16/16] loss 2.3718 cls 2.3718 cons 0.11023 | 65 img/s
+CYCLE 1 val AUC teacher organ3d=0.3694 | mean teacher 0.3694 student 0.7626 | best 0.3694 @ 1 | 17s
+	cycle 2/100 organmnist3d head=0 lr=2.58e-05 m=0.90002 w_cons=0.000 [16/16] loss 2.0868 cls 2.0869 cons 0.85549 | 385 img/s
+CYCLE 2 val AUC teacher organ3d=0.7413 | mean teacher 0.7413 student 0.9030 | best 0.7413 @ 2 | 4s
+	cycle 3/100 organmnist3d head=0 lr=5.05e-05 m=0.90010 w_cons=0.000 [16/16] loss 1.7408 cls 1.7411 cons 1.02600 | 410 img/s
+CYCLE 3 val AUC teacher organ3d=0.8447 | mean teacher 0.8447 student 0.9374 | best 0.8447 @ 3 | 4s
+	cycle 4/100 organmnist3d head=0 lr=7.52e-05 m=0.90022 w_cons=0.001 [16/16] loss 1.6359 cls 1.6368 cons 0.85661 | 394 img/s
+CYCLE 4 val AUC teacher organ3d=0.9015 | mean teacher 0.9015 student 0.8934 | best 0.9015 @ 4 | 4s
+	cycle 5/100 organmnist3d head=0 lr=1.00e-04 m=0.90039 w_cons=0.002 [16/16] loss 1.5084 cls 1.5100 cons 0.69750 | 398 img/s
+CYCLE 5 val AUC teacher organ3d=0.9123 | mean teacher 0.9123 student 0.9359 | best 0.9123 @ 5 | 4s
+	cycle 6/100 organmnist3d head=0 lr=1.00e-04 m=0.90062 w_cons=0.003 [16/16] loss 1.4276 cls 1.4301 cons 0.62751 | 383 img/s
+CYCLE 6 val AUC teacher organ3d=0.9291 | mean teacher 0.9291 student 0.9511 | best 0.9291 @ 6 | 4s
+	cycle 7/100 organmnist3d head=0 lr=9.99e-05 m=0.90089 w_cons=0.004 [16/16] loss 1.2816 cls 1.2848 cons 0.55106 | 390 img/s
+CYCLE 7 val AUC teacher organ3d=0.9423 | mean teacher 0.9423 student 0.9641 | best 0.9423 @ 7 | 4s
+	cycle 8/100 organmnist3d head=0 lr=9.98e-05 m=0.90120 w_cons=0.006 [16/16] loss 1.2597 cls 1.2643 cons 0.50491 | 386 img/s
+CYCLE 8 val AUC teacher organ3d=0.9500 | mean teacher 0.9500 student 0.9666 | best 0.9500 @ 8 | 4s
+	cycle 9/100 organmnist3d head=0 lr=9.96e-05 m=0.90157 w_cons=0.008 [16/16] loss 1.0588 cls 1.0636 cons 0.45808 | 407 img/s
+CYCLE 9 val AUC teacher organ3d=0.9574 | mean teacher 0.9574 student 0.9639 | best 0.9574 @ 9 | 4s
+	cycle 10/100 organmnist3d head=0 lr=9.93e-05 m=0.90199 w_cons=0.010 [16/16] loss 0.9108 cls 0.9162 cons 0.37162 | 406 img/s
+CYCLE 10 val AUC teacher organ3d=0.9624 | mean teacher 0.9624 student 0.9852 | best 0.9624 @ 10 | 4s
+	cycle 11/100 organmnist3d head=0 lr=9.90e-05 m=0.90245 w_cons=0.012 [16/16] loss 0.7805 cls 0.7852 cons 0.40038 | 391 img/s
+CYCLE 11 val AUC teacher organ3d=0.9679 | mean teacher 0.9679 student 0.9871 | best 0.9679 @ 11 | 4s
+	cycle 12/100 organmnist3d head=0 lr=9.87e-05 m=0.90296 w_cons=0.015 [16/16] loss 0.7788 cls 0.7846 cons 0.39491 | 388 img/s
+CYCLE 12 val AUC teacher organ3d=0.9729 | mean teacher 0.9729 student 0.9820 | best 0.9729 @ 12 | 4s
+	cycle 13/100 organmnist3d head=0 lr=9.83e-05 m=0.90351 w_cons=0.018 [16/16] loss 0.7244 cls 0.7310 cons 0.35237 | 399 img/s
+CYCLE 13 val AUC teacher organ3d=0.9768 | mean teacher 0.9768 student 0.9883 | best 0.9768 @ 13 | 4s
+	cycle 14/100 organmnist3d head=0 lr=9.78e-05 m=0.90411 w_cons=0.021 [16/16] loss 0.5768 cls 0.5825 cons 0.30124 | 407 img/s
+CYCLE 14 val AUC teacher organ3d=0.9803 | mean teacher 0.9803 student 0.9923 | best 0.9803 @ 14 | 4s
+	cycle 15/100 organmnist3d head=0 lr=9.73e-05 m=0.90476 w_cons=0.024 [16/16] loss 0.5192 cls 0.5230 cons 0.36315 | 415 img/s
+CYCLE 15 val AUC teacher organ3d=0.9828 | mean teacher 0.9828 student 0.9870 | best 0.9828 @ 15 | 4s
+	cycle 16/100 organmnist3d head=0 lr=9.68e-05 m=0.90545 w_cons=0.027 [16/16] loss 0.5249 cls 0.5303 cons 0.33175 | 391 img/s
+CYCLE 16 val AUC teacher organ3d=0.9851 | mean teacher 0.9851 student 0.9957 | best 0.9851 @ 16 | 4s
+	cycle 17/100 organmnist3d head=0 lr=9.62e-05 m=0.90618 w_cons=0.031 [16/16] loss 0.6574 cls 0.6698 cons 0.26808 | 401 img/s
+CYCLE 17 val AUC teacher organ3d=0.9845 | mean teacher 0.9845 student 0.9687 | best 0.9851 @ 16 | 4s
+	cycle 18/100 organmnist3d head=0 lr=9.55e-05 m=0.90696 w_cons=0.035 [16/16] loss 0.5136 cls 0.5231 cons 0.24935 | 395 img/s
+CYCLE 18 val AUC teacher organ3d=0.9865 | mean teacher 0.9865 student 0.9949 | best 0.9865 @ 18 | 4s
+	cycle 19/100 organmnist3d head=0 lr=9.48e-05 m=0.90778 w_cons=0.039 [16/16] loss 0.4649 cls 0.4722 cons 0.28521 | 402 img/s
+CYCLE 19 val AUC teacher organ3d=0.9879 | mean teacher 0.9879 student 0.9890 | best 0.9879 @ 19 | 4s
+	cycle 20/100 organmnist3d head=0 lr=9.40e-05 m=0.90865 w_cons=0.043 [16/16] loss 0.4104 cls 0.4182 cons 0.23754 | 399 img/s
+CYCLE 20 val AUC teacher organ3d=0.9891 | mean teacher 0.9891 student 0.9921 | best 0.9891 @ 20 | 4s
+	cycle 21/100 organmnist3d head=0 lr=9.32e-05 m=0.90955 w_cons=0.048 [16/16] loss 0.3997 cls 0.4083 cons 0.22825 | 401 img/s
+CYCLE 21 val AUC teacher organ3d=0.9906 | mean teacher 0.9906 student 0.9952 | best 0.9906 @ 21 | 4s
+	cycle 22/100 organmnist3d head=0 lr=9.24e-05 m=0.91049 w_cons=0.052 [16/16] loss 0.3970 cls 0.4046 cons 0.25869 | 385 img/s
+CYCLE 22 val AUC teacher organ3d=0.9924 | mean teacher 0.9924 student 0.9975 | best 0.9924 @ 22 | 4s
+	cycle 23/100 organmnist3d head=0 lr=9.15e-05 m=0.91147 w_cons=0.057 [16/16] loss 0.5601 cls 0.5808 cons 0.22017 | 385 img/s
+CYCLE 23 val AUC teacher organ3d=0.9933 | mean teacher 0.9933 student 0.9888 | best 0.9933 @ 23 | 4s
+	cycle 24/100 organmnist3d head=0 lr=9.05e-05 m=0.91249 w_cons=0.062 [16/16] loss 0.3533 cls 0.3635 cons 0.20112 | 360 img/s
+CYCLE 24 val AUC teacher organ3d=0.9939 | mean teacher 0.9939 student 0.9958 | best 0.9939 @ 24 | 4s
+	cycle 25/100 organmnist3d head=0 lr=8.96e-05 m=0.91355 w_cons=0.068 [16/16] loss 0.3358 cls 0.3448 cons 0.21170 | 394 img/s
+CYCLE 25 val AUC teacher organ3d=0.9943 | mean teacher 0.9943 student 0.9973 | best 0.9943 @ 25 | 4s
+	cycle 26/100 organmnist3d head=0 lr=8.85e-05 m=0.91464 w_cons=0.073 [16/16] loss 0.3145 cls 0.3218 cons 0.22235 | 365 img/s
+CYCLE 26 val AUC teacher organ3d=0.9955 | mean teacher 0.9955 student 0.9977 | best 0.9955 @ 26 | 4s
+	cycle 27/100 organmnist3d head=0 lr=8.75e-05 m=0.91577 w_cons=0.079 [16/16] loss 0.3179 cls 0.3281 cons 0.19803 | 418 img/s
+CYCLE 27 val AUC teacher organ3d=0.9962 | mean teacher 0.9962 student 0.9987 | best 0.9962 @ 27 | 4s
+	cycle 28/100 organmnist3d head=0 lr=8.64e-05 m=0.91693 w_cons=0.085 [16/16] loss 0.2691 cls 0.2772 cons 0.18207 | 396 img/s
+CYCLE 28 val AUC teacher organ3d=0.9971 | mean teacher 0.9971 student 0.9967 | best 0.9971 @ 28 | 4s
+	cycle 29/100 organmnist3d head=0 lr=8.52e-05 m=0.91813 w_cons=0.091 [16/16] loss 0.3073 cls 0.3207 cons 0.17284 | 369 img/s
+CYCLE 29 val AUC teacher organ3d=0.9976 | mean teacher 0.9976 student 0.9988 | best 0.9976 @ 29 | 4s
+	cycle 30/100 organmnist3d head=0 lr=8.40e-05 m=0.91935 w_cons=0.097 [16/16] loss 0.2477 cls 0.2574 cons 0.15718 | 412 img/s
+CYCLE 30 val AUC teacher organ3d=0.9978 | mean teacher 0.9978 student 0.9984 | best 0.9978 @ 30 | 4s
+	cycle 31/100 organmnist3d head=0 lr=8.28e-05 m=0.92061 w_cons=0.103 [16/16] loss 0.2556 cls 0.2665 cons 0.16028 | 385 img/s
+CYCLE 31 val AUC teacher organ3d=0.9979 | mean teacher 0.9979 student 0.9963 | best 0.9979 @ 31 | 4s
+	cycle 32/100 organmnist3d head=0 lr=8.15e-05 m=0.92190 w_cons=0.109 [16/16] loss 0.2220 cls 0.2312 cons 0.14676 | 412 img/s
+CYCLE 32 val AUC teacher organ3d=0.9977 | mean teacher 0.9977 student 0.9941 | best 0.9979 @ 31 | 3s
+	cycle 33/100 organmnist3d head=0 lr=8.03e-05 m=0.92321 w_cons=0.116 [16/16] loss 0.2012 cls 0.2083 cons 0.14736 | 364 img/s
+CYCLE 33 val AUC teacher organ3d=0.9975 | mean teacher 0.9975 student 0.9946 | best 0.9979 @ 31 | 4s
+	cycle 34/100 organmnist3d head=0 lr=7.89e-05 m=0.92455 w_cons=0.123 [16/16] loss 0.1804 cls 0.1849 cons 0.14793 | 411 img/s
+CYCLE 34 val AUC teacher organ3d=0.9977 | mean teacher 0.9977 student 0.9980 | best 0.9979 @ 31 | 3s
+	cycle 35/100 organmnist3d head=0 lr=7.76e-05 m=0.92591 w_cons=0.130 [16/16] loss 0.2455 cls 0.2601 cons 0.14710 | 400 img/s
+CYCLE 35 val AUC teacher organ3d=0.9974 | mean teacher 0.9974 student 0.9909 | best 0.9979 @ 31 | 4s
+	cycle 36/100 organmnist3d head=0 lr=7.62e-05 m=0.92730 w_cons=0.137 [16/16] loss 0.2151 cls 0.2272 cons 0.13846 | 398 img/s
+CYCLE 36 val AUC teacher organ3d=0.9978 | mean teacher 0.9978 student 0.9991 | best 0.9979 @ 31 | 4s
+	cycle 37/100 organmnist3d head=0 lr=7.48e-05 m=0.92871 w_cons=0.144 [16/16] loss 0.2736 cls 0.2940 cons 0.15156 | 396 img/s
+CYCLE 37 val AUC teacher organ3d=0.9981 | mean teacher 0.9981 student 0.9993 | best 0.9981 @ 37 | 4s
+	cycle 38/100 organmnist3d head=0 lr=7.33e-05 m=0.93014 w_cons=0.151 [16/16] loss 0.1858 cls 0.1940 cons 0.13907 | 395 img/s
+CYCLE 38 val AUC teacher organ3d=0.9983 | mean teacher 0.9983 student 0.9983 | best 0.9983 @ 38 | 4s
+	cycle 39/100 organmnist3d head=0 lr=7.19e-05 m=0.93159 w_cons=0.158 [16/16] loss 0.1766 cls 0.1850 cons 0.13143 | 381 img/s
+CYCLE 39 val AUC teacher organ3d=0.9982 | mean teacher 0.9982 student 0.9960 | best 0.9983 @ 38 | 4s
+	cycle 40/100 organmnist3d head=0 lr=7.04e-05 m=0.93306 w_cons=0.165 [16/16] loss 0.1332 cls 0.1350 cons 0.12403 | 408 img/s
+CYCLE 40 val AUC teacher organ3d=0.9983 | mean teacher 0.9983 student 0.9993 | best 0.9983 @ 38 | 4s
+	cycle 41/100 organmnist3d head=0 lr=6.89e-05 m=0.93455 w_cons=0.173 [16/16] loss 0.1754 cls 0.1838 cons 0.13492 | 412 img/s
+CYCLE 41 val AUC teacher organ3d=0.9983 | mean teacher 0.9983 student 0.9963 | best 0.9983 @ 38 | 3s
+	cycle 42/100 organmnist3d head=0 lr=6.73e-05 m=0.93605 w_cons=0.180 [16/16] loss 0.2586 cls 0.2857 cons 0.13506 | 398 img/s
+CYCLE 42 val AUC teacher organ3d=0.9983 | mean teacher 0.9983 student 0.9980 | best 0.9983 @ 42 | 4s
+	cycle 43/100 organmnist3d head=0 lr=6.58e-05 m=0.93757 w_cons=0.188 [16/16] loss 0.1627 cls 0.1742 cons 0.11283 | 402 img/s
+CYCLE 43 val AUC teacher organ3d=0.9984 | mean teacher 0.9984 student 0.9978 | best 0.9984 @ 43 | 4s
+	cycle 44/100 organmnist3d head=0 lr=6.42e-05 m=0.93909 w_cons=0.195 [16/16] loss 0.1570 cls 0.1670 cons 0.11594 | 379 img/s
+CYCLE 44 val AUC teacher organ3d=0.9984 | mean teacher 0.9984 student 0.9984 | best 0.9984 @ 44 | 4s
+	cycle 45/100 organmnist3d head=0 lr=6.27e-05 m=0.94063 w_cons=0.203 [16/16] loss 0.1178 cls 0.1210 cons 0.10515 | 383 img/s
+CYCLE 45 val AUC teacher organ3d=0.9984 | mean teacher 0.9984 student 0.9963 | best 0.9984 @ 44 | 4s
+	cycle 46/100 organmnist3d head=0 lr=6.11e-05 m=0.94218 w_cons=0.211 [16/16] loss 0.1220 cls 0.1245 cons 0.11264 | 386 img/s
+CYCLE 46 val AUC teacher organ3d=0.9983 | mean teacher 0.9983 student 0.9987 | best 0.9984 @ 44 | 3s
+	cycle 47/100 organmnist3d head=0 lr=5.95e-05 m=0.94373 w_cons=0.219 [16/16] loss 0.1212 cls 0.1233 cons 0.11365 | 392 img/s
+CYCLE 47 val AUC teacher organ3d=0.9984 | mean teacher 0.9984 student 0.9983 | best 0.9984 @ 44 | 4s
+	cycle 48/100 organmnist3d head=0 lr=5.78e-05 m=0.94529 w_cons=0.226 [16/16] loss 0.1161 cls 0.1181 cons 0.10952 | 402 img/s
+CYCLE 48 val AUC teacher organ3d=0.9983 | mean teacher 0.9983 student 0.9977 | best 0.9984 @ 44 | 3s
+	cycle 49/100 organmnist3d head=0 lr=5.62e-05 m=0.94686 w_cons=0.234 [16/16] loss 0.1151 cls 0.1177 cons 0.10660 | 407 img/s
+CYCLE 49 val AUC teacher organ3d=0.9984 | mean teacher 0.9984 student 0.9978 | best 0.9984 @ 44 | 3s
+	cycle 50/100 organmnist3d head=0 lr=5.46e-05 m=0.94843 w_cons=0.242 [16/16] loss 0.1178 cls 0.1209 cons 0.10792 | 398 img/s
+CYCLE 50 val AUC teacher organ3d=0.9985 | mean teacher 0.9985 student 0.9987 | best 0.9985 @ 50 | 4s
+	cycle 51/100 organmnist3d head=0 lr=5.30e-05 m=0.95000 w_cons=0.250 [16/16] loss 0.1279 cls 0.1356 cons 0.10457 | 400 img/s
+CYCLE 51 val AUC teacher organ3d=0.9983 | mean teacher 0.9983 student 0.9969 | best 0.9985 @ 50 | 4s
+	cycle 52/100 organmnist3d head=0 lr=5.13e-05 m=0.95157 w_cons=0.258 [16/16] loss 0.1394 cls 0.1500 cons 0.10863 | 409 img/s
+CYCLE 52 val AUC teacher organ3d=0.9985 | mean teacher 0.9985 student 0.9988 | best 0.9985 @ 52 | 4s
+	cycle 53/100 organmnist3d head=0 lr=4.97e-05 m=0.95314 w_cons=0.266 [16/16] loss 0.1186 cls 0.1257 cons 0.09880 | 401 img/s
+CYCLE 53 val AUC teacher organ3d=0.9985 | mean teacher 0.9985 student 0.9985 | best 0.9985 @ 52 | 4s
+	cycle 54/100 organmnist3d head=0 lr=4.80e-05 m=0.95471 w_cons=0.274 [16/16] loss 0.0992 cls 0.0990 cons 0.09952 | 400 img/s
+CYCLE 54 val AUC teacher organ3d=0.9985 | mean teacher 0.9985 student 0.9985 | best 0.9985 @ 52 | 4s
+	cycle 55/100 organmnist3d head=0 lr=4.64e-05 m=0.95627 w_cons=0.281 [16/16] loss 0.0925 cls 0.0947 cons 0.08693 | 403 img/s
+CYCLE 55 val AUC teacher organ3d=0.9985 | mean teacher 0.9985 student 0.9991 | best 0.9985 @ 52 | 4s
+	cycle 56/100 organmnist3d head=0 lr=4.48e-05 m=0.95782 w_cons=0.289 [16/16] loss 0.0777 cls 0.0762 cons 0.08122 | 413 img/s
+CYCLE 56 val AUC teacher organ3d=0.9985 | mean teacher 0.9985 student 0.9981 | best 0.9985 @ 52 | 4s
+	cycle 57/100 organmnist3d head=0 lr=4.32e-05 m=0.95937 w_cons=0.297 [16/16] loss 0.0700 cls 0.0645 cons 0.08308 | 413 img/s
+CYCLE 57 val AUC teacher organ3d=0.9985 | mean teacher 0.9985 student 0.9985 | best 0.9985 @ 52 | 4s
+	cycle 58/100 organmnist3d head=0 lr=4.15e-05 m=0.96091 w_cons=0.305 [16/16] loss 0.0776 cls 0.0749 cons 0.08390 | 389 img/s
+CYCLE 58 val AUC teacher organ3d=0.9985 | mean teacher 0.9985 student 0.9986 | best 0.9985 @ 52 | 4s
+	cycle 59/100 organmnist3d head=0 lr=3.99e-05 m=0.96243 w_cons=0.312 [16/16] loss 0.0888 cls 0.0914 cons 0.08309 | 371 img/s
+CYCLE 59 val AUC teacher organ3d=0.9985 | mean teacher 0.9985 student 0.9988 | best 0.9985 @ 52 | 4s
+	cycle 60/100 organmnist3d head=0 lr=3.83e-05 m=0.96395 w_cons=0.320 [16/16] loss 0.0671 cls 0.0614 cons 0.07918 | 359 img/s
+CYCLE 60 val AUC teacher organ3d=0.9985 | mean teacher 0.9985 student 0.9991 | best 0.9985 @ 52 | 4s
+	cycle 61/100 organmnist3d head=0 lr=3.68e-05 m=0.96545 w_cons=0.327 [16/16] loss 0.0864 cls 0.0867 cons 0.08559 | 368 img/s
+CYCLE 61 val AUC teacher organ3d=0.9985 | mean teacher 0.9985 student 0.9980 | best 0.9985 @ 52 | 4s
+	cycle 62/100 organmnist3d head=0 lr=3.52e-05 m=0.96694 w_cons=0.335 [16/16] loss 0.0598 cls 0.0506 cons 0.07800 | 410 img/s
+CYCLE 62 val AUC teacher organ3d=0.9985 | mean teacher 0.9985 student 0.9992 | best 0.9985 @ 52 | 4s
+	cycle 63/100 organmnist3d head=0 lr=3.37e-05 m=0.96841 w_cons=0.342 [16/16] loss 0.0557 cls 0.0430 cons 0.08002 | 365 img/s
+CYCLE 63 val AUC teacher organ3d=0.9985 | mean teacher 0.9985 student 0.9991 | best 0.9985 @ 52 | 4s
+	cycle 64/100 organmnist3d head=0 lr=3.21e-05 m=0.96986 w_cons=0.349 [16/16] loss 0.0651 cls 0.0579 cons 0.07848 | 408 img/s
+CYCLE 64 val AUC teacher organ3d=0.9985 | mean teacher 0.9985 student 0.9984 | best 0.9985 @ 52 | 4s
+	cycle 65/100 organmnist3d head=0 lr=3.06e-05 m=0.97129 w_cons=0.356 [16/16] loss 0.0571 cls 0.0486 cons 0.07240 | 380 img/s
+CYCLE 65 val AUC teacher organ3d=0.9985 | mean teacher 0.9985 student 0.9987 | best 0.9985 @ 52 | 4s
+	cycle 66/100 organmnist3d head=0 lr=2.91e-05 m=0.97270 w_cons=0.363 [16/16] loss 0.0558 cls 0.0464 cons 0.07235 | 389 img/s
+CYCLE 66 val AUC teacher organ3d=0.9985 | mean teacher 0.9985 student 0.9984 | best 0.9985 @ 52 | 4s
+	cycle 67/100 organmnist3d head=0 lr=2.77e-05 m=0.97409 w_cons=0.370 [16/16] loss 0.0566 cls 0.0464 cons 0.07403 | 400 img/s
+CYCLE 67 val AUC teacher organ3d=0.9986 | mean teacher 0.9986 student 0.9987 | best 0.9986 @ 67 | 4s
+	cycle 68/100 organmnist3d head=0 lr=2.62e-05 m=0.97545 w_cons=0.377 [16/16] loss 0.0679 cls 0.0646 cons 0.07346 | 413 img/s
+CYCLE 68 val AUC teacher organ3d=0.9986 | mean teacher 0.9986 student 0.9978 | best 0.9986 @ 67 | 3s
+	cycle 69/100 organmnist3d head=0 lr=2.48e-05 m=0.97679 w_cons=0.384 [16/16] loss 0.0662 cls 0.0615 cons 0.07376 | 419 img/s
+CYCLE 69 val AUC teacher organ3d=0.9986 | mean teacher 0.9986 student 0.9988 | best 0.9986 @ 67 | 3s
+	cycle 70/100 organmnist3d head=0 lr=2.34e-05 m=0.97810 w_cons=0.391 [16/16] loss 0.0623 cls 0.0560 cons 0.07218 | 396 img/s
+CYCLE 70 val AUC teacher organ3d=0.9986 | mean teacher 0.9986 student 0.9991 | best 0.9986 @ 67 | 4s
+	cycle 71/100 organmnist3d head=0 lr=2.21e-05 m=0.97939 w_cons=0.397 [16/16] loss 0.0581 cls 0.0460 cons 0.07648 | 400 img/s
+CYCLE 71 val AUC teacher organ3d=0.9986 | mean teacher 0.9986 student 0.9989 | best 0.9986 @ 67 | 4s
+	cycle 72/100 organmnist3d head=0 lr=2.07e-05 m=0.98065 w_cons=0.403 [16/16] loss 0.0519 cls 0.0392 cons 0.07074 | 397 img/s
+CYCLE 72 val AUC teacher organ3d=0.9986 | mean teacher 0.9986 student 0.9993 | best 0.9986 @ 67 | 3s
+	cycle 73/100 organmnist3d head=0 lr=1.95e-05 m=0.98187 w_cons=0.409 [16/16] loss 0.0521 cls 0.0408 cons 0.06839 | 397 img/s
+CYCLE 73 val AUC teacher organ3d=0.9987 | mean teacher 0.9987 student 0.9991 | best 0.9987 @ 73 | 4s
+	cycle 74/100 organmnist3d head=0 lr=1.82e-05 m=0.98307 w_cons=0.415 [16/16] loss 0.0537 cls 0.0443 cons 0.06680 | 382 img/s
+CYCLE 74 val AUC teacher organ3d=0.9987 | mean teacher 0.9987 student 0.9991 | best 0.9987 @ 73 | 3s
+	cycle 75/100 organmnist3d head=0 lr=1.70e-05 m=0.98423 w_cons=0.421 [16/16] loss 0.0551 cls 0.0447 cons 0.06937 | 418 img/s
+CYCLE 75 val AUC teacher organ3d=0.9987 | mean teacher 0.9987 student 0.9991 | best 0.9987 @ 75 | 4s
+	cycle 76/100 organmnist3d head=0 lr=1.58e-05 m=0.98536 w_cons=0.427 [16/16] loss 0.0521 cls 0.0407 cons 0.06734 | 386 img/s
+CYCLE 76 val AUC teacher organ3d=0.9988 | mean teacher 0.9988 student 0.9991 | best 0.9988 @ 76 | 4s
+	cycle 77/100 organmnist3d head=0 lr=1.46e-05 m=0.98645 w_cons=0.432 [16/16] loss 0.0509 cls 0.0373 cons 0.06869 | 396 img/s
+CYCLE 77 val AUC teacher organ3d=0.9988 | mean teacher 0.9988 student 0.9990 | best 0.9988 @ 76 | 4s
+	cycle 78/100 organmnist3d head=0 lr=1.35e-05 m=0.98751 w_cons=0.438 [16/16] loss 0.0447 cls 0.0287 cons 0.06537 | 397 img/s
+CYCLE 78 val AUC teacher organ3d=0.9987 | mean teacher 0.9987 student 0.9991 | best 0.9988 @ 76 | 3s
+	cycle 79/100 organmnist3d head=0 lr=1.25e-05 m=0.98853 w_cons=0.443 [16/16] loss 0.0459 cls 0.0282 cons 0.06818 | 387 img/s
+CYCLE 79 val AUC teacher organ3d=0.9987 | mean teacher 0.9987 student 0.9990 | best 0.9988 @ 76 | 4s
+	cycle 80/100 organmnist3d head=0 lr=1.14e-05 m=0.98951 w_cons=0.448 [16/16] loss 0.0452 cls 0.0313 cons 0.06242 | 420 img/s
+CYCLE 80 val AUC teacher organ3d=0.9988 | mean teacher 0.9988 student 0.9991 | best 0.9988 @ 76 | 3s
+	cycle 81/100 organmnist3d head=0 lr=1.05e-05 m=0.99045 w_cons=0.452 [16/16] loss 0.0513 cls 0.0421 cons 0.06229 | 401 img/s
+CYCLE 81 val AUC teacher organ3d=0.9988 | mean teacher 0.9988 student 0.9990 | best 0.9988 @ 76 | 3s
+	cycle 82/100 organmnist3d head=0 lr=9.51e-06 m=0.99135 w_cons=0.457 [16/16] loss 0.0516 cls 0.0379 cons 0.06795 | 419 img/s
+CYCLE 82 val AUC teacher organ3d=0.9988 | mean teacher 0.9988 student 0.9989 | best 0.9988 @ 76 | 3s
+	cycle 83/100 organmnist3d head=0 lr=8.62e-06 m=0.99222 w_cons=0.461 [16/16] loss 0.0490 cls 0.0380 cons 0.06198 | 413 img/s
+CYCLE 83 val AUC teacher organ3d=0.9988 | mean teacher 0.9988 student 0.9991 | best 0.9988 @ 76 | 3s
+	cycle 84/100 organmnist3d head=0 lr=7.77e-06 m=0.99304 w_cons=0.465 [16/16] loss 0.0513 cls 0.0391 cons 0.06528 | 400 img/s
+CYCLE 84 val AUC teacher organ3d=0.9987 | mean teacher 0.9987 student 0.9991 | best 0.9988 @ 76 | 4s
+	cycle 85/100 organmnist3d head=0 lr=6.97e-06 m=0.99382 w_cons=0.469 [16/16] loss 0.0526 cls 0.0399 cons 0.06702 | 406 img/s
+CYCLE 85 val AUC teacher organ3d=0.9987 | mean teacher 0.9987 student 0.9991 | best 0.9988 @ 76 | 3s
+	cycle 86/100 organmnist3d head=0 lr=6.21e-06 m=0.99455 w_cons=0.473 [16/16] loss 0.0462 cls 0.0321 cons 0.06193 | 400 img/s
+CYCLE 86 val AUC teacher organ3d=0.9988 | mean teacher 0.9988 student 0.9990 | best 0.9988 @ 76 | 4s
+	cycle 87/100 organmnist3d head=0 lr=5.50e-06 m=0.99524 w_cons=0.476 [16/16] loss 0.0462 cls 0.0339 cons 0.05969 | 403 img/s
+CYCLE 87 val AUC teacher organ3d=0.9987 | mean teacher 0.9987 student 0.9989 | best 0.9988 @ 76 | 3s
+	cycle 88/100 organmnist3d head=0 lr=4.85e-06 m=0.99589 w_cons=0.479 [16/16] loss 0.0465 cls 0.0323 cons 0.06193 | 415 img/s
+CYCLE 88 val AUC teacher organ3d=0.9988 | mean teacher 0.9988 student 0.9989 | best 0.9988 @ 76 | 3s
+	cycle 89/100 organmnist3d head=0 lr=4.24e-06 m=0.99649 w_cons=0.482 [16/16] loss 0.0470 cls 0.0335 cons 0.06152 | 418 img/s
+CYCLE 89 val AUC teacher organ3d=0.9987 | mean teacher 0.9987 student 0.9989 | best 0.9988 @ 76 | 3s
+	cycle 90/100 organmnist3d head=0 lr=3.68e-06 m=0.99704 w_cons=0.485 [16/16] loss 0.0452 cls 0.0296 cons 0.06179 | 354 img/s
+CYCLE 90 val AUC teacher organ3d=0.9988 | mean teacher 0.9988 student 0.9990 | best 0.9988 @ 76 | 4s
+	cycle 91/100 organmnist3d head=0 lr=3.18e-06 m=0.99755 w_cons=0.488 [16/16] loss 0.0506 cls 0.0413 cons 0.06038 | 402 img/s
+CYCLE 91 val AUC teacher organ3d=0.9988 | mean teacher 0.9988 student 0.9990 | best 0.9988 @ 76 | 3s
+	cycle 92/100 organmnist3d head=0 lr=2.72e-06 m=0.99801 w_cons=0.490 [16/16] loss 0.0428 cls 0.0276 cons 0.05856 | 405 img/s
+CYCLE 92 val AUC teacher organ3d=0.9988 | mean teacher 0.9988 student 0.9990 | best 0.9988 @ 76 | 3s
+	cycle 93/100 organmnist3d head=0 lr=2.32e-06 m=0.99843 w_cons=0.492 [16/16] loss 0.0518 cls 0.0360 cons 0.06810 | 413 img/s
+CYCLE 93 val AUC teacher organ3d=0.9987 | mean teacher 0.9987 student 0.9989 | best 0.9988 @ 76 | 3s
+	cycle 94/100 organmnist3d head=0 lr=1.97e-06 m=0.99880 w_cons=0.494 [16/16] loss 0.0399 cls 0.0220 cons 0.05816 | 401 img/s
+CYCLE 94 val AUC teacher organ3d=0.9987 | mean teacher 0.9987 student 0.9988 | best 0.9988 @ 76 | 4s
+	cycle 95/100 organmnist3d head=0 lr=1.68e-06 m=0.99911 w_cons=0.496 [16/16] loss 0.0421 cls 0.0246 cons 0.05984 | 406 img/s
+CYCLE 95 val AUC teacher organ3d=0.9987 | mean teacher 0.9987 student 0.9989 | best 0.9988 @ 76 | 4s
+	cycle 96/100 organmnist3d head=0 lr=1.43e-06 m=0.99938 w_cons=0.497 [16/16] loss 0.0482 cls 0.0347 cons 0.06185 | 402 img/s
+CYCLE 96 val AUC teacher organ3d=0.9988 | mean teacher 0.9988 student 0.9989 | best 0.9988 @ 76 | 4s
+	cycle 97/100 organmnist3d head=0 lr=1.24e-06 m=0.99961 w_cons=0.498 [16/16] loss 0.0474 cls 0.0309 cons 0.06398 | 386 img/s
+CYCLE 97 val AUC teacher organ3d=0.9987 | mean teacher 0.9987 student 0.9989 | best 0.9988 @ 76 | 4s
+	cycle 98/100 organmnist3d head=0 lr=1.11e-06 m=0.99978 w_cons=0.499 [16/16] loss 0.0506 cls 0.0396 cons 0.06175 | 405 img/s
+CYCLE 98 val AUC teacher organ3d=0.9987 | mean teacher 0.9987 student 0.9989 | best 0.9988 @ 76 | 3s
+	cycle 99/100 organmnist3d head=0 lr=1.03e-06 m=0.99990 w_cons=0.500 [16/16] loss 0.0463 cls 0.0282 cons 0.06456 | 408 img/s
+CYCLE 99 val AUC teacher organ3d=0.9987 | mean teacher 0.9987 student 0.9989 | best 0.9988 @ 76 | 3s
+	cycle 100/100 organmnist3d head=0 lr=1.00e-06 m=0.99998 w_cons=0.500 [16/16] loss 0.0460 cls 0.0291 cons 0.06304 | 412 img/s
+CYCLE 100 val AUC teacher organ3d=0.9987 | mean teacher 0.9987 student 0.9989 | best 0.9988 @ 76 | 3s
+
+TEST (%)  AUC / ACC, delta vs single-dataset ViT-B/16 (10-seed mean)
+dataset                         teacher_best(c76)               teacher_last(c100)               student_last(c100)          single
+organmnist3d       99.26 ( +1.07)   88.52 ( +9.27)   99.27 ( +1.08)   88.36 ( +9.11)   99.21 ( +1.02)   89.02 ( +9.77)   98.19   79.25
+CYCLIC DONE in 501s this job; results in /scratch/nugra/medmnistplus_runs/cyclic/ablation3d_organmnist3d_seed9930641

@@ -1,0 +1,210 @@
+JOB 2379384 node=sg003 gpu=NVIDIA A100-SXM4-80GB start=Wed Nov 25 10:08:10 MST 2026
+CYCLIC RUN exp=ablation3d_synapsemnist3d seed=252139603 cycles=100 datasets=synapsemnist3d
+	output=/scratch/nugra/medmnistplus_runs/cyclic/ablation3d_synapsemnist3d_seed252139603
+	args={'data_path': '/scratch/nugra/medmnistplus_data', 'output_path': '/scratch/nugra/medmnistplus_runs/cyclic', 'dim': '3d', 'exp': 'ablation3d_synapsemnist3d', 'datasets': ['synapsemnist3d'], 'seed': 252139603, 'size': 224, 'size3d': 28, 'patch3d': 4, 'cycles': 100, 'warmup_cycles': 5, 'lr': 0.0001, 'warmup_lr': 1e-06, 'min_lr': 1e-06, 'weight_decay': 0.01, 'momentum_teacher': 0.9, 'projector_features': 1376, 'clip_grad': None, 'batch_size': 64, 'batch_size_eval': 256, 'workers': 8, 'device': 'cuda', 'amp': True, 'limit': 0, 'print_freq': 200, 'stop_after': 0, 'no_pretrained': False, 'smoke': False}
+	synapsemnist3d  binary-class               classes  2 train/val/test 1230/177/352
+	cycle 1/100 synapsemnist3d head=0 lr=1.00e-06 m=0.90000 w_cons=0.000 [20/20] loss 0.5918 cls 0.5918 cons 0.16231 | 294 img/s
+CYCLE 1 val AUC teacher synapse3d=0.5057 | mean teacher 0.5057 student 0.5553 | best 0.5057 @ 1 | 5s
+	cycle 2/100 synapsemnist3d head=0 lr=2.58e-05 m=0.90002 w_cons=0.000 [20/20] loss 0.5961 cls 0.5961 cons 0.65680 | 404 img/s
+CYCLE 2 val AUC teacher synapse3d=0.5310 | mean teacher 0.5310 student 0.6616 | best 0.5310 @ 2 | 5s
+	cycle 3/100 synapsemnist3d head=0 lr=5.05e-05 m=0.90010 w_cons=0.000 [20/20] loss 0.6086 cls 0.6087 cons 0.38921 | 404 img/s
+CYCLE 3 val AUC teacher synapse3d=0.6026 | mean teacher 0.6026 student 0.6486 | best 0.6026 @ 3 | 4s
+	cycle 4/100 synapsemnist3d head=0 lr=7.52e-05 m=0.90022 w_cons=0.001 [20/20] loss 0.5874 cls 0.5877 cons 0.24866 | 404 img/s
+CYCLE 4 val AUC teacher synapse3d=0.6311 | mean teacher 0.6311 student 0.6224 | best 0.6311 @ 4 | 4s
+	cycle 5/100 synapsemnist3d head=0 lr=1.00e-04 m=0.90039 w_cons=0.002 [20/20] loss 0.5821 cls 0.5831 cons 0.09294 | 404 img/s
+CYCLE 5 val AUC teacher synapse3d=0.6567 | mean teacher 0.6567 student 0.6278 | best 0.6567 @ 5 | 4s
+	cycle 6/100 synapsemnist3d head=0 lr=1.00e-04 m=0.90062 w_cons=0.003 [20/20] loss 0.5868 cls 0.5884 cons 0.05552 | 400 img/s
+CYCLE 6 val AUC teacher synapse3d=0.6844 | mean teacher 0.6844 student 0.5944 | best 0.6844 @ 6 | 4s
+	cycle 7/100 synapsemnist3d head=0 lr=9.99e-05 m=0.90089 w_cons=0.004 [20/20] loss 0.5831 cls 0.5856 cons 0.03164 | 405 img/s
+CYCLE 7 val AUC teacher synapse3d=0.6507 | mean teacher 0.6507 student 0.5920 | best 0.6844 @ 6 | 4s
+	cycle 8/100 synapsemnist3d head=0 lr=9.98e-05 m=0.90120 w_cons=0.006 [20/20] loss 0.5492 cls 0.5523 cons 0.02756 | 401 img/s
+CYCLE 8 val AUC teacher synapse3d=0.6354 | mean teacher 0.6354 student 0.5966 | best 0.6844 @ 6 | 4s
+	cycle 9/100 synapsemnist3d head=0 lr=9.96e-05 m=0.90157 w_cons=0.008 [20/20] loss 0.5566 cls 0.5609 cons 0.01655 | 400 img/s
+CYCLE 9 val AUC teacher synapse3d=0.6210 | mean teacher 0.6210 student 0.6093 | best 0.6844 @ 6 | 4s
+	cycle 10/100 synapsemnist3d head=0 lr=9.93e-05 m=0.90199 w_cons=0.010 [20/20] loss 0.5576 cls 0.5629 cons 0.02909 | 410 img/s
+CYCLE 10 val AUC teacher synapse3d=0.6167 | mean teacher 0.6167 student 0.6428 | best 0.6844 @ 6 | 4s
+	cycle 11/100 synapsemnist3d head=0 lr=9.90e-05 m=0.90245 w_cons=0.012 [20/20] loss 0.5497 cls 0.5563 cons 0.01714 | 402 img/s
+CYCLE 11 val AUC teacher synapse3d=0.6173 | mean teacher 0.6173 student 0.6590 | best 0.6844 @ 6 | 4s
+	cycle 12/100 synapsemnist3d head=0 lr=9.87e-05 m=0.90296 w_cons=0.015 [20/20] loss 0.5481 cls 0.5562 cons 0.01113 | 398 img/s
+CYCLE 12 val AUC teacher synapse3d=0.6144 | mean teacher 0.6144 student 0.6178 | best 0.6844 @ 6 | 4s
+	cycle 13/100 synapsemnist3d head=0 lr=9.83e-05 m=0.90351 w_cons=0.018 [20/20] loss 0.5261 cls 0.5353 cons 0.01296 | 412 img/s
+CYCLE 13 val AUC teacher synapse3d=0.6125 | mean teacher 0.6125 student 0.6258 | best 0.6844 @ 6 | 4s
+	cycle 14/100 synapsemnist3d head=0 lr=9.78e-05 m=0.90411 w_cons=0.021 [20/20] loss 0.5381 cls 0.5491 cons 0.01160 | 401 img/s
+CYCLE 14 val AUC teacher synapse3d=0.6145 | mean teacher 0.6145 student 0.6331 | best 0.6844 @ 6 | 4s
+	cycle 15/100 synapsemnist3d head=0 lr=9.73e-05 m=0.90476 w_cons=0.024 [20/20] loss 0.5324 cls 0.5451 cons 0.01091 | 398 img/s
+CYCLE 15 val AUC teacher synapse3d=0.6172 | mean teacher 0.6172 student 0.6293 | best 0.6844 @ 6 | 4s
+	cycle 16/100 synapsemnist3d head=0 lr=9.68e-05 m=0.90545 w_cons=0.027 [20/20] loss 0.5157 cls 0.5299 cons 0.01088 | 395 img/s
+CYCLE 16 val AUC teacher synapse3d=0.6170 | mean teacher 0.6170 student 0.6185 | best 0.6844 @ 6 | 4s
+	cycle 17/100 synapsemnist3d head=0 lr=9.62e-05 m=0.90618 w_cons=0.031 [20/20] loss 0.5276 cls 0.5440 cons 0.01257 | 403 img/s
+CYCLE 17 val AUC teacher synapse3d=0.6131 | mean teacher 0.6131 student 0.6156 | best 0.6844 @ 6 | 4s
+	cycle 18/100 synapsemnist3d head=0 lr=9.55e-05 m=0.90696 w_cons=0.035 [20/20] loss 0.5334 cls 0.5522 cons 0.01242 | 407 img/s
+CYCLE 18 val AUC teacher synapse3d=0.6134 | mean teacher 0.6134 student 0.6080 | best 0.6844 @ 6 | 4s
+	cycle 19/100 synapsemnist3d head=0 lr=9.48e-05 m=0.90778 w_cons=0.039 [20/20] loss 0.4968 cls 0.5161 cons 0.02030 | 412 img/s
+CYCLE 19 val AUC teacher synapse3d=0.6124 | mean teacher 0.6124 student 0.6059 | best 0.6844 @ 6 | 4s
+	cycle 20/100 synapsemnist3d head=0 lr=9.40e-05 m=0.90865 w_cons=0.043 [20/20] loss 0.4976 cls 0.5195 cons 0.01244 | 403 img/s
+CYCLE 20 val AUC teacher synapse3d=0.6143 | mean teacher 0.6143 student 0.6171 | best 0.6844 @ 6 | 4s
+	cycle 21/100 synapsemnist3d head=0 lr=9.32e-05 m=0.90955 w_cons=0.048 [20/20] loss 0.4770 cls 0.5004 cons 0.01124 | 408 img/s
+CYCLE 21 val AUC teacher synapse3d=0.6149 | mean teacher 0.6149 student 0.6184 | best 0.6844 @ 6 | 4s
+	cycle 22/100 synapsemnist3d head=0 lr=9.24e-05 m=0.91049 w_cons=0.052 [20/20] loss 0.5226 cls 0.5508 cons 0.01355 | 386 img/s
+CYCLE 22 val AUC teacher synapse3d=0.6142 | mean teacher 0.6142 student 0.6147 | best 0.6844 @ 6 | 4s
+	cycle 23/100 synapsemnist3d head=0 lr=9.15e-05 m=0.91147 w_cons=0.057 [20/20] loss 0.4897 cls 0.5189 cons 0.01029 | 398 img/s
+CYCLE 23 val AUC teacher synapse3d=0.6147 | mean teacher 0.6147 student 0.6203 | best 0.6844 @ 6 | 4s
+	cycle 24/100 synapsemnist3d head=0 lr=9.05e-05 m=0.91249 w_cons=0.062 [20/20] loss 0.4761 cls 0.5073 cons 0.00816 | 405 img/s
+CYCLE 24 val AUC teacher synapse3d=0.6148 | mean teacher 0.6148 student 0.6284 | best 0.6844 @ 6 | 4s
+	cycle 25/100 synapsemnist3d head=0 lr=8.96e-05 m=0.91355 w_cons=0.068 [20/20] loss 0.4865 cls 0.5214 cons 0.00661 | 408 img/s
+CYCLE 25 val AUC teacher synapse3d=0.6175 | mean teacher 0.6175 student 0.6329 | best 0.6844 @ 6 | 4s
+	cycle 26/100 synapsemnist3d head=0 lr=8.85e-05 m=0.91464 w_cons=0.073 [20/20] loss 0.4812 cls 0.5187 cons 0.00692 | 392 img/s
+CYCLE 26 val AUC teacher synapse3d=0.6196 | mean teacher 0.6196 student 0.6305 | best 0.6844 @ 6 | 4s
+	cycle 27/100 synapsemnist3d head=0 lr=8.75e-05 m=0.91577 w_cons=0.079 [20/20] loss 0.4710 cls 0.5108 cons 0.00616 | 404 img/s
+CYCLE 27 val AUC teacher synapse3d=0.6185 | mean teacher 0.6185 student 0.6290 | best 0.6844 @ 6 | 4s
+	cycle 28/100 synapsemnist3d head=0 lr=8.64e-05 m=0.91693 w_cons=0.085 [20/20] loss 0.4588 cls 0.5006 cons 0.00645 | 389 img/s
+CYCLE 28 val AUC teacher synapse3d=0.6198 | mean teacher 0.6198 student 0.6363 | best 0.6844 @ 6 | 4s
+	cycle 29/100 synapsemnist3d head=0 lr=8.52e-05 m=0.91813 w_cons=0.091 [20/20] loss 0.4632 cls 0.5086 cons 0.00697 | 388 img/s
+CYCLE 29 val AUC teacher synapse3d=0.6226 | mean teacher 0.6226 student 0.6389 | best 0.6844 @ 6 | 4s
+	cycle 30/100 synapsemnist3d head=0 lr=8.40e-05 m=0.91935 w_cons=0.097 [20/20] loss 0.4528 cls 0.5006 cons 0.00695 | 411 img/s
+CYCLE 30 val AUC teacher synapse3d=0.6272 | mean teacher 0.6272 student 0.6445 | best 0.6844 @ 6 | 4s
+	cycle 31/100 synapsemnist3d head=0 lr=8.28e-05 m=0.92061 w_cons=0.103 [20/20] loss 0.4517 cls 0.5029 cons 0.00619 | 411 img/s
+CYCLE 31 val AUC teacher synapse3d=0.6265 | mean teacher 0.6265 student 0.6479 | best 0.6844 @ 6 | 4s
+	cycle 32/100 synapsemnist3d head=0 lr=8.15e-05 m=0.92190 w_cons=0.109 [20/20] loss 0.4404 cls 0.4934 cons 0.00886 | 406 img/s
+CYCLE 32 val AUC teacher synapse3d=0.6266 | mean teacher 0.6266 student 0.6621 | best 0.6844 @ 6 | 4s
+	cycle 33/100 synapsemnist3d head=0 lr=8.03e-05 m=0.92321 w_cons=0.116 [20/20] loss 0.4330 cls 0.4889 cons 0.00723 | 410 img/s
+CYCLE 33 val AUC teacher synapse3d=0.6275 | mean teacher 0.6275 student 0.6394 | best 0.6844 @ 6 | 4s
+	cycle 34/100 synapsemnist3d head=0 lr=7.89e-05 m=0.92455 w_cons=0.123 [20/20] loss 0.4305 cls 0.4899 cons 0.00611 | 400 img/s
+CYCLE 34 val AUC teacher synapse3d=0.6282 | mean teacher 0.6282 student 0.6683 | best 0.6844 @ 6 | 4s
+	cycle 35/100 synapsemnist3d head=0 lr=7.76e-05 m=0.92591 w_cons=0.130 [20/20] loss 0.4527 cls 0.5190 cons 0.00775 | 406 img/s
+CYCLE 35 val AUC teacher synapse3d=0.6286 | mean teacher 0.6286 student 0.6467 | best 0.6844 @ 6 | 4s
+	cycle 36/100 synapsemnist3d head=0 lr=7.62e-05 m=0.92730 w_cons=0.137 [20/20] loss 0.4335 cls 0.5010 cons 0.00591 | 393 img/s
+CYCLE 36 val AUC teacher synapse3d=0.6295 | mean teacher 0.6295 student 0.6451 | best 0.6844 @ 6 | 4s
+	cycle 37/100 synapsemnist3d head=0 lr=7.48e-05 m=0.92871 w_cons=0.144 [20/20] loss 0.4472 cls 0.5212 cons 0.00602 | 407 img/s
+CYCLE 37 val AUC teacher synapse3d=0.6316 | mean teacher 0.6316 student 0.6451 | best 0.6844 @ 6 | 4s
+	cycle 38/100 synapsemnist3d head=0 lr=7.33e-05 m=0.93014 w_cons=0.151 [20/20] loss 0.4270 cls 0.5014 cons 0.00768 | 407 img/s
+CYCLE 38 val AUC teacher synapse3d=0.6321 | mean teacher 0.6321 student 0.6531 | best 0.6844 @ 6 | 4s
+	cycle 39/100 synapsemnist3d head=0 lr=7.19e-05 m=0.93159 w_cons=0.158 [20/20] loss 0.3996 cls 0.4735 cons 0.00549 | 413 img/s
+CYCLE 39 val AUC teacher synapse3d=0.6332 | mean teacher 0.6332 student 0.6672 | best 0.6844 @ 6 | 4s
+	cycle 40/100 synapsemnist3d head=0 lr=7.04e-05 m=0.93306 w_cons=0.165 [20/20] loss 0.4053 cls 0.4844 cons 0.00577 | 369 img/s
+CYCLE 40 val AUC teacher synapse3d=0.6356 | mean teacher 0.6356 student 0.6832 | best 0.6844 @ 6 | 5s
+	cycle 41/100 synapsemnist3d head=0 lr=6.89e-05 m=0.93455 w_cons=0.173 [20/20] loss 0.3962 cls 0.4780 cons 0.00439 | 396 img/s
+CYCLE 41 val AUC teacher synapse3d=0.6386 | mean teacher 0.6386 student 0.6829 | best 0.6844 @ 6 | 4s
+	cycle 42/100 synapsemnist3d head=0 lr=6.73e-05 m=0.93605 w_cons=0.180 [20/20] loss 0.3946 cls 0.4802 cons 0.00541 | 407 img/s
+CYCLE 42 val AUC teacher synapse3d=0.6407 | mean teacher 0.6407 student 0.6777 | best 0.6844 @ 6 | 4s
+	cycle 43/100 synapsemnist3d head=0 lr=6.58e-05 m=0.93757 w_cons=0.188 [20/20] loss 0.3878 cls 0.4762 cons 0.00557 | 407 img/s
+CYCLE 43 val AUC teacher synapse3d=0.6427 | mean teacher 0.6427 student 0.6864 | best 0.6844 @ 6 | 4s
+	cycle 44/100 synapsemnist3d head=0 lr=6.42e-05 m=0.93909 w_cons=0.195 [20/20] loss 0.3890 cls 0.4823 cons 0.00463 | 401 img/s
+CYCLE 44 val AUC teacher synapse3d=0.6448 | mean teacher 0.6448 student 0.6715 | best 0.6844 @ 6 | 4s
+	cycle 45/100 synapsemnist3d head=0 lr=6.27e-05 m=0.94063 w_cons=0.203 [20/20] loss 0.3983 cls 0.4986 cons 0.00496 | 411 img/s
+CYCLE 45 val AUC teacher synapse3d=0.6455 | mean teacher 0.6455 student 0.6714 | best 0.6844 @ 6 | 4s
+	cycle 46/100 synapsemnist3d head=0 lr=6.11e-05 m=0.94218 w_cons=0.211 [20/20] loss 0.3676 cls 0.4646 cons 0.00474 | 398 img/s
+CYCLE 46 val AUC teacher synapse3d=0.6477 | mean teacher 0.6477 student 0.6778 | best 0.6844 @ 6 | 4s
+	cycle 47/100 synapsemnist3d head=0 lr=5.95e-05 m=0.94373 w_cons=0.219 [20/20] loss 0.3650 cls 0.4657 cons 0.00517 | 405 img/s
+CYCLE 47 val AUC teacher synapse3d=0.6513 | mean teacher 0.6513 student 0.7087 | best 0.6844 @ 6 | 4s
+	cycle 48/100 synapsemnist3d head=0 lr=5.78e-05 m=0.94529 w_cons=0.226 [20/20] loss 0.3577 cls 0.4611 cons 0.00461 | 407 img/s
+CYCLE 48 val AUC teacher synapse3d=0.6536 | mean teacher 0.6536 student 0.6944 | best 0.6844 @ 6 | 4s
+	cycle 49/100 synapsemnist3d head=0 lr=5.62e-05 m=0.94686 w_cons=0.234 [20/20] loss 0.3441 cls 0.4480 cons 0.00447 | 406 img/s
+CYCLE 49 val AUC teacher synapse3d=0.6543 | mean teacher 0.6543 student 0.6978 | best 0.6844 @ 6 | 4s
+	cycle 50/100 synapsemnist3d head=0 lr=5.46e-05 m=0.94843 w_cons=0.242 [20/20] loss 0.3422 cls 0.4499 cons 0.00511 | 410 img/s
+CYCLE 50 val AUC teacher synapse3d=0.6575 | mean teacher 0.6575 student 0.6933 | best 0.6844 @ 6 | 4s
+	cycle 51/100 synapsemnist3d head=0 lr=5.30e-05 m=0.95000 w_cons=0.250 [20/20] loss 0.3567 cls 0.4741 cons 0.00463 | 398 img/s
+CYCLE 51 val AUC teacher synapse3d=0.6596 | mean teacher 0.6596 student 0.7153 | best 0.6844 @ 6 | 4s
+	cycle 52/100 synapsemnist3d head=0 lr=5.13e-05 m=0.95157 w_cons=0.258 [20/20] loss 0.3335 cls 0.4477 cons 0.00471 | 399 img/s
+CYCLE 52 val AUC teacher synapse3d=0.6612 | mean teacher 0.6612 student 0.6855 | best 0.6844 @ 6 | 4s
+	cycle 53/100 synapsemnist3d head=0 lr=4.97e-05 m=0.95314 w_cons=0.266 [20/20] loss 0.3351 cls 0.4547 cons 0.00454 | 397 img/s
+CYCLE 53 val AUC teacher synapse3d=0.6637 | mean teacher 0.6637 student 0.7172 | best 0.6844 @ 6 | 4s
+	cycle 54/100 synapsemnist3d head=0 lr=4.80e-05 m=0.95471 w_cons=0.274 [20/20] loss 0.3427 cls 0.4699 cons 0.00469 | 410 img/s
+CYCLE 54 val AUC teacher synapse3d=0.6625 | mean teacher 0.6625 student 0.6533 | best 0.6844 @ 6 | 4s
+	cycle 55/100 synapsemnist3d head=0 lr=4.64e-05 m=0.95627 w_cons=0.281 [20/20] loss 0.3243 cls 0.4496 cons 0.00438 | 407 img/s
+CYCLE 55 val AUC teacher synapse3d=0.6641 | mean teacher 0.6641 student 0.6813 | best 0.6844 @ 6 | 4s
+	cycle 56/100 synapsemnist3d head=0 lr=4.48e-05 m=0.95782 w_cons=0.289 [20/20] loss 0.3046 cls 0.4267 cons 0.00441 | 400 img/s
+CYCLE 56 val AUC teacher synapse3d=0.6659 | mean teacher 0.6659 student 0.7010 | best 0.6844 @ 6 | 4s
+	cycle 57/100 synapsemnist3d head=0 lr=4.32e-05 m=0.95937 w_cons=0.297 [20/20] loss 0.3076 cls 0.4354 cons 0.00504 | 417 img/s
+CYCLE 57 val AUC teacher synapse3d=0.6669 | mean teacher 0.6669 student 0.7163 | best 0.6844 @ 6 | 4s
+	cycle 58/100 synapsemnist3d head=0 lr=4.15e-05 m=0.96091 w_cons=0.305 [20/20] loss 0.3061 cls 0.4378 cons 0.00529 | 399 img/s
+CYCLE 58 val AUC teacher synapse3d=0.6684 | mean teacher 0.6684 student 0.6947 | best 0.6844 @ 6 | 4s
+	cycle 59/100 synapsemnist3d head=0 lr=3.99e-05 m=0.96243 w_cons=0.312 [20/20] loss 0.3061 cls 0.4428 cons 0.00483 | 388 img/s
+CYCLE 59 val AUC teacher synapse3d=0.6699 | mean teacher 0.6699 student 0.7109 | best 0.6844 @ 6 | 4s
+	cycle 60/100 synapsemnist3d head=0 lr=3.83e-05 m=0.96395 w_cons=0.320 [20/20] loss 0.3022 cls 0.4419 cons 0.00493 | 410 img/s
+CYCLE 60 val AUC teacher synapse3d=0.6720 | mean teacher 0.6720 student 0.7155 | best 0.6844 @ 6 | 4s
+	cycle 61/100 synapsemnist3d head=0 lr=3.68e-05 m=0.96545 w_cons=0.327 [20/20] loss 0.2911 cls 0.4306 cons 0.00436 | 403 img/s
+CYCLE 61 val AUC teacher synapse3d=0.6728 | mean teacher 0.6728 student 0.6854 | best 0.6844 @ 6 | 4s
+	cycle 62/100 synapsemnist3d head=0 lr=3.52e-05 m=0.96694 w_cons=0.335 [20/20] loss 0.3058 cls 0.4573 cons 0.00455 | 374 img/s
+CYCLE 62 val AUC teacher synapse3d=0.6743 | mean teacher 0.6743 student 0.7209 | best 0.6844 @ 6 | 4s
+	cycle 63/100 synapsemnist3d head=0 lr=3.37e-05 m=0.96841 w_cons=0.342 [20/20] loss 0.2966 cls 0.4480 cons 0.00548 | 406 img/s
+CYCLE 63 val AUC teacher synapse3d=0.6742 | mean teacher 0.6742 student 0.7088 | best 0.6844 @ 6 | 4s
+	cycle 64/100 synapsemnist3d head=0 lr=3.21e-05 m=0.96986 w_cons=0.349 [20/20] loss 0.2970 cls 0.4541 cons 0.00422 | 407 img/s
+CYCLE 64 val AUC teacher synapse3d=0.6748 | mean teacher 0.6748 student 0.6996 | best 0.6844 @ 6 | 4s
+	cycle 65/100 synapsemnist3d head=0 lr=3.06e-05 m=0.97129 w_cons=0.356 [20/20] loss 0.2946 cls 0.4551 cons 0.00469 | 407 img/s
+CYCLE 65 val AUC teacher synapse3d=0.6765 | mean teacher 0.6765 student 0.7033 | best 0.6844 @ 6 | 4s
+	cycle 66/100 synapsemnist3d head=0 lr=2.91e-05 m=0.97270 w_cons=0.363 [20/20] loss 0.2848 cls 0.4452 cons 0.00402 | 413 img/s
+CYCLE 66 val AUC teacher synapse3d=0.6776 | mean teacher 0.6776 student 0.7112 | best 0.6844 @ 6 | 4s
+	cycle 67/100 synapsemnist3d head=0 lr=2.77e-05 m=0.97409 w_cons=0.370 [20/20] loss 0.2638 cls 0.4165 cons 0.00429 | 406 img/s
+CYCLE 67 val AUC teacher synapse3d=0.6788 | mean teacher 0.6788 student 0.7208 | best 0.6844 @ 6 | 4s
+	cycle 68/100 synapsemnist3d head=0 lr=2.62e-05 m=0.97545 w_cons=0.377 [20/20] loss 0.2645 cls 0.4221 cons 0.00437 | 404 img/s
+CYCLE 68 val AUC teacher synapse3d=0.6796 | mean teacher 0.6796 student 0.7051 | best 0.6844 @ 6 | 4s
+	cycle 69/100 synapsemnist3d head=0 lr=2.48e-05 m=0.97679 w_cons=0.384 [20/20] loss 0.2600 cls 0.4193 cons 0.00450 | 392 img/s
+CYCLE 69 val AUC teacher synapse3d=0.6800 | mean teacher 0.6800 student 0.7081 | best 0.6844 @ 6 | 4s
+	cycle 70/100 synapsemnist3d head=0 lr=2.34e-05 m=0.97810 w_cons=0.391 [20/20] loss 0.2569 cls 0.4189 cons 0.00404 | 398 img/s
+CYCLE 70 val AUC teacher synapse3d=0.6806 | mean teacher 0.6806 student 0.7064 | best 0.6844 @ 6 | 4s
+	cycle 71/100 synapsemnist3d head=0 lr=2.21e-05 m=0.97939 w_cons=0.397 [20/20] loss 0.2542 cls 0.4186 cons 0.00449 | 407 img/s
+CYCLE 71 val AUC teacher synapse3d=0.6823 | mean teacher 0.6823 student 0.7075 | best 0.6844 @ 6 | 4s
+	cycle 72/100 synapsemnist3d head=0 lr=2.07e-05 m=0.98065 w_cons=0.403 [20/20] loss 0.2520 cls 0.4193 cons 0.00434 | 400 img/s
+CYCLE 72 val AUC teacher synapse3d=0.6827 | mean teacher 0.6827 student 0.7060 | best 0.6844 @ 6 | 4s
+	cycle 73/100 synapsemnist3d head=0 lr=1.95e-05 m=0.98187 w_cons=0.409 [20/20] loss 0.2458 cls 0.4134 cons 0.00408 | 394 img/s
+CYCLE 73 val AUC teacher synapse3d=0.6834 | mean teacher 0.6834 student 0.7050 | best 0.6844 @ 6 | 4s
+	cycle 74/100 synapsemnist3d head=0 lr=1.82e-05 m=0.98307 w_cons=0.415 [20/20] loss 0.2379 cls 0.4036 cons 0.00467 | 402 img/s
+CYCLE 74 val AUC teacher synapse3d=0.6839 | mean teacher 0.6839 student 0.7107 | best 0.6844 @ 6 | 4s
+	cycle 75/100 synapsemnist3d head=0 lr=1.70e-05 m=0.98423 w_cons=0.421 [20/20] loss 0.2421 cls 0.4148 cons 0.00469 | 406 img/s
+CYCLE 75 val AUC teacher synapse3d=0.6848 | mean teacher 0.6848 student 0.7078 | best 0.6848 @ 75 | 5s
+	cycle 76/100 synapsemnist3d head=0 lr=1.58e-05 m=0.98536 w_cons=0.427 [20/20] loss 0.2419 cls 0.4190 cons 0.00405 | 412 img/s
+CYCLE 76 val AUC teacher synapse3d=0.6856 | mean teacher 0.6856 student 0.7049 | best 0.6856 @ 76 | 4s
+	cycle 77/100 synapsemnist3d head=0 lr=1.46e-05 m=0.98645 w_cons=0.432 [20/20] loss 0.2304 cls 0.4026 cons 0.00412 | 406 img/s
+CYCLE 77 val AUC teacher synapse3d=0.6866 | mean teacher 0.6866 student 0.6969 | best 0.6866 @ 77 | 4s
+	cycle 78/100 synapsemnist3d head=0 lr=1.35e-05 m=0.98751 w_cons=0.438 [20/20] loss 0.2367 cls 0.4176 cons 0.00416 | 402 img/s
+CYCLE 78 val AUC teacher synapse3d=0.6866 | mean teacher 0.6866 student 0.7077 | best 0.6866 @ 77 | 4s
+	cycle 79/100 synapsemnist3d head=0 lr=1.25e-05 m=0.98853 w_cons=0.443 [20/20] loss 0.2331 cls 0.4146 cons 0.00450 | 405 img/s
+CYCLE 79 val AUC teacher synapse3d=0.6871 | mean teacher 0.6871 student 0.7067 | best 0.6871 @ 79 | 5s
+	cycle 80/100 synapsemnist3d head=0 lr=1.14e-05 m=0.98951 w_cons=0.448 [20/20] loss 0.2296 cls 0.4120 cons 0.00443 | 409 img/s
+CYCLE 80 val AUC teacher synapse3d=0.6883 | mean teacher 0.6883 student 0.7117 | best 0.6883 @ 80 | 4s
+	cycle 81/100 synapsemnist3d head=0 lr=1.05e-05 m=0.99045 w_cons=0.452 [20/20] loss 0.2222 cls 0.4023 cons 0.00413 | 409 img/s
+CYCLE 81 val AUC teacher synapse3d=0.6881 | mean teacher 0.6881 student 0.7041 | best 0.6883 @ 80 | 4s
+	cycle 82/100 synapsemnist3d head=0 lr=9.51e-06 m=0.99135 w_cons=0.457 [20/20] loss 0.2145 cls 0.3915 cons 0.00412 | 393 img/s
+CYCLE 82 val AUC teacher synapse3d=0.6882 | mean teacher 0.6882 student 0.7033 | best 0.6883 @ 80 | 4s
+	cycle 83/100 synapsemnist3d head=0 lr=8.62e-06 m=0.99222 w_cons=0.461 [20/20] loss 0.2097 cls 0.3852 cons 0.00456 | 400 img/s
+CYCLE 83 val AUC teacher synapse3d=0.6887 | mean teacher 0.6887 student 0.7079 | best 0.6887 @ 83 | 5s
+	cycle 84/100 synapsemnist3d head=0 lr=7.77e-06 m=0.99304 w_cons=0.465 [20/20] loss 0.2109 cls 0.3900 cons 0.00493 | 411 img/s
+CYCLE 84 val AUC teacher synapse3d=0.6883 | mean teacher 0.6883 student 0.7061 | best 0.6887 @ 83 | 4s
+	cycle 85/100 synapsemnist3d head=0 lr=6.97e-06 m=0.99382 w_cons=0.469 [20/20] loss 0.2213 cls 0.4126 cons 0.00468 | 395 img/s
+CYCLE 85 val AUC teacher synapse3d=0.6894 | mean teacher 0.6894 student 0.7181 | best 0.6894 @ 85 | 5s
+	cycle 86/100 synapsemnist3d head=0 lr=6.21e-06 m=0.99455 w_cons=0.473 [20/20] loss 0.2116 cls 0.3976 cons 0.00412 | 406 img/s
+CYCLE 86 val AUC teacher synapse3d=0.6899 | mean teacher 0.6899 student 0.7155 | best 0.6899 @ 86 | 5s
+	cycle 87/100 synapsemnist3d head=0 lr=5.50e-06 m=0.99524 w_cons=0.476 [20/20] loss 0.2076 cls 0.3923 cons 0.00435 | 405 img/s
+CYCLE 87 val AUC teacher synapse3d=0.6902 | mean teacher 0.6902 student 0.7149 | best 0.6902 @ 87 | 5s
+	cycle 88/100 synapsemnist3d head=0 lr=4.85e-06 m=0.99589 w_cons=0.479 [20/20] loss 0.2163 cls 0.4116 cons 0.00434 | 413 img/s
+CYCLE 88 val AUC teacher synapse3d=0.6902 | mean teacher 0.6902 student 0.7166 | best 0.6902 @ 87 | 4s
+	cycle 89/100 synapsemnist3d head=0 lr=4.24e-06 m=0.99649 w_cons=0.482 [20/20] loss 0.2158 cls 0.4127 cons 0.00460 | 403 img/s
+CYCLE 89 val AUC teacher synapse3d=0.6905 | mean teacher 0.6905 student 0.7074 | best 0.6905 @ 89 | 4s
+	cycle 90/100 synapsemnist3d head=0 lr=3.68e-06 m=0.99704 w_cons=0.485 [20/20] loss 0.1997 cls 0.3840 cons 0.00425 | 412 img/s
+CYCLE 90 val AUC teacher synapse3d=0.6900 | mean teacher 0.6900 student 0.7086 | best 0.6905 @ 89 | 4s
+	cycle 91/100 synapsemnist3d head=0 lr=3.18e-06 m=0.99755 w_cons=0.488 [20/20] loss 0.2042 cls 0.3949 cons 0.00394 | 407 img/s
+CYCLE 91 val AUC teacher synapse3d=0.6902 | mean teacher 0.6902 student 0.7076 | best 0.6905 @ 89 | 4s
+	cycle 92/100 synapsemnist3d head=0 lr=2.72e-06 m=0.99801 w_cons=0.490 [20/20] loss 0.2027 cls 0.3933 cons 0.00444 | 417 img/s
+CYCLE 92 val AUC teacher synapse3d=0.6902 | mean teacher 0.6902 student 0.7067 | best 0.6905 @ 89 | 4s
+	cycle 93/100 synapsemnist3d head=0 lr=2.32e-06 m=0.99843 w_cons=0.492 [20/20] loss 0.2004 cls 0.3908 cons 0.00399 | 410 img/s
+CYCLE 93 val AUC teacher synapse3d=0.6898 | mean teacher 0.6898 student 0.7072 | best 0.6905 @ 89 | 4s
+	cycle 94/100 synapsemnist3d head=0 lr=1.97e-06 m=0.99880 w_cons=0.494 [20/20] loss 0.2045 cls 0.4001 cons 0.00426 | 404 img/s
+CYCLE 94 val AUC teacher synapse3d=0.6905 | mean teacher 0.6905 student 0.7083 | best 0.6905 @ 89 | 4s
+	cycle 95/100 synapsemnist3d head=0 lr=1.68e-06 m=0.99911 w_cons=0.496 [20/20] loss 0.2001 cls 0.3921 cons 0.00460 | 388 img/s
+CYCLE 95 val AUC teacher synapse3d=0.6905 | mean teacher 0.6905 student 0.7070 | best 0.6905 @ 89 | 4s
+	cycle 96/100 synapsemnist3d head=0 lr=1.43e-06 m=0.99938 w_cons=0.497 [20/20] loss 0.1947 cls 0.3828 cons 0.00427 | 389 img/s
+CYCLE 96 val AUC teacher synapse3d=0.6904 | mean teacher 0.6904 student 0.7069 | best 0.6905 @ 89 | 4s
+	cycle 97/100 synapsemnist3d head=0 lr=1.24e-06 m=0.99961 w_cons=0.498 [20/20] loss 0.1887 cls 0.3718 cons 0.00419 | 408 img/s
+CYCLE 97 val AUC teacher synapse3d=0.6907 | mean teacher 0.6907 student 0.7050 | best 0.6907 @ 97 | 5s
+	cycle 98/100 synapsemnist3d head=0 lr=1.11e-06 m=0.99978 w_cons=0.499 [20/20] loss 0.1968 cls 0.3885 cons 0.00435 | 404 img/s
+CYCLE 98 val AUC teacher synapse3d=0.6904 | mean teacher 0.6904 student 0.7072 | best 0.6907 @ 97 | 4s
+	cycle 99/100 synapsemnist3d head=0 lr=1.03e-06 m=0.99990 w_cons=0.500 [20/20] loss 0.1982 cls 0.3918 cons 0.00422 | 406 img/s
+CYCLE 99 val AUC teacher synapse3d=0.6905 | mean teacher 0.6905 student 0.7089 | best 0.6907 @ 97 | 4s
+	cycle 100/100 synapsemnist3d head=0 lr=1.00e-06 m=0.99998 w_cons=0.500 [20/20] loss 0.1933 cls 0.3821 cons 0.00435 | 400 img/s
+CYCLE 100 val AUC teacher synapse3d=0.6903 | mean teacher 0.6903 student 0.7086 | best 0.6907 @ 97 | 4s
+
+TEST (%)  AUC / ACC, delta vs single-dataset ViT-B/16 (10-seed mean)
+dataset                         teacher_best(c97)               teacher_last(c100)               student_last(c100)          single
+synapsemnist3d     79.82 (+12.12)   77.27 ( +4.03)   79.80 (+12.10)   77.27 ( +4.03)   80.83 (+13.13)   77.84 ( +4.60)   67.70   73.24
+CYCLIC DONE in 537s this job; results in /scratch/nugra/medmnistplus_runs/cyclic/ablation3d_synapsemnist3d_seed252139603

@@ -1,0 +1,27 @@
+RUN dataset=organmnist3d seed=115149041 dim=3d node=sg022 gpu=NVIDIA A100-SXM4-80GB
+weights tag: augreg2_in21k_ft_in1k
+	Run Details: dataset=organmnist3d size=28 patch=4 seed=115149041 task=multi-class classes=11
+		Epoch 0: train loss 2.4286 | val loss 1.9858 ACC 0.2919 AUC 0.8564 | best epoch 0 | 18.9s
+		Epoch 1: train loss 1.8285 | val loss 1.7079 ACC 0.2857 AUC 0.9120 | best epoch 1 | 12.8s
+		Epoch 2: train loss 1.5111 | val loss 1.0381 ACC 0.5031 AUC 0.9540 | best epoch 2 | 12.6s
+		Epoch 3: train loss 1.1346 | val loss 0.9385 ACC 0.5901 AUC 0.9677 | best epoch 3 | 12.5s
+		Epoch 4: train loss 0.9252 | val loss 1.0024 ACC 0.5963 AUC 0.9747 | best epoch 3 | 12.9s
+		Epoch 5: train loss 0.8997 | val loss 0.7462 ACC 0.7826 AUC 0.9820 | best epoch 5 | 12.6s
+		Epoch 6: train loss 0.8270 | val loss 0.6693 ACC 0.7267 AUC 0.9851 | best epoch 6 | 12.5s
+		Epoch 7: train loss 0.5001 | val loss 1.0769 ACC 0.7143 AUC 0.9751 | best epoch 6 | 12.5s
+		Epoch 8: train loss 0.5142 | val loss 0.6002 ACC 0.7702 AUC 0.9904 | best epoch 8 | 12.8s
+		Epoch 9: train loss 0.4267 | val loss 0.5631 ACC 0.7826 AUC 0.9922 | best epoch 9 | 12.5s
+		Epoch 10: train loss 0.3008 | val loss 0.6243 ACC 0.8075 AUC 0.9928 | best epoch 9 | 12.5s
+		Epoch 11: train loss 0.3651 | val loss 0.7353 ACC 0.7764 AUC 0.9884 | best epoch 9 | 12.5s
+		Epoch 12: train loss 0.4749 | val loss 0.3148 ACC 0.8696 AUC 0.9960 | best epoch 12 | 12.6s
+		Epoch 13: train loss 0.2668 | val loss 0.4103 ACC 0.8634 AUC 0.9942 | best epoch 12 | 12.6s
+		Epoch 14: train loss 0.2110 | val loss 0.3603 ACC 0.8696 AUC 0.9955 | best epoch 12 | 12.6s
+		Epoch 15: train loss 0.2322 | val loss 0.4073 ACC 0.8571 AUC 0.9971 | best epoch 12 | 12.6s
+		Epoch 16: train loss 0.1436 | val loss 0.4733 ACC 0.8820 AUC 0.9943 | best epoch 12 | 12.5s
+		Epoch 17: train loss 0.0650 | val loss 0.5513 ACC 0.8882 AUC 0.9902 | best epoch 12 | 12.5s
+	Early stopping!
+	Run the evaluation ...
+			ACC: 0.7918032786885246
+			AUC: 0.9807662556385369
+	Finished current run.
+	Elapsed time: 241.5s

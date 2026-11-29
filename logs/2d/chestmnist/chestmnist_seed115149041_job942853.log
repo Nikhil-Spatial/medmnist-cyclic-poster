@@ -1,0 +1,109 @@
+RUN dataset=chestmnist seed=115149041 node=sg237 gpu=NVIDIA A100-SXM4-80GB
+weights tag: augreg2_in21k_ft_in1k
+	Run Details:
+		Dataset: chestmnist
+		Image size: 224
+		Training procedure: endToEnd
+		Architecture: vit_base_patch16_224
+		Seed: 115149041
+	Seed:
+	Start training ...
+	Create the model ...
+	Initialize the model for the given training procedure ...
+	Create the optimizer and the learning rate scheduler ...
+	Define the loss function ...
+	Initialize helper variables ...
+	Run the training for 100 epochs ...
+		Epoch 0 of 100:
+			 Train:
+			 Evaluate:
+			Train Loss: 0.16935895916496532
+			Val Loss: 0.15966527265581218
+			ACC: 0.9490914647345702
+			AUC: 0.7758782886190921
+			Current best Val Loss: 0.15966527265581218
+			Current best Epoch: 0
+			Elapsed time for epoch: 00:08:58.31
+		Epoch 1 of 100:
+			 Train:
+			 Evaluate:
+			Train Loss: 0.1562003807302112
+			Val Loss: 0.16066563027826222
+			ACC: 0.9482128531954721
+			AUC: 0.7920182404449863
+			Current best Val Loss: 0.15966527265581218
+			Current best Epoch: 0
+			Elapsed time for epoch: 00:08:52.89
+		Epoch 2 of 100:
+			 Train:
+			 Evaluate:
+			Train Loss: 0.1497227520406392
+			Val Loss: 0.1537317098541693
+			ACC: 0.9490914647345702
+			AUC: 0.8014327047084632
+			Current best Val Loss: 0.1537317098541693
+			Current best Epoch: 2
+			Elapsed time for epoch: 00:08:59.98
+		Epoch 3 of 100:
+			 Train:
+			 Evaluate:
+			Train Loss: 0.14348788543649096
+			Val Loss: 0.15546584603461353
+			ACC: 0.948352921701705
+			AUC: 0.8018827698343706
+			Current best Val Loss: 0.1537317098541693
+			Current best Epoch: 2
+			Elapsed time for epoch: 00:08:55.02
+		Epoch 4 of 100:
+			 Train:
+			 Evaluate:
+			Train Loss: 0.1353451031599476
+			Val Loss: 0.1567683213136413
+			ACC: 0.9486967262170045
+			AUC: 0.8020924670359202
+			Current best Val Loss: 0.1537317098541693
+			Current best Epoch: 2
+			Elapsed time for epoch: 00:08:59.08
+		Epoch 5 of 100:
+			 Train:
+			 Evaluate:
+			Train Loss: 0.12426978206989138
+			Val Loss: 0.16145517473871057
+			ACC: 0.947996383685839
+			AUC: 0.7936871200757352
+			Current best Val Loss: 0.1537317098541693
+			Current best Epoch: 2
+			Elapsed time for epoch: 00:08:50.97
+		Epoch 6 of 100:
+			 Train:
+			 Evaluate:
+			Train Loss: 0.10881624715106702
+			Val Loss: 0.17359369891611012
+			ACC: 0.9440680987610304
+			AUC: 0.779085486949258
+			Current best Val Loss: 0.1537317098541693
+			Current best Epoch: 2
+			Elapsed time for epoch: 00:08:58.29
+		Epoch 7 of 100:
+			 Train:
+			 Evaluate:
+			Train Loss: 0.08875876227917473
+			Val Loss: 0.2011820064349608
+			ACC: 0.936969172195128
+			AUC: 0.763952289825143
+			Current best Val Loss: 0.1537317098541693
+			Current best Epoch: 2
+	Early stopping!
+	Save the trained model ...
+	Finished training.
+	Elapsed time for training: 01:11:30.39
+	Load the trained model ...
+/scratch/nugra/rethinking-model-prototyping-MedMNISTPlus/evaluate.py:64: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  checkpoint = torch.load(checkpoint_file, map_location='cpu')
+	Run the evaluation ...
+			ACC: 0.9477205137839027
+			AUC: 0.800485139749097
+	Finished evaluation.
+	Elapsed time for evaluation: 00:00:49.82
+	Finished current run.
+	Elapsed time: 01:12:56.92

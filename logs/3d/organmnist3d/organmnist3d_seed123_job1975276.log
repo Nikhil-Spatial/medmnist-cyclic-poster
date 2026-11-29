@@ -1,0 +1,36 @@
+RUN dataset=organmnist3d seed=123 dim=3d node=sg022 gpu=NVIDIA A100-SXM4-80GB
+weights tag: augreg2_in21k_ft_in1k
+	Run Details: dataset=organmnist3d size=28 patch=4 seed=123 task=multi-class classes=11
+		Epoch 0: train loss 2.1831 | val loss 1.5647 ACC 0.3913 AUC 0.9249 | best epoch 0 | 13.4s
+		Epoch 1: train loss 1.5644 | val loss 1.0903 ACC 0.5093 AUC 0.9464 | best epoch 1 | 12.6s
+		Epoch 2: train loss 1.2763 | val loss 1.3153 ACC 0.4348 AUC 0.9339 | best epoch 1 | 12.6s
+		Epoch 3: train loss 1.1248 | val loss 1.1840 ACC 0.4596 AUC 0.9515 | best epoch 1 | 12.6s
+		Epoch 4: train loss 1.0565 | val loss 0.8906 ACC 0.5839 AUC 0.9613 | best epoch 4 | 12.7s
+		Epoch 5: train loss 0.9152 | val loss 1.0627 ACC 0.6087 AUC 0.9550 | best epoch 4 | 12.7s
+		Epoch 6: train loss 0.8862 | val loss 0.7511 ACC 0.6522 AUC 0.9771 | best epoch 6 | 12.7s
+		Epoch 7: train loss 0.7685 | val loss 0.6926 ACC 0.7019 AUC 0.9839 | best epoch 7 | 12.6s
+		Epoch 8: train loss 0.6010 | val loss 0.7649 ACC 0.6832 AUC 0.9810 | best epoch 7 | 12.7s
+		Epoch 9: train loss 0.5023 | val loss 0.8099 ACC 0.6398 AUC 0.9849 | best epoch 7 | 12.6s
+		Epoch 10: train loss 0.4961 | val loss 0.6740 ACC 0.7081 AUC 0.9866 | best epoch 10 | 12.8s
+		Epoch 11: train loss 0.4460 | val loss 0.6293 ACC 0.7516 AUC 0.9877 | best epoch 11 | 12.6s
+		Epoch 12: train loss 0.2764 | val loss 0.4526 ACC 0.8634 AUC 0.9947 | best epoch 12 | 12.6s
+		Epoch 13: train loss 0.2947 | val loss 0.7988 ACC 0.7391 AUC 0.9908 | best epoch 12 | 12.7s
+		Epoch 14: train loss 0.3101 | val loss 0.3535 ACC 0.8385 AUC 0.9960 | best epoch 14 | 12.6s
+		Epoch 15: train loss 0.2571 | val loss 0.3654 ACC 0.8696 AUC 0.9964 | best epoch 14 | 12.5s
+		Epoch 16: train loss 0.2713 | val loss 0.4941 ACC 0.8385 AUC 0.9946 | best epoch 14 | 12.6s
+		Epoch 17: train loss 0.2146 | val loss 0.4685 ACC 0.8385 AUC 0.9960 | best epoch 14 | 12.6s
+		Epoch 18: train loss 0.1654 | val loss 0.3528 ACC 0.8944 AUC 0.9948 | best epoch 18 | 12.8s
+		Epoch 19: train loss 0.1201 | val loss 0.8067 ACC 0.8012 AUC 0.9952 | best epoch 18 | 12.5s
+		Epoch 20: train loss 0.2356 | val loss 0.2161 ACC 0.9317 AUC 0.9981 | best epoch 20 | 12.6s
+		Epoch 21: train loss 0.1258 | val loss 0.2050 ACC 0.9255 AUC 0.9985 | best epoch 21 | 12.7s
+		Epoch 22: train loss 0.0812 | val loss 0.3809 ACC 0.9068 AUC 0.9976 | best epoch 21 | 12.5s
+		Epoch 23: train loss 0.0400 | val loss 0.4038 ACC 0.8944 AUC 0.9962 | best epoch 21 | 12.6s
+		Epoch 24: train loss 0.0159 | val loss 0.3213 ACC 0.9130 AUC 0.9986 | best epoch 21 | 12.6s
+		Epoch 25: train loss 0.0122 | val loss 0.2677 ACC 0.9379 AUC 0.9985 | best epoch 21 | 12.6s
+		Epoch 26: train loss 0.0105 | val loss 0.2849 ACC 0.9441 AUC 0.9988 | best epoch 21 | 12.6s
+	Early stopping!
+	Run the evaluation ...
+			ACC: 0.8229508196721311
+			AUC: 0.9858998062947488
+	Finished current run.
+	Elapsed time: 346.3s

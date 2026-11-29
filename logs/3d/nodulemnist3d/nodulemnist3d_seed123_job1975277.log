@@ -1,0 +1,27 @@
+RUN dataset=nodulemnist3d seed=123 dim=3d node=sg001 gpu=NVIDIA A100-SXM4-80GB
+weights tag: augreg2_in21k_ft_in1k
+	Run Details: dataset=nodulemnist3d size=28 patch=4 seed=123 task=binary-class classes=2
+		Epoch 0: train loss 0.8019 | val loss 0.5683 ACC 0.7455 AUC 0.6564 | best epoch 0 | 16.0s
+		Epoch 1: train loss 0.5737 | val loss 0.5862 ACC 0.7455 AUC 0.6843 | best epoch 0 | 14.8s
+		Epoch 2: train loss 0.5725 | val loss 0.5625 ACC 0.7455 AUC 0.6609 | best epoch 2 | 14.9s
+		Epoch 3: train loss 0.5615 | val loss 0.5695 ACC 0.7576 AUC 0.6640 | best epoch 2 | 14.8s
+		Epoch 4: train loss 0.5984 | val loss 0.5239 ACC 0.7455 AUC 0.7333 | best epoch 4 | 14.7s
+		Epoch 5: train loss 0.5432 | val loss 0.4878 ACC 0.7455 AUC 0.7766 | best epoch 5 | 14.8s
+		Epoch 6: train loss 0.4880 | val loss 0.4523 ACC 0.8121 AUC 0.8084 | best epoch 6 | 14.8s
+		Epoch 7: train loss 0.4627 | val loss 0.4076 ACC 0.8364 AUC 0.8322 | best epoch 7 | 14.7s
+		Epoch 8: train loss 0.4381 | val loss 0.4555 ACC 0.8303 AUC 0.8295 | best epoch 7 | 14.7s
+		Epoch 9: train loss 0.4200 | val loss 0.4305 ACC 0.8424 AUC 0.8235 | best epoch 7 | 14.8s
+		Epoch 10: train loss 0.3890 | val loss 0.3997 ACC 0.8242 AUC 0.8480 | best epoch 10 | 14.9s
+		Epoch 11: train loss 0.3736 | val loss 0.4075 ACC 0.8545 AUC 0.8231 | best epoch 10 | 14.8s
+		Epoch 12: train loss 0.3733 | val loss 0.3805 ACC 0.8364 AUC 0.8680 | best epoch 12 | 14.8s
+		Epoch 13: train loss 0.3618 | val loss 0.6326 ACC 0.7333 AUC 0.8252 | best epoch 12 | 14.8s
+		Epoch 14: train loss 0.4379 | val loss 0.4260 ACC 0.8000 AUC 0.8378 | best epoch 12 | 14.9s
+		Epoch 15: train loss 0.3672 | val loss 0.3922 ACC 0.8485 AUC 0.8293 | best epoch 12 | 14.7s
+		Epoch 16: train loss 0.3116 | val loss 0.3950 ACC 0.8303 AUC 0.8655 | best epoch 12 | 14.8s
+		Epoch 17: train loss 0.3345 | val loss 0.4170 ACC 0.8364 AUC 0.8399 | best epoch 12 | 14.8s
+	Early stopping!
+	Run the evaluation ...
+			ACC: 0.8290322580645161
+			AUC: 0.8359375
+	Finished current run.
+	Elapsed time: 271.1s

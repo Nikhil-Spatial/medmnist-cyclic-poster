@@ -1,0 +1,210 @@
+JOB 2461882 node=sg237 gpu=NVIDIA A100-SXM4-80GB start=Thu Nov 26 14:56:46 MST 2026
+CYCLIC RUN exp=ablation2d_retinamnist seed=252139603 cycles=100 datasets=retinamnist
+	output=/scratch/nugra/medmnistplus_runs/cyclic/ablation2d_retinamnist_seed252139603
+	args={'data_path': '/scratch/nugra/medmnistplus_data', 'output_path': '/scratch/nugra/medmnistplus_runs/cyclic', 'dim': '2d', 'exp': 'ablation2d_retinamnist', 'datasets': ['retinamnist'], 'seed': 252139603, 'size': 224, 'size3d': 28, 'patch3d': 4, 'cycles': 100, 'warmup_cycles': 5, 'lr': 0.0001, 'warmup_lr': 1e-06, 'min_lr': 1e-06, 'weight_decay': 0.01, 'momentum_teacher': 0.9, 'projector_features': 1376, 'clip_grad': None, 'batch_size': 64, 'batch_size_eval': 256, 'workers': 8, 'device': 'cuda', 'amp': True, 'limit': 0, 'print_freq': 200, 'stop_after': 0, 'no_pretrained': False, 'smoke': False}
+	retinamnist     ordinal-regression         classes  5 train/val/test 1080/120/400
+	cycle 1/100 retinamnist head=0 lr=1.00e-06 m=0.90000 w_cons=0.000 [17/17] loss 1.4727 cls 1.4727 cons 0.12179 | 318 img/s
+CYCLE 1 val AUC teacher retina=0.5090 | mean teacher 0.5090 student 0.6405 | best 0.5090 @ 1 | 5s
+	cycle 2/100 retinamnist head=0 lr=2.58e-05 m=0.90002 w_cons=0.000 [17/17] loss 1.1938 cls 1.1939 cons 0.70408 | 607 img/s
+CYCLE 2 val AUC teacher retina=0.7359 | mean teacher 0.7359 student 0.8472 | best 0.7359 @ 2 | 3s
+	cycle 3/100 retinamnist head=0 lr=5.05e-05 m=0.90010 w_cons=0.000 [17/17] loss 0.9204 cls 0.9205 cons 0.71873 | 595 img/s
+CYCLE 3 val AUC teacher retina=0.8309 | mean teacher 0.8309 student 0.8775 | best 0.8309 @ 3 | 3s
+	cycle 4/100 retinamnist head=0 lr=7.52e-05 m=0.90022 w_cons=0.001 [17/17] loss 0.7999 cls 0.8003 cons 0.50743 | 601 img/s
+CYCLE 4 val AUC teacher retina=0.8627 | mean teacher 0.8627 student 0.8503 | best 0.8627 @ 4 | 3s
+	cycle 5/100 retinamnist head=0 lr=1.00e-04 m=0.90039 w_cons=0.002 [17/17] loss 0.8134 cls 0.8141 cons 0.45745 | 579 img/s
+CYCLE 5 val AUC teacher retina=0.8770 | mean teacher 0.8770 student 0.8724 | best 0.8770 @ 5 | 3s
+	cycle 6/100 retinamnist head=0 lr=1.00e-04 m=0.90062 w_cons=0.003 [17/17] loss 0.7377 cls 0.7385 cons 0.47201 | 577 img/s
+CYCLE 6 val AUC teacher retina=0.8872 | mean teacher 0.8872 student 0.8411 | best 0.8872 @ 6 | 3s
+	cycle 7/100 retinamnist head=0 lr=9.99e-05 m=0.90089 w_cons=0.004 [17/17] loss 0.6160 cls 0.6165 cons 0.49081 | 577 img/s
+CYCLE 7 val AUC teacher retina=0.8921 | mean teacher 0.8921 student 0.8694 | best 0.8921 @ 7 | 3s
+	cycle 8/100 retinamnist head=0 lr=9.98e-05 m=0.90120 w_cons=0.006 [17/17] loss 0.5578 cls 0.5582 cons 0.48292 | 581 img/s
+CYCLE 8 val AUC teacher retina=0.8973 | mean teacher 0.8973 student 0.8583 | best 0.8973 @ 8 | 4s
+	cycle 9/100 retinamnist head=0 lr=9.96e-05 m=0.90157 w_cons=0.008 [17/17] loss 0.4932 cls 0.4931 cons 0.50348 | 548 img/s
+CYCLE 9 val AUC teacher retina=0.8967 | mean teacher 0.8967 student 0.8373 | best 0.8973 @ 8 | 3s
+	cycle 10/100 retinamnist head=0 lr=9.93e-05 m=0.90199 w_cons=0.010 [17/17] loss 0.3705 cls 0.3688 cons 0.53275 | 601 img/s
+CYCLE 10 val AUC teacher retina=0.9002 | mean teacher 0.9002 student 0.8550 | best 0.9002 @ 10 | 3s
+	cycle 11/100 retinamnist head=0 lr=9.90e-05 m=0.90245 w_cons=0.012 [17/17] loss 0.3510 cls 0.3488 cons 0.52469 | 578 img/s
+CYCLE 11 val AUC teacher retina=0.8981 | mean teacher 0.8981 student 0.8696 | best 0.9002 @ 10 | 3s
+	cycle 12/100 retinamnist head=0 lr=9.87e-05 m=0.90296 w_cons=0.015 [17/17] loss 0.3328 cls 0.3302 cons 0.50530 | 561 img/s
+CYCLE 12 val AUC teacher retina=0.8965 | mean teacher 0.8965 student 0.8502 | best 0.9002 @ 10 | 3s
+	cycle 13/100 retinamnist head=0 lr=9.83e-05 m=0.90351 w_cons=0.018 [17/17] loss 0.2471 cls 0.2439 cons 0.42551 | 583 img/s
+CYCLE 13 val AUC teacher retina=0.8971 | mean teacher 0.8971 student 0.8738 | best 0.9002 @ 10 | 3s
+	cycle 14/100 retinamnist head=0 lr=9.78e-05 m=0.90411 w_cons=0.021 [17/17] loss 0.2746 cls 0.2725 cons 0.37733 | 572 img/s
+CYCLE 14 val AUC teacher retina=0.8957 | mean teacher 0.8957 student 0.8781 | best 0.9002 @ 10 | 3s
+	cycle 15/100 retinamnist head=0 lr=9.73e-05 m=0.90476 w_cons=0.024 [17/17] loss 0.1654 cls 0.1598 cons 0.39419 | 590 img/s
+CYCLE 15 val AUC teacher retina=0.8952 | mean teacher 0.8952 student 0.8648 | best 0.9002 @ 10 | 3s
+	cycle 16/100 retinamnist head=0 lr=9.68e-05 m=0.90545 w_cons=0.027 [17/17] loss 0.1093 cls 0.0991 cons 0.47427 | 577 img/s
+CYCLE 16 val AUC teacher retina=0.8930 | mean teacher 0.8930 student 0.8402 | best 0.9002 @ 10 | 3s
+	cycle 17/100 retinamnist head=0 lr=9.62e-05 m=0.90618 w_cons=0.031 [17/17] loss 0.1817 cls 0.1746 cons 0.40550 | 581 img/s
+CYCLE 17 val AUC teacher retina=0.8929 | mean teacher 0.8929 student 0.8527 | best 0.9002 @ 10 | 3s
+	cycle 18/100 retinamnist head=0 lr=9.55e-05 m=0.90696 w_cons=0.035 [17/17] loss 0.1451 cls 0.1387 cons 0.32330 | 576 img/s
+CYCLE 18 val AUC teacher retina=0.8915 | mean teacher 0.8915 student 0.8599 | best 0.9002 @ 10 | 3s
+	cycle 19/100 retinamnist head=0 lr=9.48e-05 m=0.90778 w_cons=0.039 [17/17] loss 0.1494 cls 0.1429 cons 0.31002 | 565 img/s
+CYCLE 19 val AUC teacher retina=0.8900 | mean teacher 0.8900 student 0.8512 | best 0.9002 @ 10 | 3s
+	cycle 20/100 retinamnist head=0 lr=9.40e-05 m=0.90865 w_cons=0.043 [17/17] loss 0.0891 cls 0.0781 cons 0.33231 | 588 img/s
+CYCLE 20 val AUC teacher retina=0.8890 | mean teacher 0.8890 student 0.8498 | best 0.9002 @ 10 | 3s
+	cycle 21/100 retinamnist head=0 lr=9.32e-05 m=0.90955 w_cons=0.048 [17/17] loss 0.0877 cls 0.0781 cons 0.28009 | 555 img/s
+CYCLE 21 val AUC teacher retina=0.8870 | mean teacher 0.8870 student 0.8362 | best 0.9002 @ 10 | 3s
+	cycle 22/100 retinamnist head=0 lr=9.24e-05 m=0.91049 w_cons=0.052 [17/17] loss 0.0868 cls 0.0785 cons 0.23653 | 590 img/s
+CYCLE 22 val AUC teacher retina=0.8868 | mean teacher 0.8868 student 0.8654 | best 0.9002 @ 10 | 3s
+	cycle 23/100 retinamnist head=0 lr=9.15e-05 m=0.91147 w_cons=0.057 [17/17] loss 0.0636 cls 0.0530 cons 0.23747 | 596 img/s
+CYCLE 23 val AUC teacher retina=0.8864 | mean teacher 0.8864 student 0.8570 | best 0.9002 @ 10 | 3s
+	cycle 24/100 retinamnist head=0 lr=9.05e-05 m=0.91249 w_cons=0.062 [17/17] loss 0.0441 cls 0.0308 cons 0.24410 | 573 img/s
+CYCLE 24 val AUC teacher retina=0.8845 | mean teacher 0.8845 student 0.8631 | best 0.9002 @ 10 | 3s
+	cycle 25/100 retinamnist head=0 lr=8.96e-05 m=0.91355 w_cons=0.068 [17/17] loss 0.0860 cls 0.0751 cons 0.23597 | 593 img/s
+CYCLE 25 val AUC teacher retina=0.8844 | mean teacher 0.8844 student 0.8290 | best 0.9002 @ 10 | 3s
+	cycle 26/100 retinamnist head=0 lr=8.85e-05 m=0.91464 w_cons=0.073 [17/17] loss 0.0532 cls 0.0420 cons 0.19558 | 593 img/s
+CYCLE 26 val AUC teacher retina=0.8834 | mean teacher 0.8834 student 0.8461 | best 0.9002 @ 10 | 3s
+	cycle 27/100 retinamnist head=0 lr=8.75e-05 m=0.91577 w_cons=0.079 [17/17] loss 0.0581 cls 0.0478 cons 0.17800 | 599 img/s
+CYCLE 27 val AUC teacher retina=0.8793 | mean teacher 0.8793 student 0.8344 | best 0.9002 @ 10 | 3s
+	cycle 28/100 retinamnist head=0 lr=8.64e-05 m=0.91693 w_cons=0.085 [17/17] loss 0.0553 cls 0.0452 cons 0.16515 | 574 img/s
+CYCLE 28 val AUC teacher retina=0.8771 | mean teacher 0.8771 student 0.8424 | best 0.9002 @ 10 | 3s
+	cycle 29/100 retinamnist head=0 lr=8.52e-05 m=0.91813 w_cons=0.091 [17/17] loss 0.0385 cls 0.0258 cons 0.16536 | 570 img/s
+CYCLE 29 val AUC teacher retina=0.8759 | mean teacher 0.8759 student 0.8396 | best 0.9002 @ 10 | 3s
+	cycle 30/100 retinamnist head=0 lr=8.40e-05 m=0.91935 w_cons=0.097 [17/17] loss 0.0274 cls 0.0147 cons 0.14599 | 587 img/s
+CYCLE 30 val AUC teacher retina=0.8724 | mean teacher 0.8724 student 0.8394 | best 0.9002 @ 10 | 3s
+	cycle 31/100 retinamnist head=0 lr=8.28e-05 m=0.92061 w_cons=0.103 [17/17] loss 0.0192 cls 0.0062 cons 0.13236 | 600 img/s
+CYCLE 31 val AUC teacher retina=0.8714 | mean teacher 0.8714 student 0.8426 | best 0.9002 @ 10 | 3s
+	cycle 32/100 retinamnist head=0 lr=8.15e-05 m=0.92190 w_cons=0.109 [17/17] loss 0.0223 cls 0.0112 cons 0.11292 | 581 img/s
+CYCLE 32 val AUC teacher retina=0.8699 | mean teacher 0.8699 student 0.8519 | best 0.9002 @ 10 | 3s
+	cycle 33/100 retinamnist head=0 lr=8.03e-05 m=0.92321 w_cons=0.116 [17/17] loss 0.0183 cls 0.0075 cons 0.10038 | 570 img/s
+CYCLE 33 val AUC teacher retina=0.8683 | mean teacher 0.8683 student 0.8449 | best 0.9002 @ 10 | 3s
+	cycle 34/100 retinamnist head=0 lr=7.89e-05 m=0.92455 w_cons=0.123 [17/17] loss 0.0214 cls 0.0112 cons 0.09429 | 598 img/s
+CYCLE 34 val AUC teacher retina=0.8681 | mean teacher 0.8681 student 0.8586 | best 0.9002 @ 10 | 3s
+	cycle 35/100 retinamnist head=0 lr=7.76e-05 m=0.92591 w_cons=0.130 [17/17] loss 0.0189 cls 0.0077 cons 0.09475 | 572 img/s
+CYCLE 35 val AUC teacher retina=0.8683 | mean teacher 0.8683 student 0.8641 | best 0.9002 @ 10 | 3s
+	cycle 36/100 retinamnist head=0 lr=7.62e-05 m=0.92730 w_cons=0.137 [17/17] loss 0.0194 cls 0.0083 cons 0.08951 | 603 img/s
+CYCLE 36 val AUC teacher retina=0.8686 | mean teacher 0.8686 student 0.8538 | best 0.9002 @ 10 | 3s
+	cycle 37/100 retinamnist head=0 lr=7.48e-05 m=0.92871 w_cons=0.144 [17/17] loss 0.0148 cls 0.0030 cons 0.08487 | 563 img/s
+CYCLE 37 val AUC teacher retina=0.8686 | mean teacher 0.8686 student 0.8637 | best 0.9002 @ 10 | 3s
+	cycle 38/100 retinamnist head=0 lr=7.33e-05 m=0.93014 w_cons=0.151 [17/17] loss 0.0140 cls 0.0028 cons 0.07736 | 587 img/s
+CYCLE 38 val AUC teacher retina=0.8685 | mean teacher 0.8685 student 0.8568 | best 0.9002 @ 10 | 3s
+	cycle 39/100 retinamnist head=0 lr=7.19e-05 m=0.93159 w_cons=0.158 [17/17] loss 0.0123 cls 0.0016 cons 0.06938 | 570 img/s
+CYCLE 39 val AUC teacher retina=0.8672 | mean teacher 0.8672 student 0.8587 | best 0.9002 @ 10 | 3s
+	cycle 40/100 retinamnist head=0 lr=7.04e-05 m=0.93306 w_cons=0.165 [17/17] loss 0.0116 cls 0.0009 cons 0.06596 | 570 img/s
+CYCLE 40 val AUC teacher retina=0.8664 | mean teacher 0.8664 student 0.8625 | best 0.9002 @ 10 | 3s
+	cycle 41/100 retinamnist head=0 lr=6.89e-05 m=0.93455 w_cons=0.173 [17/17] loss 0.0127 cls 0.0023 cons 0.06295 | 584 img/s
+CYCLE 41 val AUC teacher retina=0.8666 | mean teacher 0.8666 student 0.8671 | best 0.9002 @ 10 | 3s
+	cycle 42/100 retinamnist head=0 lr=6.73e-05 m=0.93605 w_cons=0.180 [17/17] loss 0.0129 cls 0.0022 cons 0.06116 | 611 img/s
+CYCLE 42 val AUC teacher retina=0.8661 | mean teacher 0.8661 student 0.8639 | best 0.9002 @ 10 | 3s
+	cycle 43/100 retinamnist head=0 lr=6.58e-05 m=0.93757 w_cons=0.188 [17/17] loss 0.0163 cls 0.0057 cons 0.06222 | 598 img/s
+CYCLE 43 val AUC teacher retina=0.8671 | mean teacher 0.8671 student 0.8705 | best 0.9002 @ 10 | 3s
+	cycle 44/100 retinamnist head=0 lr=6.42e-05 m=0.93909 w_cons=0.195 [17/17] loss 0.0125 cls 0.0014 cons 0.05835 | 586 img/s
+CYCLE 44 val AUC teacher retina=0.8663 | mean teacher 0.8663 student 0.8681 | best 0.9002 @ 10 | 3s
+	cycle 45/100 retinamnist head=0 lr=6.27e-05 m=0.94063 w_cons=0.203 [17/17] loss 0.0118 cls 0.0009 cons 0.05442 | 564 img/s
+CYCLE 45 val AUC teacher retina=0.8669 | mean teacher 0.8669 student 0.8676 | best 0.9002 @ 10 | 3s
+	cycle 46/100 retinamnist head=0 lr=6.11e-05 m=0.94218 w_cons=0.211 [17/17] loss 0.0116 cls 0.0008 cons 0.05194 | 580 img/s
+CYCLE 46 val AUC teacher retina=0.8670 | mean teacher 0.8670 student 0.8682 | best 0.9002 @ 10 | 3s
+	cycle 47/100 retinamnist head=0 lr=5.95e-05 m=0.94373 w_cons=0.219 [17/17] loss 0.0122 cls 0.0012 cons 0.05147 | 578 img/s
+CYCLE 47 val AUC teacher retina=0.8675 | mean teacher 0.8675 student 0.8635 | best 0.9002 @ 10 | 3s
+	cycle 48/100 retinamnist head=0 lr=5.78e-05 m=0.94529 w_cons=0.226 [17/17] loss 0.0143 cls 0.0035 cons 0.05115 | 574 img/s
+CYCLE 48 val AUC teacher retina=0.8673 | mean teacher 0.8673 student 0.8591 | best 0.9002 @ 10 | 3s
+	cycle 49/100 retinamnist head=0 lr=5.62e-05 m=0.94686 w_cons=0.234 [17/17] loss 0.0155 cls 0.0030 cons 0.05639 | 579 img/s
+CYCLE 49 val AUC teacher retina=0.8670 | mean teacher 0.8670 student 0.8653 | best 0.9002 @ 10 | 3s
+	cycle 50/100 retinamnist head=0 lr=5.46e-05 m=0.94843 w_cons=0.242 [17/17] loss 0.0134 cls 0.0011 cons 0.05179 | 615 img/s
+CYCLE 50 val AUC teacher retina=0.8669 | mean teacher 0.8669 student 0.8637 | best 0.9002 @ 10 | 3s
+	cycle 51/100 retinamnist head=0 lr=5.30e-05 m=0.95000 w_cons=0.250 [17/17] loss 0.0139 cls 0.0022 cons 0.04914 | 584 img/s
+CYCLE 51 val AUC teacher retina=0.8678 | mean teacher 0.8678 student 0.8625 | best 0.9002 @ 10 | 3s
+	cycle 52/100 retinamnist head=0 lr=5.13e-05 m=0.95157 w_cons=0.258 [17/17] loss 0.0132 cls 0.0014 cons 0.04711 | 592 img/s
+CYCLE 52 val AUC teacher retina=0.8686 | mean teacher 0.8686 student 0.8650 | best 0.9002 @ 10 | 3s
+	cycle 53/100 retinamnist head=0 lr=4.97e-05 m=0.95314 w_cons=0.266 [17/17] loss 0.0138 cls 0.0018 cons 0.04701 | 603 img/s
+CYCLE 53 val AUC teacher retina=0.8680 | mean teacher 0.8680 student 0.8628 | best 0.9002 @ 10 | 3s
+	cycle 54/100 retinamnist head=0 lr=4.80e-05 m=0.95471 w_cons=0.274 [17/17] loss 0.0135 cls 0.0014 cons 0.04549 | 540 img/s
+CYCLE 54 val AUC teacher retina=0.8682 | mean teacher 0.8682 student 0.8671 | best 0.9002 @ 10 | 3s
+	cycle 55/100 retinamnist head=0 lr=4.64e-05 m=0.95627 w_cons=0.281 [17/17] loss 0.0133 cls 0.0008 cons 0.04529 | 526 img/s
+CYCLE 55 val AUC teacher retina=0.8684 | mean teacher 0.8684 student 0.8699 | best 0.9002 @ 10 | 3s
+	cycle 56/100 retinamnist head=0 lr=4.48e-05 m=0.95782 w_cons=0.289 [17/17] loss 0.0133 cls 0.0009 cons 0.04360 | 585 img/s
+CYCLE 56 val AUC teacher retina=0.8685 | mean teacher 0.8685 student 0.8683 | best 0.9002 @ 10 | 3s
+	cycle 57/100 retinamnist head=0 lr=4.32e-05 m=0.95937 w_cons=0.297 [17/17] loss 0.0127 cls 0.0006 cons 0.04144 | 594 img/s
+CYCLE 57 val AUC teacher retina=0.8682 | mean teacher 0.8682 student 0.8678 | best 0.9002 @ 10 | 3s
+	cycle 58/100 retinamnist head=0 lr=4.15e-05 m=0.96091 w_cons=0.305 [17/17] loss 0.0131 cls 0.0006 cons 0.04155 | 575 img/s
+CYCLE 58 val AUC teacher retina=0.8685 | mean teacher 0.8685 student 0.8674 | best 0.9002 @ 10 | 3s
+	cycle 59/100 retinamnist head=0 lr=3.99e-05 m=0.96243 w_cons=0.312 [17/17] loss 0.0138 cls 0.0015 cons 0.04074 | 602 img/s
+CYCLE 59 val AUC teacher retina=0.8688 | mean teacher 0.8688 student 0.8673 | best 0.9002 @ 10 | 3s
+	cycle 60/100 retinamnist head=0 lr=3.83e-05 m=0.96395 w_cons=0.320 [17/17] loss 0.0134 cls 0.0007 cons 0.04052 | 597 img/s
+CYCLE 60 val AUC teacher retina=0.8684 | mean teacher 0.8684 student 0.8674 | best 0.9002 @ 10 | 3s
+	cycle 61/100 retinamnist head=0 lr=3.68e-05 m=0.96545 w_cons=0.327 [17/17] loss 0.0132 cls 0.0007 cons 0.03891 | 595 img/s
+CYCLE 61 val AUC teacher retina=0.8685 | mean teacher 0.8685 student 0.8682 | best 0.9002 @ 10 | 3s
+	cycle 62/100 retinamnist head=0 lr=3.52e-05 m=0.96694 w_cons=0.335 [17/17] loss 0.0153 cls 0.0024 cons 0.04107 | 576 img/s
+CYCLE 62 val AUC teacher retina=0.8684 | mean teacher 0.8684 student 0.8640 | best 0.9002 @ 10 | 3s
+	cycle 63/100 retinamnist head=0 lr=3.37e-05 m=0.96841 w_cons=0.342 [17/17] loss 0.0157 cls 0.0023 cons 0.04135 | 587 img/s
+CYCLE 63 val AUC teacher retina=0.8683 | mean teacher 0.8683 student 0.8625 | best 0.9002 @ 10 | 3s
+	cycle 64/100 retinamnist head=0 lr=3.21e-05 m=0.96986 w_cons=0.349 [17/17] loss 0.0149 cls 0.0008 cons 0.04131 | 575 img/s
+CYCLE 64 val AUC teacher retina=0.8679 | mean teacher 0.8679 student 0.8676 | best 0.9002 @ 10 | 3s
+	cycle 65/100 retinamnist head=0 lr=3.06e-05 m=0.97129 w_cons=0.356 [17/17] loss 0.0146 cls 0.0010 cons 0.03918 | 600 img/s
+CYCLE 65 val AUC teacher retina=0.8684 | mean teacher 0.8684 student 0.8674 | best 0.9002 @ 10 | 3s
+	cycle 66/100 retinamnist head=0 lr=2.91e-05 m=0.97270 w_cons=0.363 [17/17] loss 0.0144 cls 0.0011 cons 0.03749 | 600 img/s
+CYCLE 66 val AUC teacher retina=0.8679 | mean teacher 0.8679 student 0.8680 | best 0.9002 @ 10 | 3s
+	cycle 67/100 retinamnist head=0 lr=2.77e-05 m=0.97409 w_cons=0.370 [17/17] loss 0.0136 cls 0.0006 cons 0.03561 | 573 img/s
+CYCLE 67 val AUC teacher retina=0.8684 | mean teacher 0.8684 student 0.8680 | best 0.9002 @ 10 | 3s
+	cycle 68/100 retinamnist head=0 lr=2.62e-05 m=0.97545 w_cons=0.377 [17/17] loss 0.0136 cls 0.0006 cons 0.03505 | 550 img/s
+CYCLE 68 val AUC teacher retina=0.8685 | mean teacher 0.8685 student 0.8676 | best 0.9002 @ 10 | 3s
+	cycle 69/100 retinamnist head=0 lr=2.48e-05 m=0.97679 w_cons=0.384 [17/17] loss 0.0141 cls 0.0007 cons 0.03572 | 574 img/s
+CYCLE 69 val AUC teacher retina=0.8682 | mean teacher 0.8682 student 0.8670 | best 0.9002 @ 10 | 3s
+	cycle 70/100 retinamnist head=0 lr=2.34e-05 m=0.97810 w_cons=0.391 [17/17] loss 0.0143 cls 0.0006 cons 0.03565 | 577 img/s
+CYCLE 70 val AUC teacher retina=0.8681 | mean teacher 0.8681 student 0.8677 | best 0.9002 @ 10 | 3s
+	cycle 71/100 retinamnist head=0 lr=2.21e-05 m=0.97939 w_cons=0.397 [17/17] loss 0.0146 cls 0.0011 cons 0.03514 | 603 img/s
+CYCLE 71 val AUC teacher retina=0.8682 | mean teacher 0.8682 student 0.8675 | best 0.9002 @ 10 | 3s
+	cycle 72/100 retinamnist head=0 lr=2.07e-05 m=0.98065 w_cons=0.403 [17/17] loss 0.0149 cls 0.0006 cons 0.03601 | 591 img/s
+CYCLE 72 val AUC teacher retina=0.8685 | mean teacher 0.8685 student 0.8683 | best 0.9002 @ 10 | 3s
+	cycle 73/100 retinamnist head=0 lr=1.95e-05 m=0.98187 w_cons=0.409 [17/17] loss 0.0140 cls 0.0006 cons 0.03342 | 601 img/s
+CYCLE 73 val AUC teacher retina=0.8682 | mean teacher 0.8682 student 0.8682 | best 0.9002 @ 10 | 3s
+	cycle 74/100 retinamnist head=0 lr=1.82e-05 m=0.98307 w_cons=0.415 [17/17] loss 0.0154 cls 0.0008 cons 0.03590 | 565 img/s
+CYCLE 74 val AUC teacher retina=0.8682 | mean teacher 0.8682 student 0.8678 | best 0.9002 @ 10 | 3s
+	cycle 75/100 retinamnist head=0 lr=1.70e-05 m=0.98423 w_cons=0.421 [17/17] loss 0.0146 cls 0.0006 cons 0.03393 | 599 img/s
+CYCLE 75 val AUC teacher retina=0.8685 | mean teacher 0.8685 student 0.8667 | best 0.9002 @ 10 | 3s
+	cycle 76/100 retinamnist head=0 lr=1.58e-05 m=0.98536 w_cons=0.427 [17/17] loss 0.0148 cls 0.0009 cons 0.03354 | 557 img/s
+CYCLE 76 val AUC teacher retina=0.8684 | mean teacher 0.8684 student 0.8663 | best 0.9002 @ 10 | 3s
+	cycle 77/100 retinamnist head=0 lr=1.46e-05 m=0.98645 w_cons=0.432 [17/17] loss 0.0152 cls 0.0009 cons 0.03395 | 565 img/s
+CYCLE 77 val AUC teacher retina=0.8686 | mean teacher 0.8686 student 0.8665 | best 0.9002 @ 10 | 3s
+	cycle 78/100 retinamnist head=0 lr=1.35e-05 m=0.98751 w_cons=0.438 [17/17] loss 0.0148 cls 0.0008 cons 0.03294 | 598 img/s
+CYCLE 78 val AUC teacher retina=0.8687 | mean teacher 0.8687 student 0.8656 | best 0.9002 @ 10 | 3s
+	cycle 79/100 retinamnist head=0 lr=1.25e-05 m=0.98853 w_cons=0.443 [17/17] loss 0.0150 cls 0.0008 cons 0.03277 | 606 img/s
+CYCLE 79 val AUC teacher retina=0.8683 | mean teacher 0.8683 student 0.8665 | best 0.9002 @ 10 | 3s
+	cycle 80/100 retinamnist head=0 lr=1.14e-05 m=0.98951 w_cons=0.448 [17/17] loss 0.0151 cls 0.0007 cons 0.03281 | 605 img/s
+CYCLE 80 val AUC teacher retina=0.8684 | mean teacher 0.8684 student 0.8666 | best 0.9002 @ 10 | 3s
+	cycle 81/100 retinamnist head=0 lr=1.05e-05 m=0.99045 w_cons=0.452 [17/17] loss 0.0157 cls 0.0010 cons 0.03363 | 617 img/s
+CYCLE 81 val AUC teacher retina=0.8691 | mean teacher 0.8691 student 0.8657 | best 0.9002 @ 10 | 3s
+	cycle 82/100 retinamnist head=0 lr=9.51e-06 m=0.99135 w_cons=0.457 [17/17] loss 0.0151 cls 0.0007 cons 0.03231 | 585 img/s
+CYCLE 82 val AUC teacher retina=0.8687 | mean teacher 0.8687 student 0.8654 | best 0.9002 @ 10 | 3s
+	cycle 83/100 retinamnist head=0 lr=8.62e-06 m=0.99222 w_cons=0.461 [17/17] loss 0.0155 cls 0.0008 cons 0.03271 | 579 img/s
+CYCLE 83 val AUC teacher retina=0.8687 | mean teacher 0.8687 student 0.8668 | best 0.9002 @ 10 | 3s
+	cycle 84/100 retinamnist head=0 lr=7.77e-06 m=0.99304 w_cons=0.465 [17/17] loss 0.0161 cls 0.0013 cons 0.03305 | 533 img/s
+CYCLE 84 val AUC teacher retina=0.8689 | mean teacher 0.8689 student 0.8663 | best 0.9002 @ 10 | 3s
+	cycle 85/100 retinamnist head=0 lr=6.97e-06 m=0.99382 w_cons=0.469 [17/17] loss 0.0160 cls 0.0009 cons 0.03302 | 578 img/s
+CYCLE 85 val AUC teacher retina=0.8684 | mean teacher 0.8684 student 0.8665 | best 0.9002 @ 10 | 3s
+	cycle 86/100 retinamnist head=0 lr=6.21e-06 m=0.99455 w_cons=0.473 [17/17] loss 0.0160 cls 0.0006 cons 0.03322 | 574 img/s
+CYCLE 86 val AUC teacher retina=0.8682 | mean teacher 0.8682 student 0.8672 | best 0.9002 @ 10 | 3s
+	cycle 87/100 retinamnist head=0 lr=5.50e-06 m=0.99524 w_cons=0.476 [17/17] loss 0.0163 cls 0.0019 cons 0.03224 | 550 img/s
+CYCLE 87 val AUC teacher retina=0.8687 | mean teacher 0.8687 student 0.8674 | best 0.9002 @ 10 | 3s
+	cycle 88/100 retinamnist head=0 lr=4.85e-06 m=0.99589 w_cons=0.479 [17/17] loss 0.0160 cls 0.0006 cons 0.03277 | 566 img/s
+CYCLE 88 val AUC teacher retina=0.8689 | mean teacher 0.8689 student 0.8680 | best 0.9002 @ 10 | 3s
+	cycle 89/100 retinamnist head=0 lr=4.24e-06 m=0.99649 w_cons=0.482 [17/17] loss 0.0157 cls 0.0006 cons 0.03189 | 541 img/s
+CYCLE 89 val AUC teacher retina=0.8682 | mean teacher 0.8682 student 0.8671 | best 0.9002 @ 10 | 3s
+	cycle 90/100 retinamnist head=0 lr=3.68e-06 m=0.99704 w_cons=0.485 [17/17] loss 0.0158 cls 0.0006 cons 0.03189 | 587 img/s
+CYCLE 90 val AUC teacher retina=0.8682 | mean teacher 0.8682 student 0.8677 | best 0.9002 @ 10 | 3s
+	cycle 91/100 retinamnist head=0 lr=3.18e-06 m=0.99755 w_cons=0.488 [17/17] loss 0.0161 cls 0.0006 cons 0.03233 | 612 img/s
+CYCLE 91 val AUC teacher retina=0.8684 | mean teacher 0.8684 student 0.8680 | best 0.9002 @ 10 | 3s
+	cycle 92/100 retinamnist head=0 lr=2.72e-06 m=0.99801 w_cons=0.490 [17/17] loss 0.0162 cls 0.0008 cons 0.03221 | 571 img/s
+CYCLE 92 val AUC teacher retina=0.8682 | mean teacher 0.8682 student 0.8679 | best 0.9002 @ 10 | 3s
+	cycle 93/100 retinamnist head=0 lr=2.32e-06 m=0.99843 w_cons=0.492 [17/17] loss 0.0156 cls 0.0006 cons 0.03095 | 594 img/s
+CYCLE 93 val AUC teacher retina=0.8681 | mean teacher 0.8681 student 0.8675 | best 0.9002 @ 10 | 3s
+	cycle 94/100 retinamnist head=0 lr=1.97e-06 m=0.99880 w_cons=0.494 [17/17] loss 0.0169 cls 0.0007 cons 0.03347 | 563 img/s
+CYCLE 94 val AUC teacher retina=0.8684 | mean teacher 0.8684 student 0.8671 | best 0.9002 @ 10 | 3s
+	cycle 95/100 retinamnist head=0 lr=1.68e-06 m=0.99911 w_cons=0.496 [17/17] loss 0.0161 cls 0.0007 cons 0.03184 | 574 img/s
+CYCLE 95 val AUC teacher retina=0.8683 | mean teacher 0.8683 student 0.8676 | best 0.9002 @ 10 | 3s
+	cycle 96/100 retinamnist head=0 lr=1.43e-06 m=0.99938 w_cons=0.497 [17/17] loss 0.0172 cls 0.0008 cons 0.03386 | 591 img/s
+CYCLE 96 val AUC teacher retina=0.8684 | mean teacher 0.8684 student 0.8670 | best 0.9002 @ 10 | 3s
+	cycle 97/100 retinamnist head=0 lr=1.24e-06 m=0.99961 w_cons=0.498 [17/17] loss 0.0160 cls 0.0006 cons 0.03151 | 587 img/s
+CYCLE 97 val AUC teacher retina=0.8682 | mean teacher 0.8682 student 0.8675 | best 0.9002 @ 10 | 3s
+	cycle 98/100 retinamnist head=0 lr=1.11e-06 m=0.99978 w_cons=0.499 [17/17] loss 0.0160 cls 0.0005 cons 0.03151 | 584 img/s
+CYCLE 98 val AUC teacher retina=0.8684 | mean teacher 0.8684 student 0.8668 | best 0.9002 @ 10 | 3s
+	cycle 99/100 retinamnist head=0 lr=1.03e-06 m=0.99990 w_cons=0.500 [17/17] loss 0.0167 cls 0.0008 cons 0.03263 | 572 img/s
+CYCLE 99 val AUC teacher retina=0.8682 | mean teacher 0.8682 student 0.8675 | best 0.9002 @ 10 | 3s
+	cycle 100/100 retinamnist head=0 lr=1.00e-06 m=0.99998 w_cons=0.500 [17/17] loss 0.0159 cls 0.0006 cons 0.03124 | 576 img/s
+CYCLE 100 val AUC teacher retina=0.8683 | mean teacher 0.8683 student 0.8674 | best 0.9002 @ 10 | 3s
+
+TEST (%)  AUC / ACC, delta vs single-dataset ViT-B/16 (10-seed mean)
+dataset                         teacher_best(c10)               teacher_last(c100)               student_last(c100)          single
+retinamnist        88.70 (+11.81)   66.00 (+14.02)   82.99 ( +6.10)   61.50 ( +9.52)   83.14 ( +6.25)   62.50 (+10.52)   76.89   51.98
+CYCLIC DONE in 454s this job; results in /scratch/nugra/medmnistplus_runs/cyclic/ablation2d_retinamnist_seed252139603

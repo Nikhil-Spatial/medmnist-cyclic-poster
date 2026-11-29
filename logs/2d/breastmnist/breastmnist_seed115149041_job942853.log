@@ -1,0 +1,109 @@
+RUN dataset=breastmnist seed=115149041 node=sg042 gpu=NVIDIA A100-SXM4-80GB
+weights tag: augreg2_in21k_ft_in1k
+	Run Details:
+		Dataset: breastmnist
+		Image size: 224
+		Training procedure: endToEnd
+		Architecture: vit_base_patch16_224
+		Seed: 115149041
+	Seed:
+	Start training ...
+	Create the model ...
+	Initialize the model for the given training procedure ...
+	Create the optimizer and the learning rate scheduler ...
+	Define the loss function ...
+	Initialize helper variables ...
+	Run the training for 100 epochs ...
+		Epoch 0 of 100:
+			 Train:
+			 Evaluate:
+			Train Loss: 0.8068700532118479
+			Val Loss: 0.536093533039093
+			ACC: 0.7307692307692307
+			AUC: 0.8212197159565581
+			Current best Val Loss: 0.536093533039093
+			Current best Epoch: 0
+			Elapsed time for epoch: 00:00:05.30
+		Epoch 1 of 100:
+			 Train:
+			 Evaluate:
+			Train Loss: 0.5339150759908888
+			Val Loss: 0.6523531079292297
+			ACC: 0.5384615384615384
+			AUC: 0.822890559732665
+			Current best Val Loss: 0.536093533039093
+			Current best Epoch: 0
+			Elapsed time for epoch: 00:00:05.00
+		Epoch 2 of 100:
+			 Train:
+			 Evaluate:
+			Train Loss: 0.44190334611468846
+			Val Loss: 0.2921527326107025
+			ACC: 0.8846153846153846
+			AUC: 0.9273182957393483
+			Current best Val Loss: 0.2921527326107025
+			Current best Epoch: 2
+			Elapsed time for epoch: 00:00:04.89
+		Epoch 3 of 100:
+			 Train:
+			 Evaluate:
+			Train Loss: 0.30553939276271397
+			Val Loss: 0.37156227231025696
+			ACC: 0.8589743589743589
+			AUC: 0.9064327485380117
+			Current best Val Loss: 0.2921527326107025
+			Current best Epoch: 2
+			Elapsed time for epoch: 00:00:04.91
+		Epoch 4 of 100:
+			 Train:
+			 Evaluate:
+			Train Loss: 0.21490989045964348
+			Val Loss: 0.39916709065437317
+			ACC: 0.8461538461538461
+			AUC: 0.8955722639933166
+			Current best Val Loss: 0.2921527326107025
+			Current best Epoch: 2
+			Elapsed time for epoch: 00:00:04.91
+		Epoch 5 of 100:
+			 Train:
+			 Evaluate:
+			Train Loss: 0.12092707430322965
+			Val Loss: 0.536117434501648
+			ACC: 0.8717948717948718
+			AUC: 0.8780284043441938
+			Current best Val Loss: 0.2921527326107025
+			Current best Epoch: 2
+			Elapsed time for epoch: 00:00:04.75
+		Epoch 6 of 100:
+			 Train:
+			 Evaluate:
+			Train Loss: 0.11599865845508045
+			Val Loss: 0.39247795939445496
+			ACC: 0.8589743589743589
+			AUC: 0.9055973266499582
+			Current best Val Loss: 0.2921527326107025
+			Current best Epoch: 2
+			Elapsed time for epoch: 00:00:04.93
+		Epoch 7 of 100:
+			 Train:
+			 Evaluate:
+			Train Loss: 0.07185550758408175
+			Val Loss: 0.8755924701690674
+			ACC: 0.717948717948718
+			AUC: 0.8738512949039265
+			Current best Val Loss: 0.2921527326107025
+			Current best Epoch: 2
+	Early stopping!
+	Save the trained model ...
+	Finished training.
+	Elapsed time for training: 00:00:43.31
+	Load the trained model ...
+/scratch/nugra/rethinking-model-prototyping-MedMNISTPlus/evaluate.py:64: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  checkpoint = torch.load(checkpoint_file, map_location='cpu')
+	Run the evaluation ...
+			ACC: 0.8461538461538461
+			AUC: 0.8598579782790309
+	Finished evaluation.
+	Elapsed time for evaluation: 00:00:02.67
+	Finished current run.
+	Elapsed time: 00:00:48.22

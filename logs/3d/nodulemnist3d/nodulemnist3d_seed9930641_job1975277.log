@@ -1,0 +1,21 @@
+RUN dataset=nodulemnist3d seed=9930641 dim=3d node=sg001 gpu=NVIDIA A100-SXM4-80GB
+weights tag: augreg2_in21k_ft_in1k
+	Run Details: dataset=nodulemnist3d size=28 patch=4 seed=9930641 task=binary-class classes=2
+		Epoch 0: train loss 0.8154 | val loss 0.5513 ACC 0.7455 AUC 0.7331 | best epoch 0 | 15.6s
+		Epoch 1: train loss 0.5379 | val loss 0.5495 ACC 0.7455 AUC 0.7377 | best epoch 1 | 14.7s
+		Epoch 2: train loss 0.5840 | val loss 0.4991 ACC 0.7455 AUC 0.7683 | best epoch 2 | 14.7s
+		Epoch 3: train loss 0.4903 | val loss 0.5300 ACC 0.7455 AUC 0.7654 | best epoch 2 | 14.8s
+		Epoch 4: train loss 0.4750 | val loss 0.4820 ACC 0.8000 AUC 0.7640 | best epoch 4 | 14.7s
+		Epoch 5: train loss 0.4994 | val loss 0.6277 ACC 0.6485 AUC 0.7956 | best epoch 4 | 14.8s
+		Epoch 6: train loss 0.4859 | val loss 0.4287 ACC 0.8242 AUC 0.8113 | best epoch 6 | 14.7s
+		Epoch 7: train loss 0.5188 | val loss 0.5725 ACC 0.6788 AUC 0.7875 | best epoch 6 | 14.7s
+		Epoch 8: train loss 0.4826 | val loss 0.4528 ACC 0.7879 AUC 0.8051 | best epoch 6 | 14.7s
+		Epoch 9: train loss 0.4174 | val loss 0.4833 ACC 0.7636 AUC 0.7995 | best epoch 6 | 14.8s
+		Epoch 10: train loss 0.4223 | val loss 0.4591 ACC 0.8182 AUC 0.7950 | best epoch 6 | 14.8s
+		Epoch 11: train loss 0.4225 | val loss 0.4825 ACC 0.8121 AUC 0.7967 | best epoch 6 | 14.8s
+	Early stopping!
+	Run the evaluation ...
+			ACC: 0.832258064516129
+			AUC: 0.8053861788617886
+	Finished current run.
+	Elapsed time: 183.7s

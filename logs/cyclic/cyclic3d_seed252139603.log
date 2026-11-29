@@ -1,0 +1,720 @@
+JOB 2351557 node=sg018 gpu=NVIDIA A100-SXM4-80GB start=Tue Nov 24 10:54:09 MST 2026
+CYCLIC RUN exp=cyclic3d seed=252139603 cycles=100 datasets=organmnist3d,nodulemnist3d,adrenalmnist3d,fracturemnist3d,vesselmnist3d,synapsemnist3d
+	output=/scratch/nugra/medmnistplus_runs/cyclic/cyclic3d_seed252139603
+	args={'data_path': '/scratch/nugra/medmnistplus_data', 'output_path': '/scratch/nugra/medmnistplus_runs/cyclic', 'dim': '3d', 'exp': 'cyclic3d', 'datasets': ['organmnist3d', 'nodulemnist3d', 'adrenalmnist3d', 'fracturemnist3d', 'vesselmnist3d', 'synapsemnist3d'], 'seed': 252139603, 'size': 224, 'size3d': 28, 'patch3d': 4, 'cycles': 100, 'warmup_cycles': 5, 'lr': 0.0001, 'warmup_lr': 1e-06, 'min_lr': 1e-06, 'weight_decay': 0.01, 'momentum_teacher': 0.9, 'projector_features': 1376, 'clip_grad': None, 'batch_size': 64, 'batch_size_eval': 256, 'workers': 8, 'device': 'cuda', 'amp': True, 'limit': 0, 'print_freq': 200, 'stop_after': 0, 'no_pretrained': False, 'smoke': False}
+	organmnist3d    multi-class                classes 11 train/val/test 971/161/610
+	nodulemnist3d   binary-class               classes  2 train/val/test 1158/165/310
+	adrenalmnist3d  binary-class               classes  2 train/val/test 1188/98/298
+	fracturemnist3d multi-class                classes  3 train/val/test 1027/103/240
+	vesselmnist3d   binary-class               classes  2 train/val/test 1335/191/382
+	synapsemnist3d  binary-class               classes  2 train/val/test 1230/177/352
+	cycle 1/100 organmnist3d head=0 lr=1.00e-06 m=0.90000 w_cons=0.000 [16/16] loss 2.3903 cls 2.3903 cons 0.35495 | 39 img/s
+	cycle 1/100 nodulemnist3d head=1 lr=1.00e-06 m=0.90000 w_cons=0.000 [19/19] loss 0.5406 cls 0.5406 cons 0.44024 | 395 img/s
+	cycle 1/100 adrenalmnist3d head=2 lr=1.00e-06 m=0.90000 w_cons=0.000 [19/19] loss 0.5377 cls 0.5377 cons 0.32435 | 348 img/s
+	cycle 1/100 fracturemnist3d head=3 lr=1.00e-06 m=0.90001 w_cons=0.000 [17/17] loss 1.0707 cls 1.0707 cons 0.43709 | 351 img/s
+	cycle 1/100 vesselmnist3d head=4 lr=1.00e-06 m=0.90001 w_cons=0.000 [21/21] loss 0.5022 cls 0.5022 cons 0.87481 | 391 img/s
+	cycle 1/100 synapsemnist3d head=5 lr=1.00e-06 m=0.90002 w_cons=0.000 [20/20] loss 0.6060 cls 0.6060 cons 0.96969 | 387 img/s
+CYCLE 1 val AUC teacher organ3d=0.6274 nodule3d=0.6856 adrenal3d=0.2449 fracture3d=0.5736 vessel3d=0.3189 synapse3d=0.5134 | mean teacher 0.4940 student 0.5775 | best 0.4940 @ 1 | 48s
+	cycle 2/100 organmnist3d head=0 lr=2.58e-05 m=0.90002 w_cons=0.000 [16/16] loss 2.1484 cls 2.1486 cons 0.88611 | 398 img/s
+	cycle 2/100 nodulemnist3d head=1 lr=2.58e-05 m=0.90003 w_cons=0.000 [19/19] loss 0.5586 cls 0.5586 cons 0.75279 | 397 img/s
+	cycle 2/100 adrenalmnist3d head=2 lr=2.58e-05 m=0.90004 w_cons=0.000 [19/19] loss 0.5724 cls 0.5724 cons 0.47036 | 411 img/s
+	cycle 2/100 fracturemnist3d head=3 lr=2.58e-05 m=0.90006 w_cons=0.000 [17/17] loss 1.0158 cls 1.0160 cons 0.27845 | 404 img/s
+	cycle 2/100 vesselmnist3d head=4 lr=2.58e-05 m=0.90007 w_cons=0.000 [21/21] loss 0.3693 cls 0.3693 cons 0.23357 | 418 img/s
+	cycle 2/100 synapsemnist3d head=5 lr=2.58e-05 m=0.90008 w_cons=0.000 [20/20] loss 0.5899 cls 0.5901 cons 0.28560 | 408 img/s
+CYCLE 2 val AUC teacher organ3d=0.6882 nodule3d=0.6718 adrenal3d=0.3735 fracture3d=0.5866 vessel3d=0.5639 synapse3d=0.5631 | mean teacher 0.5745 student 0.6264 | best 0.5745 @ 2 | 23s
+	cycle 3/100 organmnist3d head=0 lr=5.05e-05 m=0.90010 w_cons=0.000 [16/16] loss 2.1589 cls 2.1597 cons 0.41694 | 400 img/s
+	cycle 3/100 nodulemnist3d head=1 lr=5.05e-05 m=0.90012 w_cons=0.001 [19/19] loss 0.5540 cls 0.5540 cons 0.59890 | 411 img/s
+	cycle 3/100 adrenalmnist3d head=2 lr=5.05e-05 m=0.90013 w_cons=0.001 [19/19] loss 0.5461 cls 0.5462 cons 0.34082 | 409 img/s
+	cycle 3/100 fracturemnist3d head=3 lr=5.05e-05 m=0.90015 w_cons=0.001 [17/17] loss 1.0515 cls 1.0521 cons 0.24235 | 400 img/s
+	cycle 3/100 vesselmnist3d head=4 lr=5.05e-05 m=0.90018 w_cons=0.001 [21/21] loss 0.3464 cls 0.3466 cons 0.14760 | 413 img/s
+	cycle 3/100 synapsemnist3d head=5 lr=5.05e-05 m=0.90020 w_cons=0.001 [20/20] loss 0.7091 cls 0.7094 cons 0.42806 | 413 img/s
+CYCLE 3 val AUC teacher organ3d=0.7211 nodule3d=0.7675 adrenal3d=0.6447 fracture3d=0.5683 vessel3d=0.7589 synapse3d=0.6365 | mean teacher 0.6828 student 0.6500 | best 0.6828 @ 3 | 23s
+	cycle 4/100 organmnist3d head=0 lr=7.52e-05 m=0.90022 w_cons=0.001 [16/16] loss 2.2483 cls 2.2504 cons 0.36719 | 399 img/s
+	cycle 4/100 nodulemnist3d head=1 lr=7.52e-05 m=0.90025 w_cons=0.001 [19/19] loss 0.5506 cls 0.5508 cons 0.33899 | 413 img/s
+	cycle 4/100 adrenalmnist3d head=2 lr=7.52e-05 m=0.90027 w_cons=0.001 [19/19] loss 0.5349 cls 0.5355 cons 0.10474 | 409 img/s
+	cycle 4/100 fracturemnist3d head=3 lr=7.52e-05 m=0.90030 w_cons=0.002 [17/17] loss 1.0353 cls 1.0367 cons 0.08166 | 404 img/s
+	cycle 4/100 vesselmnist3d head=4 lr=7.52e-05 m=0.90033 w_cons=0.002 [21/21] loss 0.3523 cls 0.3527 cons 0.10687 | 418 img/s
+	cycle 4/100 synapsemnist3d head=5 lr=7.52e-05 m=0.90036 w_cons=0.002 [20/20] loss 0.5983 cls 0.5993 cons 0.09297 | 409 img/s
+CYCLE 4 val AUC teacher organ3d=0.9058 nodule3d=0.7547 adrenal3d=0.7282 fracture3d=0.6461 vessel3d=0.7392 synapse3d=0.6314 | mean teacher 0.7342 student 0.7324 | best 0.7342 @ 4 | 23s
+	cycle 5/100 organmnist3d head=0 lr=1.00e-04 m=0.90039 w_cons=0.002 [16/16] loss 1.8728 cls 1.8759 cons 0.30983 | 397 img/s
+	cycle 5/100 nodulemnist3d head=1 lr=1.00e-04 m=0.90043 w_cons=0.002 [19/19] loss 0.5718 cls 0.5727 cons 0.18648 | 408 img/s
+	cycle 5/100 adrenalmnist3d head=2 lr=1.00e-04 m=0.90046 w_cons=0.002 [19/19] loss 0.5416 cls 0.5426 cons 0.09948 | 417 img/s
+	cycle 5/100 fracturemnist3d head=3 lr=1.00e-04 m=0.90050 w_cons=0.002 [17/17] loss 1.1206 cls 1.1230 cons 0.16787 | 400 img/s
+	cycle 5/100 vesselmnist3d head=4 lr=1.00e-04 m=0.90054 w_cons=0.003 [21/21] loss 0.3700 cls 0.3706 cons 0.14141 | 413 img/s
+	cycle 5/100 synapsemnist3d head=5 lr=1.00e-04 m=0.90058 w_cons=0.003 [20/20] loss 0.5824 cls 0.5837 cons 0.12449 | 409 img/s
+CYCLE 5 val AUC teacher organ3d=0.9227 nodule3d=0.6937 adrenal3d=0.7763 fracture3d=0.6678 vessel3d=0.7258 synapse3d=0.6716 | mean teacher 0.7430 student 0.7079 | best 0.7430 @ 5 | 24s
+	cycle 6/100 organmnist3d head=0 lr=1.00e-04 m=0.90062 w_cons=0.003 [16/16] loss 1.8813 cls 1.8865 cons 0.19721 | 403 img/s
+	cycle 6/100 nodulemnist3d head=1 lr=1.00e-04 m=0.90066 w_cons=0.003 [19/19] loss 0.5818 cls 0.5829 cons 0.25792 | 408 img/s
+	cycle 6/100 adrenalmnist3d head=2 lr=1.00e-04 m=0.90070 w_cons=0.004 [19/19] loss 0.4997 cls 0.5010 cons 0.11953 | 395 img/s
+	cycle 6/100 fracturemnist3d head=3 lr=1.00e-04 m=0.90074 w_cons=0.004 [17/17] loss 1.0948 cls 1.0985 cons 0.08626 | 402 img/s
+	cycle 6/100 vesselmnist3d head=4 lr=1.00e-04 m=0.90079 w_cons=0.004 [21/21] loss 0.3366 cls 0.3377 cons 0.06453 | 403 img/s
+	cycle 6/100 synapsemnist3d head=5 lr=1.00e-04 m=0.90084 w_cons=0.004 [20/20] loss 0.5812 cls 0.5826 cons 0.24720 | 411 img/s
+CYCLE 6 val AUC teacher organ3d=0.9022 nodule3d=0.7028 adrenal3d=0.7730 fracture3d=0.6451 vessel3d=0.7286 synapse3d=0.6286 | mean teacher 0.7301 student 0.6966 | best 0.7430 @ 5 | 23s
+	cycle 7/100 organmnist3d head=0 lr=9.99e-05 m=0.90089 w_cons=0.004 [16/16] loss 1.8555 cls 1.8628 cons 0.20471 | 383 img/s
+	cycle 7/100 nodulemnist3d head=1 lr=9.99e-05 m=0.90094 w_cons=0.005 [19/19] loss 0.5618 cls 0.5633 cons 0.24054 | 421 img/s
+	cycle 7/100 adrenalmnist3d head=2 lr=9.99e-05 m=0.90099 w_cons=0.005 [19/19] loss 0.4928 cls 0.4932 cons 0.41736 | 415 img/s
+	cycle 7/100 fracturemnist3d head=3 lr=9.99e-05 m=0.90104 w_cons=0.005 [17/17] loss 1.1228 cls 1.1280 cons 0.12544 | 401 img/s
+	cycle 7/100 vesselmnist3d head=4 lr=9.99e-05 m=0.90109 w_cons=0.005 [21/21] loss 0.3379 cls 0.3394 cons 0.06589 | 417 img/s
+	cycle 7/100 synapsemnist3d head=5 lr=9.99e-05 m=0.90115 w_cons=0.006 [20/20] loss 0.5996 cls 0.6024 cons 0.11946 | 410 img/s
+CYCLE 7 val AUC teacher organ3d=0.8887 nodule3d=0.7230 adrenal3d=0.7473 fracture3d=0.6923 vessel3d=0.7332 synapse3d=0.6692 | mean teacher 0.7423 student 0.6970 | best 0.7430 @ 5 | 23s
+	cycle 8/100 organmnist3d head=0 lr=9.98e-05 m=0.90120 w_cons=0.006 [16/16] loss 1.9877 cls 1.9992 cons 0.08321 | 409 img/s
+	cycle 8/100 nodulemnist3d head=1 lr=9.98e-05 m=0.90126 w_cons=0.006 [19/19] loss 0.5093 cls 0.5118 cons 0.12697 | 412 img/s
+	cycle 8/100 adrenalmnist3d head=2 lr=9.98e-05 m=0.90132 w_cons=0.007 [19/19] loss 0.4802 cls 0.4832 cons 0.03241 | 414 img/s
+	cycle 8/100 fracturemnist3d head=3 lr=9.98e-05 m=0.90138 w_cons=0.007 [17/17] loss 1.0120 cls 1.0187 cons 0.04626 | 362 img/s
+	cycle 8/100 vesselmnist3d head=4 lr=9.98e-05 m=0.90144 w_cons=0.007 [21/21] loss 0.3237 cls 0.3259 cons 0.02515 | 405 img/s
+	cycle 8/100 synapsemnist3d head=5 lr=9.98e-05 m=0.90151 w_cons=0.008 [20/20] loss 0.6106 cls 0.6126 cons 0.35241 | 415 img/s
+CYCLE 8 val AUC teacher organ3d=0.9083 nodule3d=0.7447 adrenal3d=0.7566 fracture3d=0.6732 vessel3d=0.7367 synapse3d=0.6816 | mean teacher 0.7502 student 0.6934 | best 0.7502 @ 8 | 25s
+	cycle 9/100 organmnist3d head=0 lr=9.96e-05 m=0.90157 w_cons=0.008 [16/16] loss 2.0726 cls 2.0880 cons 0.12640 | 397 img/s
+	cycle 9/100 nodulemnist3d head=1 lr=9.96e-05 m=0.90164 w_cons=0.008 [19/19] loss 0.5239 cls 0.5276 cons 0.08402 | 397 img/s
+	cycle 9/100 adrenalmnist3d head=2 lr=9.96e-05 m=0.90170 w_cons=0.009 [19/19] loss 0.4673 cls 0.4709 cons 0.05260 | 401 img/s
+	cycle 9/100 fracturemnist3d head=3 lr=9.96e-05 m=0.90177 w_cons=0.009 [17/17] loss 1.0834 cls 1.0925 cons 0.06874 | 390 img/s
+	cycle 9/100 vesselmnist3d head=4 lr=9.96e-05 m=0.90184 w_cons=0.009 [21/21] loss 0.3644 cls 0.3646 cons 0.33696 | 410 img/s
+	cycle 9/100 synapsemnist3d head=5 lr=9.96e-05 m=0.90191 w_cons=0.010 [20/20] loss 0.6252 cls 0.6290 cons 0.23015 | 408 img/s
+CYCLE 9 val AUC teacher organ3d=0.9304 nodule3d=0.7716 adrenal3d=0.7578 fracture3d=0.6980 vessel3d=0.7476 synapse3d=0.5181 | mean teacher 0.7372 student 0.6879 | best 0.7502 @ 8 | 24s
+	cycle 10/100 organmnist3d head=0 lr=9.93e-05 m=0.90199 w_cons=0.010 [16/16] loss 1.8391 cls 1.8559 cons 0.15902 | 400 img/s
+	cycle 10/100 nodulemnist3d head=1 lr=9.93e-05 m=0.90206 w_cons=0.010 [19/19] loss 0.5309 cls 0.5355 cons 0.08563 | 404 img/s
+	cycle 10/100 adrenalmnist3d head=2 lr=9.93e-05 m=0.90213 w_cons=0.011 [19/19] loss 0.4376 cls 0.4417 cons 0.05391 | 394 img/s
+	cycle 10/100 fracturemnist3d head=3 lr=9.93e-05 m=0.90221 w_cons=0.011 [17/17] loss 1.0759 cls 1.0857 cons 0.19463 | 396 img/s
+	cycle 10/100 vesselmnist3d head=4 lr=9.93e-05 m=0.90229 w_cons=0.011 [21/21] loss 0.3477 cls 0.3502 cons 0.13245 | 411 img/s
+	cycle 10/100 synapsemnist3d head=5 lr=9.93e-05 m=0.90237 w_cons=0.012 [20/20] loss 0.5975 cls 0.6016 cons 0.25294 | 410 img/s
+CYCLE 10 val AUC teacher organ3d=0.9286 nodule3d=0.7687 adrenal3d=0.7542 fracture3d=0.6480 vessel3d=0.7540 synapse3d=0.5723 | mean teacher 0.7376 student 0.7083 | best 0.7502 @ 8 | 24s
+	cycle 11/100 organmnist3d head=0 lr=9.90e-05 m=0.90245 w_cons=0.012 [16/16] loss 1.6427 cls 1.6618 cons 0.10165 | 398 img/s
+	cycle 11/100 nodulemnist3d head=1 lr=9.90e-05 m=0.90253 w_cons=0.013 [19/19] loss 0.5225 cls 0.5276 cons 0.12624 | 399 img/s
+	cycle 11/100 adrenalmnist3d head=2 lr=9.90e-05 m=0.90261 w_cons=0.013 [19/19] loss 0.5489 cls 0.5550 cons 0.08594 | 416 img/s
+	cycle 11/100 fracturemnist3d head=3 lr=9.90e-05 m=0.90270 w_cons=0.013 [17/17] loss 1.0143 cls 1.0274 cons 0.05573 | 385 img/s
+	cycle 11/100 vesselmnist3d head=4 lr=9.90e-05 m=0.90278 w_cons=0.014 [21/21] loss 0.3233 cls 0.3275 cons 0.02550 | 401 img/s
+	cycle 11/100 synapsemnist3d head=5 lr=9.90e-05 m=0.90287 w_cons=0.014 [20/20] loss 0.5847 cls 0.5916 cons 0.11207 | 392 img/s
+CYCLE 11 val AUC teacher organ3d=0.9185 nodule3d=0.7889 adrenal3d=0.7578 fracture3d=0.6386 vessel3d=0.7524 synapse3d=0.5994 | mean teacher 0.7426 student 0.7384 | best 0.7502 @ 8 | 24s
+	cycle 12/100 organmnist3d head=0 lr=9.87e-05 m=0.90296 w_cons=0.015 [16/16] loss 1.6394 cls 1.6624 cons 0.11028 | 350 img/s
+	cycle 12/100 nodulemnist3d head=1 lr=9.87e-05 m=0.90305 w_cons=0.015 [19/19] loss 0.5030 cls 0.5095 cons 0.07762 | 405 img/s
+	cycle 12/100 adrenalmnist3d head=2 lr=9.87e-05 m=0.90314 w_cons=0.016 [19/19] loss 0.5060 cls 0.5129 cons 0.07051 | 391 img/s
+	cycle 12/100 fracturemnist3d head=3 lr=9.87e-05 m=0.90323 w_cons=0.016 [17/17] loss 1.0022 cls 1.0174 cons 0.07658 | 367 img/s
+	cycle 12/100 vesselmnist3d head=4 lr=9.87e-05 m=0.90332 w_cons=0.017 [21/21] loss 0.3644 cls 0.3698 cons 0.04654 | 419 img/s
+	cycle 12/100 synapsemnist3d head=5 lr=9.87e-05 m=0.90342 w_cons=0.017 [20/20] loss 0.5838 cls 0.5922 cons 0.10319 | 410 img/s
+CYCLE 12 val AUC teacher organ3d=0.9082 nodule3d=0.7703 adrenal3d=0.7491 fracture3d=0.6433 vessel3d=0.7489 synapse3d=0.6367 | mean teacher 0.7428 student 0.7017 | best 0.7502 @ 8 | 24s
+	cycle 13/100 organmnist3d head=0 lr=9.83e-05 m=0.90351 w_cons=0.018 [16/16] loss 1.6495 cls 1.6768 cons 0.11920 | 405 img/s
+	cycle 13/100 nodulemnist3d head=1 lr=9.83e-05 m=0.90361 w_cons=0.018 [19/19] loss 0.6115 cls 0.6210 cons 0.09582 | 410 img/s
+	cycle 13/100 adrenalmnist3d head=2 lr=9.83e-05 m=0.90371 w_cons=0.019 [19/19] loss 0.4500 cls 0.4578 cons 0.03527 | 375 img/s
+	cycle 13/100 fracturemnist3d head=3 lr=9.83e-05 m=0.90381 w_cons=0.019 [17/17] loss 1.0033 cls 1.0223 cons 0.02182 | 400 img/s
+	cycle 13/100 vesselmnist3d head=4 lr=9.83e-05 m=0.90391 w_cons=0.020 [21/21] loss 0.3366 cls 0.3426 cons 0.03384 | 409 img/s
+	cycle 13/100 synapsemnist3d head=5 lr=9.83e-05 m=0.90401 w_cons=0.020 [20/20] loss 0.5820 cls 0.5928 cons 0.05355 | 404 img/s
+CYCLE 13 val AUC teacher organ3d=0.8755 nodule3d=0.7546 adrenal3d=0.7476 fracture3d=0.6371 vessel3d=0.7492 synapse3d=0.5922 | mean teacher 0.7260 student 0.7226 | best 0.7502 @ 8 | 24s
+	cycle 14/100 organmnist3d head=0 lr=9.78e-05 m=0.90411 w_cons=0.021 [16/16] loss 1.5384 cls 1.5686 cons 0.10180 | 393 img/s
+	cycle 14/100 nodulemnist3d head=1 lr=9.78e-05 m=0.90422 w_cons=0.021 [19/19] loss 0.4960 cls 0.5025 cons 0.19341 | 397 img/s
+	cycle 14/100 adrenalmnist3d head=2 lr=9.78e-05 m=0.90432 w_cons=0.022 [19/19] loss 0.4466 cls 0.4539 cons 0.11758 | 401 img/s
+	cycle 14/100 fracturemnist3d head=3 lr=9.78e-05 m=0.90443 w_cons=0.022 [17/17] loss 1.0087 cls 1.0296 cons 0.08528 | 395 img/s
+	cycle 14/100 vesselmnist3d head=4 lr=9.78e-05 m=0.90454 w_cons=0.023 [21/21] loss 0.3421 cls 0.3485 cons 0.06341 | 415 img/s
+	cycle 14/100 synapsemnist3d head=5 lr=9.78e-05 m=0.90465 w_cons=0.023 [20/20] loss 0.5716 cls 0.5828 cons 0.10113 | 397 img/s
+CYCLE 14 val AUC teacher organ3d=0.9152 nodule3d=0.7930 adrenal3d=0.7512 fracture3d=0.6431 vessel3d=0.7489 synapse3d=0.5975 | mean teacher 0.7415 student 0.7410 | best 0.7502 @ 8 | 24s
+	cycle 15/100 organmnist3d head=0 lr=9.73e-05 m=0.90476 w_cons=0.024 [16/16] loss 1.2839 cls 1.3129 cons 0.09458 | 402 img/s
+	cycle 15/100 nodulemnist3d head=1 lr=9.73e-05 m=0.90487 w_cons=0.024 [19/19] loss 0.4921 cls 0.5027 cons 0.06747 | 406 img/s
+	cycle 15/100 adrenalmnist3d head=2 lr=9.73e-05 m=0.90498 w_cons=0.025 [19/19] loss 0.4695 cls 0.4798 cons 0.06366 | 413 img/s
+	cycle 15/100 fracturemnist3d head=3 lr=9.73e-05 m=0.90510 w_cons=0.025 [17/17] loss 1.0061 cls 1.0311 cons 0.04675 | 366 img/s
+	cycle 15/100 vesselmnist3d head=4 lr=9.73e-05 m=0.90521 w_cons=0.026 [21/21] loss 0.3244 cls 0.3303 cons 0.10471 | 403 img/s
+	cycle 15/100 synapsemnist3d head=5 lr=9.73e-05 m=0.90533 w_cons=0.027 [20/20] loss 0.5608 cls 0.5735 cons 0.09579 | 402 img/s
+CYCLE 15 val AUC teacher organ3d=0.9367 nodule3d=0.7940 adrenal3d=0.7536 fracture3d=0.6327 vessel3d=0.7509 synapse3d=0.6337 | mean teacher 0.7503 student 0.7395 | best 0.7503 @ 15 | 25s
+	cycle 16/100 organmnist3d head=0 lr=9.68e-05 m=0.90545 w_cons=0.027 [16/16] loss 1.2145 cls 1.2452 cons 0.11893 | 406 img/s
+	cycle 16/100 nodulemnist3d head=1 lr=9.68e-05 m=0.90557 w_cons=0.028 [19/19] loss 0.5672 cls 0.5801 cons 0.11636 | 400 img/s
+	cycle 16/100 adrenalmnist3d head=2 lr=9.68e-05 m=0.90569 w_cons=0.028 [19/19] loss 0.4705 cls 0.4834 cons 0.02898 | 404 img/s
+	cycle 16/100 fracturemnist3d head=3 lr=9.68e-05 m=0.90581 w_cons=0.029 [17/17] loss 1.0056 cls 1.0332 cons 0.08094 | 396 img/s
+	cycle 16/100 vesselmnist3d head=4 lr=9.68e-05 m=0.90593 w_cons=0.030 [21/21] loss 0.3517 cls 0.3612 cons 0.04374 | 397 img/s
+	cycle 16/100 synapsemnist3d head=5 lr=9.68e-05 m=0.90606 w_cons=0.030 [20/20] loss 0.5785 cls 0.5922 cons 0.13851 | 415 img/s
+CYCLE 16 val AUC teacher organ3d=0.9603 nodule3d=0.8176 adrenal3d=0.7515 fracture3d=0.6453 vessel3d=0.7466 synapse3d=0.6466 | mean teacher 0.7613 student 0.7597 | best 0.7613 @ 16 | 24s
+	cycle 17/100 organmnist3d head=0 lr=9.62e-05 m=0.90618 w_cons=0.031 [16/16] loss 1.2524 cls 1.2894 cons 0.09283 | 396 img/s
+	cycle 17/100 nodulemnist3d head=1 lr=9.62e-05 m=0.90631 w_cons=0.032 [19/19] loss 0.4602 cls 0.4725 cons 0.08350 | 337 img/s
+	cycle 17/100 adrenalmnist3d head=2 lr=9.62e-05 m=0.90644 w_cons=0.032 [19/19] loss 0.4819 cls 0.4958 cons 0.06525 | 410 img/s
+	cycle 17/100 fracturemnist3d head=3 lr=9.62e-05 m=0.90657 w_cons=0.033 [17/17] loss 0.9802 cls 1.0115 cons 0.05625 | 404 img/s
+	cycle 17/100 vesselmnist3d head=4 lr=9.62e-05 m=0.90670 w_cons=0.033 [21/21] loss 0.3144 cls 0.3242 cons 0.03072 | 415 img/s
+	cycle 17/100 synapsemnist3d head=5 lr=9.62e-05 m=0.90683 w_cons=0.034 [20/20] loss 0.5892 cls 0.6045 cons 0.15685 | 412 img/s
+CYCLE 17 val AUC teacher organ3d=0.9537 nodule3d=0.8321 adrenal3d=0.7512 fracture3d=0.6566 vessel3d=0.7457 synapse3d=0.6792 | mean teacher 0.7697 student 0.7115 | best 0.7697 @ 17 | 24s
+	cycle 18/100 organmnist3d head=0 lr=9.55e-05 m=0.90696 w_cons=0.035 [16/16] loss 1.3046 cls 1.3485 cons 0.08979 | 404 img/s
+	cycle 18/100 nodulemnist3d head=1 lr=9.55e-05 m=0.90710 w_cons=0.035 [19/19] loss 0.4593 cls 0.4733 cons 0.07986 | 407 img/s
+	cycle 18/100 adrenalmnist3d head=2 lr=9.55e-05 m=0.90723 w_cons=0.036 [19/19] loss 0.4508 cls 0.4658 cons 0.05193 | 414 img/s
+	cycle 18/100 fracturemnist3d head=3 lr=9.55e-05 m=0.90737 w_cons=0.037 [17/17] loss 0.9563 cls 0.9914 cons 0.03849 | 401 img/s
+	cycle 18/100 vesselmnist3d head=4 lr=9.55e-05 m=0.90751 w_cons=0.038 [21/21] loss 0.3104 cls 0.3206 cons 0.04981 | 414 img/s
+	cycle 18/100 synapsemnist3d head=5 lr=9.55e-05 m=0.90764 w_cons=0.038 [20/20] loss 0.5743 cls 0.5916 cons 0.13950 | 408 img/s
+CYCLE 18 val AUC teacher organ3d=0.9474 nodule3d=0.8327 adrenal3d=0.7434 fracture3d=0.6413 vessel3d=0.7523 synapse3d=0.6143 | mean teacher 0.7552 student 0.7619 | best 0.7697 @ 17 | 24s
+	cycle 19/100 organmnist3d head=0 lr=9.48e-05 m=0.90778 w_cons=0.039 [16/16] loss 1.0714 cls 1.1101 cons 0.11642 | 381 img/s
+	cycle 19/100 nodulemnist3d head=1 lr=9.48e-05 m=0.90792 w_cons=0.040 [19/19] loss 0.4273 cls 0.4418 cons 0.07461 | 386 img/s
+	cycle 19/100 adrenalmnist3d head=2 lr=9.48e-05 m=0.90807 w_cons=0.040 [19/19] loss 0.4282 cls 0.4450 cons 0.02839 | 399 img/s
+	cycle 19/100 fracturemnist3d head=3 lr=9.48e-05 m=0.90821 w_cons=0.041 [17/17] loss 1.0286 cls 1.0696 cons 0.07162 | 400 img/s
+	cycle 19/100 vesselmnist3d head=4 lr=9.48e-05 m=0.90835 w_cons=0.042 [21/21] loss 0.3356 cls 0.3486 cons 0.03635 | 414 img/s
+	cycle 19/100 synapsemnist3d head=5 lr=9.48e-05 m=0.90850 w_cons=0.042 [20/20] loss 0.6490 cls 0.6675 cons 0.23182 | 413 img/s
+CYCLE 19 val AUC teacher organ3d=0.9642 nodule3d=0.8264 adrenal3d=0.7449 fracture3d=0.6395 vessel3d=0.7581 synapse3d=0.6753 | mean teacher 0.7680 student 0.7300 | best 0.7697 @ 17 | 24s
+	cycle 20/100 organmnist3d head=0 lr=9.40e-05 m=0.90865 w_cons=0.043 [16/16] loss 1.1229 cls 1.1691 cons 0.09956 | 396 img/s
+	cycle 20/100 nodulemnist3d head=1 lr=9.40e-05 m=0.90879 w_cons=0.044 [19/19] loss 0.4354 cls 0.4513 cons 0.08873 | 407 img/s
+	cycle 20/100 adrenalmnist3d head=2 lr=9.40e-05 m=0.90894 w_cons=0.045 [19/19] loss 0.4248 cls 0.4433 cons 0.03081 | 426 img/s
+	cycle 20/100 fracturemnist3d head=3 lr=9.40e-05 m=0.90909 w_cons=0.045 [17/17] loss 0.9894 cls 1.0348 cons 0.03665 | 403 img/s
+	cycle 20/100 vesselmnist3d head=4 lr=9.40e-05 m=0.90924 w_cons=0.046 [21/21] loss 0.3077 cls 0.3216 cons 0.01991 | 407 img/s
+	cycle 20/100 synapsemnist3d head=5 lr=9.40e-05 m=0.90940 w_cons=0.047 [20/20] loss 0.5802 cls 0.6001 cons 0.17562 | 408 img/s
+CYCLE 20 val AUC teacher organ3d=0.9662 nodule3d=0.8243 adrenal3d=0.7515 fracture3d=0.6327 vessel3d=0.7639 synapse3d=0.6165 | mean teacher 0.7592 student 0.7476 | best 0.7697 @ 17 | 24s
+	cycle 21/100 organmnist3d head=0 lr=9.32e-05 m=0.90955 w_cons=0.048 [16/16] loss 0.9099 cls 0.9503 cons 0.10284 | 395 img/s
+	cycle 21/100 nodulemnist3d head=1 lr=9.32e-05 m=0.90970 w_cons=0.049 [19/19] loss 0.4504 cls 0.4688 cons 0.08873 | 407 img/s
+	cycle 21/100 adrenalmnist3d head=2 lr=9.32e-05 m=0.90986 w_cons=0.049 [19/19] loss 0.4152 cls 0.4335 cons 0.06162 | 412 img/s
+	cycle 21/100 fracturemnist3d head=3 lr=9.32e-05 m=0.91002 w_cons=0.050 [17/17] loss 0.9528 cls 1.0009 cons 0.04097 | 405 img/s
+	cycle 21/100 vesselmnist3d head=4 lr=9.32e-05 m=0.91017 w_cons=0.051 [21/21] loss 0.3233 cls 0.3384 cons 0.04156 | 417 img/s
+	cycle 21/100 synapsemnist3d head=5 lr=9.32e-05 m=0.91033 w_cons=0.052 [20/20] loss 0.5572 cls 0.5833 cons 0.07691 | 415 img/s
+CYCLE 21 val AUC teacher organ3d=0.9599 nodule3d=0.8254 adrenal3d=0.7554 fracture3d=0.6530 vessel3d=0.7648 synapse3d=0.6089 | mean teacher 0.7612 student 0.7725 | best 0.7697 @ 17 | 23s
+	cycle 22/100 organmnist3d head=0 lr=9.24e-05 m=0.91049 w_cons=0.052 [16/16] loss 0.7814 cls 0.8188 cons 0.10555 | 405 img/s
+	cycle 22/100 nodulemnist3d head=1 lr=9.24e-05 m=0.91065 w_cons=0.053 [19/19] loss 0.3946 cls 0.4136 cons 0.05743 | 406 img/s
+	cycle 22/100 adrenalmnist3d head=2 lr=9.24e-05 m=0.91082 w_cons=0.054 [19/19] loss 0.4321 cls 0.4545 cons 0.04079 | 350 img/s
+	cycle 22/100 fracturemnist3d head=3 lr=9.24e-05 m=0.91098 w_cons=0.055 [17/17] loss 0.9584 cls 1.0112 cons 0.05016 | 369 img/s
+	cycle 22/100 vesselmnist3d head=4 lr=9.24e-05 m=0.91114 w_cons=0.056 [21/21] loss 0.3095 cls 0.3261 cons 0.02771 | 423 img/s
+	cycle 22/100 synapsemnist3d head=5 lr=9.24e-05 m=0.91131 w_cons=0.057 [20/20] loss 0.5172 cls 0.5389 cons 0.15512 | 398 img/s
+CYCLE 22 val AUC teacher organ3d=0.9742 nodule3d=0.8061 adrenal3d=0.7548 fracture3d=0.6917 vessel3d=0.7797 synapse3d=0.6578 | mean teacher 0.7774 student 0.7655 | best 0.7774 @ 22 | 26s
+	cycle 23/100 organmnist3d head=0 lr=9.15e-05 m=0.91147 w_cons=0.057 [16/16] loss 0.7619 cls 0.8012 cons 0.11608 | 409 img/s
+	cycle 23/100 nodulemnist3d head=1 lr=9.15e-05 m=0.91164 w_cons=0.058 [19/19] loss 0.4351 cls 0.4541 cons 0.12768 | 410 img/s
+	cycle 23/100 adrenalmnist3d head=2 lr=9.15e-05 m=0.91181 w_cons=0.059 [19/19] loss 0.4190 cls 0.4434 cons 0.03121 | 381 img/s
+	cycle 23/100 fracturemnist3d head=3 lr=9.15e-05 m=0.91198 w_cons=0.060 [17/17] loss 1.0024 cls 1.0640 cons 0.03600 | 408 img/s
+	cycle 23/100 vesselmnist3d head=4 lr=9.15e-05 m=0.91215 w_cons=0.061 [21/21] loss 0.3253 cls 0.3428 cons 0.05503 | 383 img/s
+	cycle 23/100 synapsemnist3d head=5 lr=9.15e-05 m=0.91232 w_cons=0.062 [20/20] loss 0.5291 cls 0.5590 cons 0.07386 | 411 img/s
+CYCLE 23 val AUC teacher organ3d=0.9604 nodule3d=0.8115 adrenal3d=0.7566 fracture3d=0.6508 vessel3d=0.7847 synapse3d=0.6700 | mean teacher 0.7723 student 0.7660 | best 0.7774 @ 22 | 24s
+	cycle 24/100 organmnist3d head=0 lr=9.05e-05 m=0.91249 w_cons=0.062 [16/16] loss 0.7324 cls 0.7733 cons 0.11839 | 408 img/s
+	cycle 24/100 nodulemnist3d head=1 lr=9.05e-05 m=0.91267 w_cons=0.063 [19/19] loss 0.4094 cls 0.4289 cons 0.12143 | 407 img/s
+	cycle 24/100 adrenalmnist3d head=2 lr=9.05e-05 m=0.91284 w_cons=0.064 [19/19] loss 0.4129 cls 0.4380 cons 0.04589 | 405 img/s
+	cycle 24/100 fracturemnist3d head=3 lr=9.05e-05 m=0.91302 w_cons=0.065 [17/17] loss 0.9440 cls 1.0065 cons 0.04767 | 395 img/s
+	cycle 24/100 vesselmnist3d head=4 lr=9.05e-05 m=0.91320 w_cons=0.066 [21/21] loss 0.3087 cls 0.3281 cons 0.03333 | 418 img/s
+	cycle 24/100 synapsemnist3d head=5 lr=9.05e-05 m=0.91337 w_cons=0.067 [20/20] loss 0.5318 cls 0.5574 cons 0.17397 | 410 img/s
+CYCLE 24 val AUC teacher organ3d=0.9736 nodule3d=0.8183 adrenal3d=0.7656 fracture3d=0.6502 vessel3d=0.7914 synapse3d=0.6785 | mean teacher 0.7796 student 0.7712 | best 0.7796 @ 24 | 24s
+	cycle 25/100 organmnist3d head=0 lr=8.96e-05 m=0.91355 w_cons=0.068 [16/16] loss 0.6723 cls 0.7101 cons 0.15239 | 399 img/s
+	cycle 25/100 nodulemnist3d head=1 lr=8.96e-05 m=0.91373 w_cons=0.069 [19/19] loss 0.4322 cls 0.4558 cons 0.11146 | 411 img/s
+	cycle 25/100 adrenalmnist3d head=2 lr=8.96e-05 m=0.91391 w_cons=0.070 [19/19] loss 0.4458 cls 0.4772 cons 0.02563 | 411 img/s
+	cycle 25/100 fracturemnist3d head=3 lr=8.96e-05 m=0.91409 w_cons=0.070 [17/17] loss 0.9125 cls 0.9799 cons 0.02356 | 408 img/s
+	cycle 25/100 vesselmnist3d head=4 lr=8.96e-05 m=0.91428 w_cons=0.071 [21/21] loss 0.2918 cls 0.3122 cons 0.02593 | 377 img/s
+	cycle 25/100 synapsemnist3d head=5 lr=8.96e-05 m=0.91446 w_cons=0.072 [20/20] loss 0.5474 cls 0.5808 cons 0.11928 | 405 img/s
+CYCLE 25 val AUC teacher organ3d=0.9899 nodule3d=0.8308 adrenal3d=0.7673 fracture3d=0.6574 vessel3d=0.8004 synapse3d=0.6523 | mean teacher 0.7830 student 0.7881 | best 0.7830 @ 25 | 24s
+	cycle 26/100 organmnist3d head=0 lr=8.85e-05 m=0.91464 w_cons=0.073 [16/16] loss 0.6808 cls 0.7261 cons 0.10778 | 406 img/s
+	cycle 26/100 nodulemnist3d head=1 lr=8.85e-05 m=0.91483 w_cons=0.074 [19/19] loss 0.4119 cls 0.4330 cons 0.14747 | 407 img/s
+	cycle 26/100 adrenalmnist3d head=2 lr=8.85e-05 m=0.91502 w_cons=0.075 [19/19] loss 0.4074 cls 0.4368 cons 0.04479 | 406 img/s
+	cycle 26/100 fracturemnist3d head=3 lr=8.85e-05 m=0.91520 w_cons=0.076 [17/17] loss 0.9453 cls 1.0199 cons 0.03855 | 399 img/s
+	cycle 26/100 vesselmnist3d head=4 lr=8.85e-05 m=0.91539 w_cons=0.077 [21/21] loss 0.2894 cls 0.3109 cons 0.03226 | 412 img/s
+	cycle 26/100 synapsemnist3d head=5 lr=8.85e-05 m=0.91558 w_cons=0.078 [20/20] loss 0.5221 cls 0.5601 cons 0.07251 | 416 img/s
+CYCLE 26 val AUC teacher organ3d=0.9804 nodule3d=0.8179 adrenal3d=0.7703 fracture3d=0.6647 vessel3d=0.7979 synapse3d=0.6490 | mean teacher 0.7800 student 0.7657 | best 0.7830 @ 25 | 24s
+	cycle 27/100 organmnist3d head=0 lr=8.75e-05 m=0.91577 w_cons=0.079 [16/16] loss 0.7329 cls 0.7859 cons 0.11342 | 390 img/s
+	cycle 27/100 nodulemnist3d head=1 lr=8.75e-05 m=0.91596 w_cons=0.080 [19/19] loss 0.4253 cls 0.4542 cons 0.09210 | 402 img/s
+	cycle 27/100 adrenalmnist3d head=2 lr=8.75e-05 m=0.91616 w_cons=0.081 [19/19] loss 0.4030 cls 0.4351 cons 0.03758 | 415 img/s
+	cycle 27/100 fracturemnist3d head=3 lr=8.75e-05 m=0.91635 w_cons=0.082 [17/17] loss 0.8899 cls 0.9649 cons 0.04770 | 371 img/s
+	cycle 27/100 vesselmnist3d head=4 lr=8.75e-05 m=0.91654 w_cons=0.083 [21/21] loss 0.3099 cls 0.3346 cons 0.03591 | 405 img/s
+	cycle 27/100 synapsemnist3d head=5 lr=8.75e-05 m=0.91674 w_cons=0.084 [20/20] loss 0.5851 cls 0.6245 cons 0.15378 | 417 img/s
+CYCLE 27 val AUC teacher organ3d=0.9773 nodule3d=0.8340 adrenal3d=0.7712 fracture3d=0.6668 vessel3d=0.7907 synapse3d=0.6475 | mean teacher 0.7813 student 0.7683 | best 0.7830 @ 25 | 24s
+	cycle 28/100 organmnist3d head=0 lr=8.64e-05 m=0.91693 w_cons=0.085 [16/16] loss 0.7514 cls 0.8088 cons 0.13068 | 404 img/s
+	cycle 28/100 nodulemnist3d head=1 lr=8.64e-05 m=0.91713 w_cons=0.086 [19/19] loss 0.4191 cls 0.4514 cons 0.07437 | 393 img/s
+	cycle 28/100 adrenalmnist3d head=2 lr=8.64e-05 m=0.91733 w_cons=0.087 [19/19] loss 0.4021 cls 0.4378 cons 0.02562 | 405 img/s
+	cycle 28/100 fracturemnist3d head=3 lr=8.64e-05 m=0.91753 w_cons=0.088 [17/17] loss 0.8867 cls 0.9695 cons 0.02476 | 402 img/s
+	cycle 28/100 vesselmnist3d head=4 lr=8.64e-05 m=0.91773 w_cons=0.089 [21/21] loss 0.2938 cls 0.3196 cons 0.02813 | 425 img/s
+	cycle 28/100 synapsemnist3d head=5 lr=8.64e-05 m=0.91793 w_cons=0.090 [20/20] loss 0.5866 cls 0.6291 cons 0.15533 | 416 img/s
+CYCLE 28 val AUC teacher organ3d=0.9906 nodule3d=0.8519 adrenal3d=0.7727 fracture3d=0.6700 vessel3d=0.7948 synapse3d=0.6814 | mean teacher 0.7936 student 0.7783 | best 0.7936 @ 28 | 24s
+	cycle 29/100 organmnist3d head=0 lr=8.52e-05 m=0.91813 w_cons=0.091 [16/16] loss 0.6474 cls 0.7006 cons 0.11330 | 403 img/s
+	cycle 29/100 nodulemnist3d head=1 lr=8.52e-05 m=0.91833 w_cons=0.092 [19/19] loss 0.3855 cls 0.4139 cons 0.10503 | 400 img/s
+	cycle 29/100 adrenalmnist3d head=2 lr=8.52e-05 m=0.91853 w_cons=0.093 [19/19] loss 0.3948 cls 0.4302 cons 0.04760 | 390 img/s
+	cycle 29/100 fracturemnist3d head=3 lr=8.52e-05 m=0.91874 w_cons=0.094 [17/17] loss 0.8828 cls 0.9706 cons 0.03394 | 400 img/s
+	cycle 29/100 vesselmnist3d head=4 lr=8.52e-05 m=0.91894 w_cons=0.095 [21/21] loss 0.2727 cls 0.2982 cons 0.02957 | 405 img/s
+	cycle 29/100 synapsemnist3d head=5 lr=8.52e-05 m=0.91915 w_cons=0.096 [20/20] loss 0.5192 cls 0.5621 cons 0.11422 | 418 img/s
+CYCLE 29 val AUC teacher organ3d=0.9935 nodule3d=0.8514 adrenal3d=0.7697 fracture3d=0.6704 vessel3d=0.7956 synapse3d=0.6464 | mean teacher 0.7878 student 0.7661 | best 0.7936 @ 28 | 24s
+	cycle 30/100 organmnist3d head=0 lr=8.40e-05 m=0.91935 w_cons=0.097 [16/16] loss 0.7835 cls 0.8534 cons 0.13075 | 410 img/s
+	cycle 30/100 nodulemnist3d head=1 lr=8.40e-05 m=0.91956 w_cons=0.098 [19/19] loss 0.3857 cls 0.4163 cons 0.10286 | 410 img/s
+	cycle 30/100 adrenalmnist3d head=2 lr=8.40e-05 m=0.91977 w_cons=0.099 [19/19] loss 0.3891 cls 0.4275 cons 0.03850 | 417 img/s
+	cycle 30/100 fracturemnist3d head=3 lr=8.40e-05 m=0.91998 w_cons=0.100 [17/17] loss 0.8765 cls 0.9701 cons 0.03283 | 406 img/s
+	cycle 30/100 vesselmnist3d head=4 lr=8.40e-05 m=0.92019 w_cons=0.101 [21/21] loss 0.2704 cls 0.2974 cons 0.03083 | 415 img/s
+	cycle 30/100 synapsemnist3d head=5 lr=8.40e-05 m=0.92040 w_cons=0.102 [20/20] loss 0.5408 cls 0.5941 cons 0.07142 | 399 img/s
+CYCLE 30 val AUC teacher organ3d=0.9940 nodule3d=0.8361 adrenal3d=0.7784 fracture3d=0.6749 vessel3d=0.7963 synapse3d=0.6681 | mean teacher 0.7913 student 0.7741 | best 0.7936 @ 28 | 23s
+	cycle 31/100 organmnist3d head=0 lr=8.28e-05 m=0.92061 w_cons=0.103 [16/16] loss 0.6859 cls 0.7533 cons 0.09925 | 381 img/s
+	cycle 31/100 nodulemnist3d head=1 lr=8.28e-05 m=0.92082 w_cons=0.104 [19/19] loss 0.3813 cls 0.4161 cons 0.08141 | 388 img/s
+	cycle 31/100 adrenalmnist3d head=2 lr=8.28e-05 m=0.92104 w_cons=0.105 [19/19] loss 0.3930 cls 0.4361 cons 0.02572 | 411 img/s
+	cycle 31/100 fracturemnist3d head=3 lr=8.28e-05 m=0.92125 w_cons=0.106 [17/17] loss 0.8622 cls 0.9616 cons 0.02675 | 398 img/s
+	cycle 31/100 vesselmnist3d head=4 lr=8.28e-05 m=0.92146 w_cons=0.107 [21/21] loss 0.2771 cls 0.3074 cons 0.02497 | 415 img/s
+	cycle 31/100 synapsemnist3d head=5 lr=8.28e-05 m=0.92168 w_cons=0.108 [20/20] loss 0.4888 cls 0.5410 cons 0.05969 | 412 img/s
+CYCLE 31 val AUC teacher organ3d=0.9960 nodule3d=0.8187 adrenal3d=0.7796 fracture3d=0.6743 vessel3d=0.8029 synapse3d=0.6434 | mean teacher 0.7858 student 0.7747 | best 0.7936 @ 28 | 24s
+	cycle 32/100 organmnist3d head=0 lr=8.15e-05 m=0.92190 w_cons=0.109 [16/16] loss 0.6136 cls 0.6770 cons 0.09762 | 402 img/s
+	cycle 32/100 nodulemnist3d head=1 lr=8.15e-05 m=0.92211 w_cons=0.111 [19/19] loss 0.4152 cls 0.4554 cons 0.09242 | 391 img/s
+	cycle 32/100 adrenalmnist3d head=2 lr=8.15e-05 m=0.92233 w_cons=0.112 [19/19] loss 0.3835 cls 0.4282 cons 0.02809 | 407 img/s
+	cycle 32/100 fracturemnist3d head=3 lr=8.15e-05 m=0.92255 w_cons=0.113 [17/17] loss 0.8607 cls 0.9665 cons 0.02819 | 377 img/s
+	cycle 32/100 vesselmnist3d head=4 lr=8.15e-05 m=0.92277 w_cons=0.114 [21/21] loss 0.2641 cls 0.2944 cons 0.02841 | 416 img/s
+	cycle 32/100 synapsemnist3d head=5 lr=8.15e-05 m=0.92299 w_cons=0.115 [20/20] loss 0.4956 cls 0.5388 cons 0.16323 | 401 img/s
+CYCLE 32 val AUC teacher organ3d=0.9916 nodule3d=0.8358 adrenal3d=0.7874 fracture3d=0.6717 vessel3d=0.7976 synapse3d=0.6403 | mean teacher 0.7874 student 0.7903 | best 0.7936 @ 28 | 24s
+	cycle 33/100 organmnist3d head=0 lr=8.03e-05 m=0.92321 w_cons=0.116 [16/16] loss 0.6944 cls 0.7682 cons 0.13180 | 390 img/s
+	cycle 33/100 nodulemnist3d head=1 lr=8.03e-05 m=0.92343 w_cons=0.117 [19/19] loss 0.3929 cls 0.4337 cons 0.08571 | 404 img/s
+	cycle 33/100 adrenalmnist3d head=2 lr=8.03e-05 m=0.92365 w_cons=0.118 [19/19] loss 0.4250 cls 0.4770 cons 0.03758 | 408 img/s
+	cycle 33/100 fracturemnist3d head=3 lr=8.03e-05 m=0.92388 w_cons=0.119 [17/17] loss 0.8528 cls 0.9641 cons 0.03175 | 397 img/s
+	cycle 33/100 vesselmnist3d head=4 lr=8.03e-05 m=0.92410 w_cons=0.120 [21/21] loss 0.3181 cls 0.3556 cons 0.04414 | 412 img/s
+	cycle 33/100 synapsemnist3d head=5 lr=8.03e-05 m=0.92432 w_cons=0.122 [20/20] loss 0.4760 cls 0.5326 cons 0.06737 | 404 img/s
+CYCLE 33 val AUC teacher organ3d=0.9960 nodule3d=0.8358 adrenal3d=0.7853 fracture3d=0.6644 vessel3d=0.8016 synapse3d=0.6403 | mean teacher 0.7872 student 0.7718 | best 0.7936 @ 28 | 24s
+	cycle 34/100 organmnist3d head=0 lr=7.89e-05 m=0.92455 w_cons=0.123 [16/16] loss 0.5415 cls 0.6034 cons 0.09871 | 406 img/s
+	cycle 34/100 nodulemnist3d head=1 lr=7.89e-05 m=0.92477 w_cons=0.124 [19/19] loss 0.3606 cls 0.4020 cons 0.06805 | 389 img/s
+	cycle 34/100 adrenalmnist3d head=2 lr=7.89e-05 m=0.92500 w_cons=0.125 [19/19] loss 0.3832 cls 0.4339 cons 0.02795 | 415 img/s
+	cycle 34/100 fracturemnist3d head=3 lr=7.89e-05 m=0.92523 w_cons=0.126 [17/17] loss 0.8637 cls 0.9835 cons 0.03366 | 403 img/s
+	cycle 34/100 vesselmnist3d head=4 lr=7.89e-05 m=0.92545 w_cons=0.127 [21/21] loss 0.2821 cls 0.3183 cons 0.03425 | 413 img/s
+	cycle 34/100 synapsemnist3d head=5 lr=7.89e-05 m=0.92568 w_cons=0.128 [20/20] loss 0.5407 cls 0.6034 cons 0.11565 | 409 img/s
+CYCLE 34 val AUC teacher organ3d=0.9981 nodule3d=0.8374 adrenal3d=0.7913 fracture3d=0.6636 vessel3d=0.8022 synapse3d=0.6445 | mean teacher 0.7895 student 0.7994 | best 0.7936 @ 28 | 24s
+	cycle 35/100 organmnist3d head=0 lr=7.76e-05 m=0.92591 w_cons=0.130 [16/16] loss 0.4519 cls 0.5084 cons 0.07255 | 403 img/s
+	cycle 35/100 nodulemnist3d head=1 lr=7.76e-05 m=0.92614 w_cons=0.131 [19/19] loss 0.3579 cls 0.4021 cons 0.06356 | 376 img/s
+	cycle 35/100 adrenalmnist3d head=2 lr=7.76e-05 m=0.92637 w_cons=0.132 [19/19] loss 0.3681 cls 0.4208 cons 0.02077 | 384 img/s
+	cycle 35/100 fracturemnist3d head=3 lr=7.76e-05 m=0.92660 w_cons=0.133 [17/17] loss 0.8665 cls 0.9957 cons 0.02434 | 392 img/s
+	cycle 35/100 vesselmnist3d head=4 lr=7.76e-05 m=0.92684 w_cons=0.134 [21/21] loss 0.2614 cls 0.2985 cons 0.02187 | 404 img/s
+	cycle 35/100 synapsemnist3d head=5 lr=7.76e-05 m=0.92707 w_cons=0.135 [20/20] loss 0.5450 cls 0.6170 cons 0.08474 | 403 img/s
+CYCLE 35 val AUC teacher organ3d=0.9964 nodule3d=0.8289 adrenal3d=0.7874 fracture3d=0.6970 vessel3d=0.8090 synapse3d=0.6653 | mean teacher 0.7973 student 0.7616 | best 0.7973 @ 35 | 25s
+	cycle 36/100 organmnist3d head=0 lr=7.62e-05 m=0.92730 w_cons=0.137 [16/16] loss 0.4740 cls 0.5366 cons 0.07795 | 393 img/s
+	cycle 36/100 nodulemnist3d head=1 lr=7.62e-05 m=0.92753 w_cons=0.138 [19/19] loss 0.3541 cls 0.3996 cons 0.06868 | 398 img/s
+	cycle 36/100 adrenalmnist3d head=2 lr=7.62e-05 m=0.92777 w_cons=0.139 [19/19] loss 0.3601 cls 0.4137 cons 0.02731 | 408 img/s
+	cycle 36/100 fracturemnist3d head=3 lr=7.62e-05 m=0.92800 w_cons=0.140 [17/17] loss 0.8648 cls 0.9994 cons 0.03756 | 392 img/s
+	cycle 36/100 vesselmnist3d head=4 lr=7.62e-05 m=0.92824 w_cons=0.141 [21/21] loss 0.2554 cls 0.2940 cons 0.02024 | 417 img/s
+	cycle 36/100 synapsemnist3d head=5 lr=7.62e-05 m=0.92847 w_cons=0.142 [20/20] loss 0.4657 cls 0.5322 cons 0.06539 | 413 img/s
+CYCLE 36 val AUC teacher organ3d=0.9968 nodule3d=0.8328 adrenal3d=0.7826 fracture3d=0.7093 vessel3d=0.8125 synapse3d=0.6375 | mean teacher 0.7953 student 0.7942 | best 0.7973 @ 35 | 23s
+	cycle 37/100 organmnist3d head=0 lr=7.48e-05 m=0.92871 w_cons=0.144 [16/16] loss 0.5805 cls 0.6591 cons 0.11174 | 407 img/s
+	cycle 37/100 nodulemnist3d head=1 lr=7.48e-05 m=0.92895 w_cons=0.145 [19/19] loss 0.3510 cls 0.4031 cons 0.04355 | 416 img/s
+	cycle 37/100 adrenalmnist3d head=2 lr=7.48e-05 m=0.92919 w_cons=0.146 [19/19] loss 0.3504 cls 0.4071 cons 0.01853 | 404 img/s
+	cycle 37/100 fracturemnist3d head=3 lr=7.48e-05 m=0.92942 w_cons=0.147 [17/17] loss 0.8263 cls 0.9653 cons 0.02090 | 396 img/s
+	cycle 37/100 vesselmnist3d head=4 lr=7.48e-05 m=0.92966 w_cons=0.148 [21/21] loss 0.2548 cls 0.2960 cons 0.01854 | 420 img/s
+	cycle 37/100 synapsemnist3d head=5 lr=7.48e-05 m=0.92990 w_cons=0.150 [20/20] loss 0.5181 cls 0.5995 cons 0.05506 | 406 img/s
+CYCLE 37 val AUC teacher organ3d=0.9976 nodule3d=0.8321 adrenal3d=0.7874 fracture3d=0.7099 vessel3d=0.8150 synapse3d=0.6210 | mean teacher 0.7938 student 0.7994 | best 0.7973 @ 35 | 23s
+	cycle 38/100 organmnist3d head=0 lr=7.33e-05 m=0.93014 w_cons=0.151 [16/16] loss 0.4078 cls 0.4665 cons 0.07671 | 402 img/s
+	cycle 38/100 nodulemnist3d head=1 lr=7.33e-05 m=0.93038 w_cons=0.152 [19/19] loss 0.3381 cls 0.3897 cons 0.04990 | 400 img/s
+	cycle 38/100 adrenalmnist3d head=2 lr=7.33e-05 m=0.93062 w_cons=0.153 [19/19] loss 0.3621 cls 0.4234 cons 0.02284 | 406 img/s
+	cycle 38/100 fracturemnist3d head=3 lr=7.33e-05 m=0.93087 w_cons=0.154 [17/17] loss 0.8291 cls 0.9732 cons 0.03957 | 394 img/s
+	cycle 38/100 vesselmnist3d head=4 lr=7.33e-05 m=0.93111 w_cons=0.156 [21/21] loss 0.2548 cls 0.2976 cons 0.02210 | 409 img/s
+	cycle 38/100 synapsemnist3d head=5 lr=7.33e-05 m=0.93135 w_cons=0.157 [20/20] loss 0.4505 cls 0.5233 cons 0.05886 | 406 img/s
+CYCLE 38 val AUC teacher organ3d=0.9987 nodule3d=0.8330 adrenal3d=0.7877 fracture3d=0.7190 vessel3d=0.8162 synapse3d=0.6431 | mean teacher 0.7996 student 0.7789 | best 0.7996 @ 38 | 24s
+	cycle 39/100 organmnist3d head=0 lr=7.19e-05 m=0.93159 w_cons=0.158 [16/16] loss 0.3734 cls 0.4278 cons 0.08362 | 408 img/s
+	cycle 39/100 nodulemnist3d head=1 lr=7.19e-05 m=0.93184 w_cons=0.159 [19/19] loss 0.3745 cls 0.4363 cons 0.04787 | 402 img/s
+	cycle 39/100 adrenalmnist3d head=2 lr=7.19e-05 m=0.93208 w_cons=0.160 [19/19] loss 0.3556 cls 0.4199 cons 0.01909 | 391 img/s
+	cycle 39/100 fracturemnist3d head=3 lr=7.19e-05 m=0.93233 w_cons=0.162 [17/17] loss 0.8270 cls 0.9822 cons 0.02186 | 403 img/s
+	cycle 39/100 vesselmnist3d head=4 lr=7.19e-05 m=0.93257 w_cons=0.163 [21/21] loss 0.2428 cls 0.2832 cons 0.03530 | 412 img/s
+	cycle 39/100 synapsemnist3d head=5 lr=7.19e-05 m=0.93282 w_cons=0.164 [20/20] loss 0.4406 cls 0.5134 cons 0.06956 | 400 img/s
+CYCLE 39 val AUC teacher organ3d=0.9992 nodule3d=0.8328 adrenal3d=0.7874 fracture3d=0.7143 vessel3d=0.8182 synapse3d=0.6533 | mean teacher 0.8009 student 0.7895 | best 0.8009 @ 39 | 24s
+	cycle 40/100 organmnist3d head=0 lr=7.04e-05 m=0.93306 w_cons=0.165 [16/16] loss 0.3235 cls 0.3711 cons 0.08323 | 400 img/s
+	cycle 40/100 nodulemnist3d head=1 lr=7.04e-05 m=0.93331 w_cons=0.167 [19/19] loss 0.3816 cls 0.4455 cons 0.06229 | 412 img/s
+	cycle 40/100 adrenalmnist3d head=2 lr=7.04e-05 m=0.93356 w_cons=0.168 [19/19] loss 0.3666 cls 0.4360 cons 0.02257 | 415 img/s
+	cycle 40/100 fracturemnist3d head=3 lr=7.04e-05 m=0.93380 w_cons=0.169 [17/17] loss 0.8053 cls 0.9647 cons 0.02139 | 398 img/s
+	cycle 40/100 vesselmnist3d head=4 lr=7.04e-05 m=0.93405 w_cons=0.170 [21/21] loss 0.2375 cls 0.2812 cons 0.02435 | 420 img/s
+	cycle 40/100 synapsemnist3d head=5 lr=7.04e-05 m=0.93430 w_cons=0.172 [20/20] loss 0.4799 cls 0.5691 cons 0.04922 | 406 img/s
+CYCLE 40 val AUC teacher organ3d=0.9994 nodule3d=0.8472 adrenal3d=0.7904 fracture3d=0.7119 vessel3d=0.8195 synapse3d=0.6441 | mean teacher 0.8021 student 0.8062 | best 0.8021 @ 40 | 24s
+	cycle 41/100 organmnist3d head=0 lr=6.89e-05 m=0.93455 w_cons=0.173 [16/16] loss 0.4469 cls 0.5234 cons 0.08060 | 404 img/s
+	cycle 41/100 nodulemnist3d head=1 lr=6.89e-05 m=0.93480 w_cons=0.174 [19/19] loss 0.3365 cls 0.3956 cons 0.05558 | 406 img/s
+	cycle 41/100 adrenalmnist3d head=2 lr=6.89e-05 m=0.93505 w_cons=0.175 [19/19] loss 0.3852 cls 0.4605 cons 0.03097 | 404 img/s
+	cycle 41/100 fracturemnist3d head=3 lr=6.89e-05 m=0.93530 w_cons=0.176 [17/17] loss 0.7808 cls 0.9434 cons 0.02213 | 399 img/s
+	cycle 41/100 vesselmnist3d head=4 lr=6.89e-05 m=0.93555 w_cons=0.178 [21/21] loss 0.2366 cls 0.2825 cons 0.02422 | 423 img/s
+	cycle 41/100 synapsemnist3d head=5 lr=6.89e-05 m=0.93580 w_cons=0.179 [20/20] loss 0.4786 cls 0.5715 cons 0.05283 | 409 img/s
+CYCLE 41 val AUC teacher organ3d=0.9991 nodule3d=0.8393 adrenal3d=0.7901 fracture3d=0.7102 vessel3d=0.8244 synapse3d=0.6392 | mean teacher 0.8004 student 0.8052 | best 0.8021 @ 40 | 24s
+	cycle 42/100 organmnist3d head=0 lr=6.73e-05 m=0.93605 w_cons=0.180 [16/16] loss 0.3171 cls 0.3693 cons 0.07959 | 393 img/s
+	cycle 42/100 nodulemnist3d head=1 lr=6.73e-05 m=0.93630 w_cons=0.182 [19/19] loss 0.3214 cls 0.3812 cons 0.05190 | 399 img/s
+	cycle 42/100 adrenalmnist3d head=2 lr=6.73e-05 m=0.93655 w_cons=0.183 [19/19] loss 0.3462 cls 0.4186 cons 0.02245 | 409 img/s
+	cycle 42/100 fracturemnist3d head=3 lr=6.73e-05 m=0.93681 w_cons=0.184 [17/17] loss 0.7869 cls 0.9587 cons 0.02535 | 408 img/s
+	cycle 42/100 vesselmnist3d head=4 lr=6.73e-05 m=0.93706 w_cons=0.185 [21/21] loss 0.2279 cls 0.2737 cons 0.02632 | 416 img/s
+	cycle 42/100 synapsemnist3d head=5 lr=6.73e-05 m=0.93731 w_cons=0.187 [20/20] loss 0.4822 cls 0.5744 cons 0.08045 | 406 img/s
+CYCLE 42 val AUC teacher organ3d=0.9992 nodule3d=0.8368 adrenal3d=0.7925 fracture3d=0.7138 vessel3d=0.8311 synapse3d=0.6667 | mean teacher 0.8067 student 0.7889 | best 0.8067 @ 42 | 24s
+	cycle 43/100 organmnist3d head=0 lr=6.58e-05 m=0.93757 w_cons=0.188 [16/16] loss 0.4112 cls 0.4819 cons 0.10563 | 389 img/s
+	cycle 43/100 nodulemnist3d head=1 lr=6.58e-05 m=0.93782 w_cons=0.189 [19/19] loss 0.3623 cls 0.4343 cons 0.05334 | 391 img/s
+	cycle 43/100 adrenalmnist3d head=2 lr=6.58e-05 m=0.93807 w_cons=0.190 [19/19] loss 0.3393 cls 0.4137 cons 0.02305 | 402 img/s
+	cycle 43/100 fracturemnist3d head=3 lr=6.58e-05 m=0.93833 w_cons=0.192 [17/17] loss 0.7988 cls 0.9812 cons 0.02910 | 401 img/s
+	cycle 43/100 vesselmnist3d head=4 lr=6.58e-05 m=0.93858 w_cons=0.193 [21/21] loss 0.2294 cls 0.2793 cons 0.02061 | 414 img/s
+	cycle 43/100 synapsemnist3d head=5 lr=6.58e-05 m=0.93884 w_cons=0.194 [20/20] loss 0.4653 cls 0.5674 cons 0.04173 | 410 img/s
+CYCLE 43 val AUC teacher organ3d=0.9985 nodule3d=0.8355 adrenal3d=0.7901 fracture3d=0.7152 vessel3d=0.8359 synapse3d=0.6463 | mean teacher 0.8036 student 0.7959 | best 0.8067 @ 42 | 24s
+	cycle 44/100 organmnist3d head=0 lr=6.42e-05 m=0.93909 w_cons=0.195 [16/16] loss 0.4783 cls 0.5697 cons 0.10211 | 369 img/s
+	cycle 44/100 nodulemnist3d head=1 lr=6.42e-05 m=0.93935 w_cons=0.197 [19/19] loss 0.3383 cls 0.4069 cons 0.05826 | 400 img/s
+	cycle 44/100 adrenalmnist3d head=2 lr=6.42e-05 m=0.93960 w_cons=0.198 [19/19] loss 0.3382 cls 0.4165 cons 0.02082 | 412 img/s
+	cycle 44/100 fracturemnist3d head=3 lr=6.42e-05 m=0.93986 w_cons=0.199 [17/17] loss 0.7905 cls 0.9811 cons 0.02496 | 393 img/s
+	cycle 44/100 vesselmnist3d head=4 lr=6.42e-05 m=0.94012 w_cons=0.201 [21/21] loss 0.2285 cls 0.2809 cons 0.01962 | 417 img/s
+	cycle 44/100 synapsemnist3d head=5 lr=6.42e-05 m=0.94037 w_cons=0.202 [20/20] loss 0.4770 cls 0.5830 cons 0.05773 | 403 img/s
+CYCLE 44 val AUC teacher organ3d=0.9989 nodule3d=0.8287 adrenal3d=0.7898 fracture3d=0.7121 vessel3d=0.8404 synapse3d=0.6704 | mean teacher 0.8067 student 0.7941 | best 0.8067 @ 44 | 24s
+	cycle 45/100 organmnist3d head=0 lr=6.27e-05 m=0.94063 w_cons=0.203 [16/16] loss 0.4064 cls 0.4876 cons 0.08776 | 400 img/s
+	cycle 45/100 nodulemnist3d head=1 lr=6.27e-05 m=0.94089 w_cons=0.204 [19/19] loss 0.3219 cls 0.3944 cons 0.03971 | 414 img/s
+	cycle 45/100 adrenalmnist3d head=2 lr=6.27e-05 m=0.94115 w_cons=0.206 [19/19] loss 0.3284 cls 0.4086 cons 0.01868 | 404 img/s
+	cycle 45/100 fracturemnist3d head=3 lr=6.27e-05 m=0.94140 w_cons=0.207 [17/17] loss 0.7682 cls 0.9614 cons 0.02828 | 401 img/s
+	cycle 45/100 vesselmnist3d head=4 lr=6.27e-05 m=0.94166 w_cons=0.208 [21/21] loss 0.2133 cls 0.2638 cons 0.02142 | 411 img/s
+	cycle 45/100 synapsemnist3d head=5 lr=6.27e-05 m=0.94192 w_cons=0.210 [20/20] loss 0.4267 cls 0.5251 cons 0.05549 | 376 img/s
+CYCLE 45 val AUC teacher organ3d=0.9988 nodule3d=0.8313 adrenal3d=0.7865 fracture3d=0.7179 vessel3d=0.8483 synapse3d=0.6622 | mean teacher 0.8075 student 0.8094 | best 0.8075 @ 45 | 24s
+	cycle 46/100 organmnist3d head=0 lr=6.11e-05 m=0.94218 w_cons=0.211 [16/16] loss 0.2701 cls 0.3241 cons 0.06824 | 409 img/s
+	cycle 46/100 nodulemnist3d head=1 lr=6.11e-05 m=0.94244 w_cons=0.212 [19/19] loss 0.3007 cls 0.3720 cons 0.03582 | 407 img/s
+	cycle 46/100 adrenalmnist3d head=2 lr=6.11e-05 m=0.94270 w_cons=0.213 [19/19] loss 0.3349 cls 0.4188 cons 0.02579 | 409 img/s
+	cycle 46/100 fracturemnist3d head=3 lr=6.11e-05 m=0.94295 w_cons=0.215 [17/17] loss 0.7560 cls 0.9565 cons 0.02295 | 346 img/s
+	cycle 46/100 vesselmnist3d head=4 lr=6.11e-05 m=0.94321 w_cons=0.216 [21/21] loss 0.2037 cls 0.2540 cons 0.02095 | 409 img/s
+	cycle 46/100 synapsemnist3d head=5 lr=6.11e-05 m=0.94347 w_cons=0.217 [20/20] loss 0.4053 cls 0.5066 cons 0.04053 | 411 img/s
+CYCLE 46 val AUC teacher organ3d=0.9992 nodule3d=0.8309 adrenal3d=0.7838 fracture3d=0.7244 vessel3d=0.8600 synapse3d=0.6558 | mean teacher 0.8090 student 0.8136 | best 0.8090 @ 46 | 24s
+	cycle 47/100 organmnist3d head=0 lr=5.95e-05 m=0.94373 w_cons=0.219 [16/16] loss 0.3549 cls 0.4324 cons 0.07820 | 406 img/s
+	cycle 47/100 nodulemnist3d head=1 lr=5.95e-05 m=0.94399 w_cons=0.220 [19/19] loss 0.3184 cls 0.3879 cons 0.07194 | 394 img/s
+	cycle 47/100 adrenalmnist3d head=2 lr=5.95e-05 m=0.94425 w_cons=0.221 [19/19] loss 0.3313 cls 0.4165 cons 0.03149 | 417 img/s
+	cycle 47/100 fracturemnist3d head=3 lr=5.95e-05 m=0.94451 w_cons=0.223 [17/17] loss 0.7505 cls 0.9589 cons 0.02283 | 395 img/s
+	cycle 47/100 vesselmnist3d head=4 lr=5.95e-05 m=0.94477 w_cons=0.224 [21/21] loss 0.2228 cls 0.2799 cons 0.02477 | 411 img/s
+	cycle 47/100 synapsemnist3d head=5 lr=5.95e-05 m=0.94503 w_cons=0.225 [20/20] loss 0.4065 cls 0.5108 cons 0.04768 | 409 img/s
+CYCLE 47 val AUC teacher organ3d=0.9989 nodule3d=0.8310 adrenal3d=0.7868 fracture3d=0.7307 vessel3d=0.8674 synapse3d=0.6671 | mean teacher 0.8136 student 0.8047 | best 0.8136 @ 47 | 24s
+	cycle 48/100 organmnist3d head=0 lr=5.78e-05 m=0.94529 w_cons=0.226 [16/16] loss 0.4674 cls 0.5772 cons 0.09222 | 397 img/s
+	cycle 48/100 nodulemnist3d head=1 lr=5.78e-05 m=0.94556 w_cons=0.228 [19/19] loss 0.3220 cls 0.3991 cons 0.06044 | 408 img/s
+	cycle 48/100 adrenalmnist3d head=2 lr=5.78e-05 m=0.94582 w_cons=0.229 [19/19] loss 0.3195 cls 0.4055 cons 0.02994 | 410 img/s
+	cycle 48/100 fracturemnist3d head=3 lr=5.78e-05 m=0.94608 w_cons=0.230 [17/17] loss 0.7480 cls 0.9656 cons 0.02107 | 405 img/s
+	cycle 48/100 vesselmnist3d head=4 lr=5.78e-05 m=0.94634 w_cons=0.232 [21/21] loss 0.2370 cls 0.3016 cons 0.02250 | 411 img/s
+	cycle 48/100 synapsemnist3d head=5 lr=5.78e-05 m=0.94660 w_cons=0.233 [20/20] loss 0.4093 cls 0.5188 cons 0.04895 | 410 img/s
+CYCLE 48 val AUC teacher organ3d=0.9989 nodule3d=0.8339 adrenal3d=0.7865 fracture3d=0.7296 vessel3d=0.8648 synapse3d=0.6814 | mean teacher 0.8159 student 0.8123 | best 0.8159 @ 48 | 24s
+	cycle 49/100 organmnist3d head=0 lr=5.62e-05 m=0.94686 w_cons=0.234 [16/16] loss 0.2708 cls 0.3346 cons 0.06222 | 398 img/s
+	cycle 49/100 nodulemnist3d head=1 lr=5.62e-05 m=0.94712 w_cons=0.236 [19/19] loss 0.2965 cls 0.3742 cons 0.04468 | 416 img/s
+	cycle 49/100 adrenalmnist3d head=2 lr=5.62e-05 m=0.94738 w_cons=0.237 [19/19] loss 0.3108 cls 0.4020 cons 0.01729 | 422 img/s
+	cycle 49/100 fracturemnist3d head=3 lr=5.62e-05 m=0.94764 w_cons=0.238 [17/17] loss 0.7301 cls 0.9516 cons 0.02196 | 405 img/s
+	cycle 49/100 vesselmnist3d head=4 lr=5.62e-05 m=0.94791 w_cons=0.240 [21/21] loss 0.2048 cls 0.2637 cons 0.01765 | 422 img/s
+	cycle 49/100 synapsemnist3d head=5 lr=5.62e-05 m=0.94817 w_cons=0.241 [20/20] loss 0.4011 cls 0.5160 cons 0.03892 | 399 img/s
+CYCLE 49 val AUC teacher organ3d=0.9974 nodule3d=0.8396 adrenal3d=0.7865 fracture3d=0.7258 vessel3d=0.8713 synapse3d=0.6760 | mean teacher 0.8161 student 0.8201 | best 0.8161 @ 49 | 24s
+	cycle 50/100 organmnist3d head=0 lr=5.46e-05 m=0.94843 w_cons=0.242 [16/16] loss 0.3504 cls 0.4388 cons 0.07401 | 401 img/s
+	cycle 50/100 nodulemnist3d head=1 lr=5.46e-05 m=0.94869 w_cons=0.243 [19/19] loss 0.2891 cls 0.3727 cons 0.02927 | 390 img/s
+	cycle 50/100 adrenalmnist3d head=2 lr=5.46e-05 m=0.94895 w_cons=0.245 [19/19] loss 0.3034 cls 0.3956 cons 0.01888 | 412 img/s
+	cycle 50/100 fracturemnist3d head=3 lr=5.46e-05 m=0.94921 w_cons=0.246 [17/17] loss 0.7109 cls 0.9361 cons 0.02078 | 402 img/s
+	cycle 50/100 vesselmnist3d head=4 lr=5.46e-05 m=0.94948 w_cons=0.247 [21/21] loss 0.1837 cls 0.2361 cons 0.02415 | 412 img/s
+	cycle 50/100 synapsemnist3d head=5 lr=5.46e-05 m=0.94974 w_cons=0.249 [20/20] loss 0.4125 cls 0.5374 cons 0.03501 | 416 img/s
+CYCLE 50 val AUC teacher organ3d=0.9969 nodule3d=0.8401 adrenal3d=0.7892 fracture3d=0.7251 vessel3d=0.8775 synapse3d=0.6765 | mean teacher 0.8176 student 0.8112 | best 0.8176 @ 50 | 24s
+	cycle 51/100 organmnist3d head=0 lr=5.30e-05 m=0.95000 w_cons=0.250 [16/16] loss 0.2528 cls 0.3162 cons 0.06252 | 405 img/s
+	cycle 51/100 nodulemnist3d head=1 lr=5.30e-05 m=0.95026 w_cons=0.251 [19/19] loss 0.2850 cls 0.3676 cons 0.03894 | 410 img/s
+	cycle 51/100 adrenalmnist3d head=2 lr=5.30e-05 m=0.95052 w_cons=0.253 [19/19] loss 0.2973 cls 0.3916 cons 0.01837 | 413 img/s
+	cycle 51/100 fracturemnist3d head=3 lr=5.30e-05 m=0.95079 w_cons=0.254 [17/17] loss 0.7511 cls 0.9957 cons 0.03235 | 400 img/s
+	cycle 51/100 vesselmnist3d head=4 lr=5.30e-05 m=0.95105 w_cons=0.255 [21/21] loss 0.2060 cls 0.2679 cons 0.02546 | 419 img/s
+	cycle 51/100 synapsemnist3d head=5 lr=5.30e-05 m=0.95131 w_cons=0.257 [20/20] loss 0.4092 cls 0.5397 cons 0.03108 | 405 img/s
+CYCLE 51 val AUC teacher organ3d=0.9979 nodule3d=0.8406 adrenal3d=0.7865 fracture3d=0.7215 vessel3d=0.8831 synapse3d=0.6917 | mean teacher 0.8202 student 0.8071 | best 0.8202 @ 51 | 24s
+	cycle 52/100 organmnist3d head=0 lr=5.13e-05 m=0.95157 w_cons=0.258 [16/16] loss 0.2357 cls 0.2961 cons 0.06180 | 404 img/s
+	cycle 52/100 nodulemnist3d head=1 lr=5.13e-05 m=0.95183 w_cons=0.259 [19/19] loss 0.2864 cls 0.3768 cons 0.02795 | 405 img/s
+	cycle 52/100 adrenalmnist3d head=2 lr=5.13e-05 m=0.95209 w_cons=0.260 [19/19] loss 0.3000 cls 0.4002 cons 0.01548 | 412 img/s
+	cycle 52/100 fracturemnist3d head=3 lr=5.13e-05 m=0.95236 w_cons=0.262 [17/17] loss 0.7032 cls 0.9460 cons 0.01836 | 398 img/s
+	cycle 52/100 vesselmnist3d head=4 lr=5.13e-05 m=0.95262 w_cons=0.263 [21/21] loss 0.1839 cls 0.2435 cons 0.01689 | 421 img/s
+	cycle 52/100 synapsemnist3d head=5 lr=5.13e-05 m=0.95288 w_cons=0.264 [20/20] loss 0.3903 cls 0.5179 cons 0.03532 | 403 img/s
+CYCLE 52 val AUC teacher organ3d=0.9979 nodule3d=0.8373 adrenal3d=0.7796 fracture3d=0.7198 vessel3d=0.8886 synapse3d=0.6966 | mean teacher 0.8200 student 0.8127 | best 0.8202 @ 51 | 23s
+	cycle 53/100 organmnist3d head=0 lr=4.97e-05 m=0.95314 w_cons=0.266 [16/16] loss 0.2287 cls 0.2877 cons 0.06579 | 404 img/s
+	cycle 53/100 nodulemnist3d head=1 lr=4.97e-05 m=0.95340 w_cons=0.267 [19/19] loss 0.2922 cls 0.3858 cons 0.03505 | 403 img/s
+	cycle 53/100 adrenalmnist3d head=2 lr=4.97e-05 m=0.95366 w_cons=0.268 [19/19] loss 0.2983 cls 0.4016 cons 0.01677 | 414 img/s
+	cycle 53/100 fracturemnist3d head=3 lr=4.97e-05 m=0.95392 w_cons=0.270 [17/17] loss 0.7037 cls 0.9554 cons 0.02184 | 392 img/s
+	cycle 53/100 vesselmnist3d head=4 lr=4.97e-05 m=0.95418 w_cons=0.271 [21/21] loss 0.1914 cls 0.2556 cons 0.01865 | 419 img/s
+	cycle 53/100 synapsemnist3d head=5 lr=4.97e-05 m=0.95444 w_cons=0.272 [20/20] loss 0.3607 cls 0.4840 cons 0.03101 | 410 img/s
+CYCLE 53 val AUC teacher organ3d=0.9984 nodule3d=0.8456 adrenal3d=0.7802 fracture3d=0.7209 vessel3d=0.8810 synapse3d=0.7040 | mean teacher 0.8217 student 0.8158 | best 0.8217 @ 53 | 24s
+	cycle 54/100 organmnist3d head=0 lr=4.80e-05 m=0.95471 w_cons=0.274 [16/16] loss 0.2253 cls 0.2838 cons 0.07007 | 234 img/s
+	cycle 54/100 nodulemnist3d head=1 lr=4.80e-05 m=0.95497 w_cons=0.275 [19/19] loss 0.2729 cls 0.3642 cons 0.03198 | 410 img/s
+	cycle 54/100 adrenalmnist3d head=2 lr=4.80e-05 m=0.95523 w_cons=0.276 [19/19] loss 0.2818 cls 0.3818 cons 0.01973 | 411 img/s
+	cycle 54/100 fracturemnist3d head=3 lr=4.80e-05 m=0.95549 w_cons=0.277 [17/17] loss 0.6886 cls 0.9460 cons 0.01829 | 403 img/s
+	cycle 54/100 vesselmnist3d head=4 lr=4.80e-05 m=0.95575 w_cons=0.279 [21/21] loss 0.1935 cls 0.2612 cons 0.01816 | 401 img/s
+	cycle 54/100 synapsemnist3d head=5 lr=4.80e-05 m=0.95601 w_cons=0.280 [20/20] loss 0.3978 cls 0.5407 cons 0.03025 | 399 img/s
+CYCLE 54 val AUC teacher organ3d=0.9987 nodule3d=0.8476 adrenal3d=0.7802 fracture3d=0.7221 vessel3d=0.8769 synapse3d=0.7080 | mean teacher 0.8223 student 0.8211 | best 0.8223 @ 54 | 26s
+	cycle 55/100 organmnist3d head=0 lr=4.64e-05 m=0.95627 w_cons=0.281 [16/16] loss 0.2019 cls 0.2563 cons 0.06303 | 401 img/s
+	cycle 55/100 nodulemnist3d head=1 lr=4.64e-05 m=0.95653 w_cons=0.283 [19/19] loss 0.2864 cls 0.3828 cons 0.04184 | 394 img/s
+	cycle 55/100 adrenalmnist3d head=2 lr=4.64e-05 m=0.95679 w_cons=0.284 [19/19] loss 0.2751 cls 0.3776 cons 0.01667 | 413 img/s
+	cycle 55/100 fracturemnist3d head=3 lr=4.64e-05 m=0.95705 w_cons=0.285 [17/17] loss 0.6791 cls 0.9431 cons 0.01740 | 395 img/s
+	cycle 55/100 vesselmnist3d head=4 lr=4.64e-05 m=0.95730 w_cons=0.287 [21/21] loss 0.1654 cls 0.2239 cons 0.01945 | 418 img/s
+	cycle 55/100 synapsemnist3d head=5 lr=4.64e-05 m=0.95756 w_cons=0.288 [20/20] loss 0.3723 cls 0.5091 cons 0.03382 | 404 img/s
+CYCLE 55 val AUC teacher organ3d=0.9991 nodule3d=0.8362 adrenal3d=0.7802 fracture3d=0.7166 vessel3d=0.8792 synapse3d=0.7150 | mean teacher 0.8211 student 0.8107 | best 0.8223 @ 54 | 24s
+	cycle 56/100 organmnist3d head=0 lr=4.48e-05 m=0.95782 w_cons=0.289 [16/16] loss 0.2122 cls 0.2735 cons 0.06166 | 400 img/s
+	cycle 56/100 nodulemnist3d head=1 lr=4.48e-05 m=0.95808 w_cons=0.290 [19/19] loss 0.2588 cls 0.3496 cons 0.03678 | 406 img/s
+	cycle 56/100 adrenalmnist3d head=2 lr=4.48e-05 m=0.95834 w_cons=0.292 [19/19] loss 0.2882 cls 0.4000 cons 0.01664 | 414 img/s
+	cycle 56/100 fracturemnist3d head=3 lr=4.48e-05 m=0.95860 w_cons=0.293 [17/17] loss 0.6793 cls 0.9515 cons 0.02256 | 407 img/s
+	cycle 56/100 vesselmnist3d head=4 lr=4.48e-05 m=0.95885 w_cons=0.294 [21/21] loss 0.1627 cls 0.2236 cons 0.01652 | 404 img/s
+	cycle 56/100 synapsemnist3d head=5 lr=4.48e-05 m=0.95911 w_cons=0.296 [20/20] loss 0.3592 cls 0.4959 cons 0.03318 | 396 img/s
+CYCLE 56 val AUC teacher organ3d=0.9992 nodule3d=0.8315 adrenal3d=0.7781 fracture3d=0.7113 vessel3d=0.8860 synapse3d=0.7231 | mean teacher 0.8215 student 0.8159 | best 0.8223 @ 54 | 24s
+	cycle 57/100 organmnist3d head=0 lr=4.32e-05 m=0.95937 w_cons=0.297 [16/16] loss 0.1737 cls 0.2232 cons 0.05639 | 397 img/s
+	cycle 57/100 nodulemnist3d head=1 lr=4.32e-05 m=0.95963 w_cons=0.298 [19/19] loss 0.2732 cls 0.3744 cons 0.03493 | 412 img/s
+	cycle 57/100 adrenalmnist3d head=2 lr=4.32e-05 m=0.95988 w_cons=0.299 [19/19] loss 0.2731 cls 0.3828 cons 0.01667 | 408 img/s
+	cycle 57/100 fracturemnist3d head=3 lr=4.32e-05 m=0.96014 w_cons=0.301 [17/17] loss 0.6661 cls 0.9442 cons 0.01927 | 406 img/s
+	cycle 57/100 vesselmnist3d head=4 lr=4.32e-05 m=0.96040 w_cons=0.302 [21/21] loss 0.1676 cls 0.2326 cons 0.01734 | 418 img/s
+	cycle 57/100 synapsemnist3d head=5 lr=4.32e-05 m=0.96065 w_cons=0.303 [20/20] loss 0.3501 cls 0.4901 cons 0.02859 | 414 img/s
+CYCLE 57 val AUC teacher organ3d=0.9990 nodule3d=0.8292 adrenal3d=0.7808 fracture3d=0.7084 vessel3d=0.8927 synapse3d=0.7309 | mean teacher 0.8235 student 0.8206 | best 0.8235 @ 57 | 25s
+	cycle 58/100 organmnist3d head=0 lr=4.15e-05 m=0.96091 w_cons=0.305 [16/16] loss 0.1480 cls 0.1880 cons 0.05647 | 397 img/s
+	cycle 58/100 nodulemnist3d head=1 lr=4.15e-05 m=0.96116 w_cons=0.306 [19/19] loss 0.2444 cls 0.3382 cons 0.03168 | 403 img/s
+	cycle 58/100 adrenalmnist3d head=2 lr=4.15e-05 m=0.96142 w_cons=0.307 [19/19] loss 0.2784 cls 0.3927 cons 0.02054 | 405 img/s
+	cycle 58/100 fracturemnist3d head=3 lr=4.15e-05 m=0.96167 w_cons=0.308 [17/17] loss 0.6342 cls 0.9083 cons 0.01934 | 397 img/s
+	cycle 58/100 vesselmnist3d head=4 lr=4.15e-05 m=0.96193 w_cons=0.310 [21/21] loss 0.1887 cls 0.2640 cons 0.02057 | 411 img/s
+	cycle 58/100 synapsemnist3d head=5 lr=4.15e-05 m=0.96218 w_cons=0.311 [20/20] loss 0.3498 cls 0.4948 cons 0.02823 | 405 img/s
+CYCLE 58 val AUC teacher organ3d=0.9988 nodule3d=0.8239 adrenal3d=0.7823 fracture3d=0.7134 vessel3d=0.8990 synapse3d=0.7357 | mean teacher 0.8255 student 0.8245 | best 0.8255 @ 58 | 25s
+	cycle 59/100 organmnist3d head=0 lr=3.99e-05 m=0.96243 w_cons=0.312 [16/16] loss 0.1755 cls 0.2250 cons 0.06657 | 398 img/s
+	cycle 59/100 nodulemnist3d head=1 lr=3.99e-05 m=0.96269 w_cons=0.313 [19/19] loss 0.2561 cls 0.3573 cons 0.03432 | 410 img/s
+	cycle 59/100 adrenalmnist3d head=2 lr=3.99e-05 m=0.96294 w_cons=0.315 [19/19] loss 0.2719 cls 0.3883 cons 0.01827 | 412 img/s
+	cycle 59/100 fracturemnist3d head=3 lr=3.99e-05 m=0.96319 w_cons=0.316 [17/17] loss 0.6345 cls 0.9181 cons 0.02060 | 398 img/s
+	cycle 59/100 vesselmnist3d head=4 lr=3.99e-05 m=0.96345 w_cons=0.317 [21/21] loss 0.1513 cls 0.2125 cons 0.01963 | 416 img/s
+	cycle 59/100 synapsemnist3d head=5 lr=3.99e-05 m=0.96370 w_cons=0.318 [20/20] loss 0.3471 cls 0.4946 cons 0.03153 | 410 img/s
+CYCLE 59 val AUC teacher organ3d=0.9987 nodule3d=0.8193 adrenal3d=0.7820 fracture3d=0.7093 vessel3d=0.9037 synapse3d=0.7430 | mean teacher 0.8260 student 0.8254 | best 0.8260 @ 59 | 24s
+	cycle 60/100 organmnist3d head=0 lr=3.83e-05 m=0.96395 w_cons=0.320 [16/16] loss 0.2171 cls 0.2919 cons 0.05817 | 396 img/s
+	cycle 60/100 nodulemnist3d head=1 lr=3.83e-05 m=0.96420 w_cons=0.321 [19/19] loss 0.2396 cls 0.3338 cons 0.04036 | 397 img/s
+	cycle 60/100 adrenalmnist3d head=2 lr=3.83e-05 m=0.96445 w_cons=0.322 [19/19] loss 0.2802 cls 0.4020 cons 0.02417 | 412 img/s
+	cycle 60/100 fracturemnist3d head=3 lr=3.83e-05 m=0.96470 w_cons=0.324 [17/17] loss 0.6269 cls 0.9180 cons 0.01819 | 397 img/s
+	cycle 60/100 vesselmnist3d head=4 lr=3.83e-05 m=0.96495 w_cons=0.325 [21/21] loss 0.1452 cls 0.2063 cons 0.01804 | 412 img/s
+	cycle 60/100 synapsemnist3d head=5 lr=3.83e-05 m=0.96520 w_cons=0.326 [20/20] loss 0.3581 cls 0.5083 cons 0.04749 | 415 img/s
+CYCLE 60 val AUC teacher organ3d=0.9990 nodule3d=0.8159 adrenal3d=0.7799 fracture3d=0.7069 vessel3d=0.9104 synapse3d=0.7414 | mean teacher 0.8256 student 0.8148 | best 0.8260 @ 59 | 23s
+	cycle 61/100 organmnist3d head=0 lr=3.68e-05 m=0.96545 w_cons=0.327 [16/16] loss 0.1453 cls 0.1881 cons 0.05742 | 402 img/s
+	cycle 61/100 nodulemnist3d head=1 lr=3.68e-05 m=0.96570 w_cons=0.328 [19/19] loss 0.2229 cls 0.3177 cons 0.02910 | 407 img/s
+	cycle 61/100 adrenalmnist3d head=2 lr=3.68e-05 m=0.96595 w_cons=0.330 [19/19] loss 0.2634 cls 0.3856 cons 0.01487 | 417 img/s
+	cycle 61/100 fracturemnist3d head=3 lr=3.68e-05 m=0.96620 w_cons=0.331 [17/17] loss 0.6159 cls 0.9118 cons 0.01773 | 402 img/s
+	cycle 61/100 vesselmnist3d head=4 lr=3.68e-05 m=0.96644 w_cons=0.332 [21/21] loss 0.1463 cls 0.2111 cons 0.01589 | 416 img/s
+	cycle 61/100 synapsemnist3d head=5 lr=3.68e-05 m=0.96669 w_cons=0.333 [20/20] loss 0.3280 cls 0.4781 cons 0.02796 | 413 img/s
+CYCLE 61 val AUC teacher organ3d=0.9990 nodule3d=0.8132 adrenal3d=0.7790 fracture3d=0.7069 vessel3d=0.9122 synapse3d=0.7376 | mean teacher 0.8247 student 0.8112 | best 0.8260 @ 59 | 23s
+	cycle 62/100 organmnist3d head=0 lr=3.52e-05 m=0.96694 w_cons=0.335 [16/16] loss 0.1545 cls 0.2045 cons 0.05499 | 400 img/s
+	cycle 62/100 nodulemnist3d head=1 lr=3.52e-05 m=0.96718 w_cons=0.336 [19/19] loss 0.2400 cls 0.3471 cons 0.02821 | 398 img/s
+	cycle 62/100 adrenalmnist3d head=2 lr=3.52e-05 m=0.96743 w_cons=0.337 [19/19] loss 0.2635 cls 0.3895 cons 0.01570 | 420 img/s
+	cycle 62/100 fracturemnist3d head=3 lr=3.52e-05 m=0.96767 w_cons=0.338 [17/17] loss 0.6218 cls 0.9283 cons 0.02260 | 407 img/s
+	cycle 62/100 vesselmnist3d head=4 lr=3.52e-05 m=0.96792 w_cons=0.340 [21/21] loss 0.1527 cls 0.2217 cons 0.01847 | 423 img/s
+	cycle 62/100 synapsemnist3d head=5 lr=3.52e-05 m=0.96816 w_cons=0.341 [20/20] loss 0.3168 cls 0.4663 cons 0.02771 | 408 img/s
+CYCLE 62 val AUC teacher organ3d=0.9989 nodule3d=0.8164 adrenal3d=0.7802 fracture3d=0.7110 vessel3d=0.9100 synapse3d=0.7486 | mean teacher 0.8275 student 0.8222 | best 0.8275 @ 62 | 24s
+	cycle 63/100 organmnist3d head=0 lr=3.37e-05 m=0.96841 w_cons=0.342 [16/16] loss 0.1283 cls 0.1673 cons 0.05330 | 381 img/s
+	cycle 63/100 nodulemnist3d head=1 lr=3.37e-05 m=0.96865 w_cons=0.343 [19/19] loss 0.2146 cls 0.3128 cons 0.02669 | 395 img/s
+	cycle 63/100 adrenalmnist3d head=2 lr=3.37e-05 m=0.96889 w_cons=0.344 [19/19] loss 0.2623 cls 0.3927 cons 0.01416 | 409 img/s
+	cycle 63/100 fracturemnist3d head=3 lr=3.37e-05 m=0.96913 w_cons=0.346 [17/17] loss 0.6129 cls 0.9264 cons 0.01947 | 402 img/s
+	cycle 63/100 vesselmnist3d head=4 lr=3.37e-05 m=0.96938 w_cons=0.347 [21/21] loss 0.1434 cls 0.2115 cons 0.01512 | 409 img/s
+	cycle 63/100 synapsemnist3d head=5 lr=3.37e-05 m=0.96962 w_cons=0.348 [20/20] loss 0.3190 cls 0.4746 cons 0.02760 | 393 img/s
+CYCLE 63 val AUC teacher organ3d=0.9989 nodule3d=0.8133 adrenal3d=0.7823 fracture3d=0.7065 vessel3d=0.9110 synapse3d=0.7567 | mean teacher 0.8281 student 0.8256 | best 0.8281 @ 63 | 24s
+	cycle 64/100 organmnist3d head=0 lr=3.21e-05 m=0.96986 w_cons=0.349 [16/16] loss 0.1415 cls 0.1879 cons 0.05500 | 398 img/s
+	cycle 64/100 nodulemnist3d head=1 lr=3.21e-05 m=0.97010 w_cons=0.350 [19/19] loss 0.2224 cls 0.3261 cons 0.03026 | 406 img/s
+	cycle 64/100 adrenalmnist3d head=2 lr=3.21e-05 m=0.97034 w_cons=0.352 [19/19] loss 0.2575 cls 0.3883 cons 0.01635 | 414 img/s
+	cycle 64/100 fracturemnist3d head=3 lr=3.21e-05 m=0.97058 w_cons=0.353 [17/17] loss 0.6053 cls 0.9235 cons 0.02188 | 407 img/s
+	cycle 64/100 vesselmnist3d head=4 lr=3.21e-05 m=0.97081 w_cons=0.354 [21/21] loss 0.1381 cls 0.2052 cons 0.01583 | 414 img/s
+	cycle 64/100 synapsemnist3d head=5 lr=3.21e-05 m=0.97105 w_cons=0.355 [20/20] loss 0.3177 cls 0.4786 cons 0.02573 | 412 img/s
+CYCLE 64 val AUC teacher organ3d=0.9990 nodule3d=0.8118 adrenal3d=0.7850 fracture3d=0.7032 vessel3d=0.9127 synapse3d=0.7624 | mean teacher 0.8290 student 0.8267 | best 0.8290 @ 64 | 24s
+	cycle 65/100 organmnist3d head=0 lr=3.06e-05 m=0.97129 w_cons=0.356 [16/16] loss 0.1501 cls 0.2030 cons 0.05458 | 403 img/s
+	cycle 65/100 nodulemnist3d head=1 lr=3.06e-05 m=0.97153 w_cons=0.358 [19/19] loss 0.2138 cls 0.3166 cons 0.02913 | 421 img/s
+	cycle 65/100 adrenalmnist3d head=2 lr=3.06e-05 m=0.97176 w_cons=0.359 [19/19] loss 0.2455 cls 0.3745 cons 0.01480 | 410 img/s
+	cycle 65/100 fracturemnist3d head=3 lr=3.06e-05 m=0.97200 w_cons=0.360 [17/17] loss 0.5832 cls 0.9013 cons 0.01748 | 395 img/s
+	cycle 65/100 vesselmnist3d head=4 lr=3.06e-05 m=0.97223 w_cons=0.361 [21/21] loss 0.1484 cls 0.2227 cons 0.01693 | 414 img/s
+	cycle 65/100 synapsemnist3d head=5 lr=3.06e-05 m=0.97247 w_cons=0.362 [20/20] loss 0.3090 cls 0.4705 cons 0.02492 | 421 img/s
+CYCLE 65 val AUC teacher organ3d=0.9991 nodule3d=0.8148 adrenal3d=0.7856 fracture3d=0.7009 vessel3d=0.9164 synapse3d=0.7645 | mean teacher 0.8302 student 0.8250 | best 0.8302 @ 65 | 24s
+	cycle 66/100 organmnist3d head=0 lr=2.91e-05 m=0.97270 w_cons=0.363 [16/16] loss 0.1274 cls 0.1708 cons 0.05142 | 398 img/s
+	cycle 66/100 nodulemnist3d head=1 lr=2.91e-05 m=0.97293 w_cons=0.365 [19/19] loss 0.2013 cls 0.3004 cons 0.02868 | 408 img/s
+	cycle 66/100 adrenalmnist3d head=2 lr=2.91e-05 m=0.97316 w_cons=0.366 [19/19] loss 0.2435 cls 0.3731 cons 0.01870 | 410 img/s
+	cycle 66/100 fracturemnist3d head=3 lr=2.91e-05 m=0.97340 w_cons=0.367 [17/17] loss 0.5773 cls 0.8996 cons 0.02128 | 404 img/s
+	cycle 66/100 vesselmnist3d head=4 lr=2.91e-05 m=0.97363 w_cons=0.368 [21/21] loss 0.1412 cls 0.2142 cons 0.01596 | 419 img/s
+	cycle 66/100 synapsemnist3d head=5 lr=2.91e-05 m=0.97386 w_cons=0.369 [20/20] loss 0.3021 cls 0.4631 cons 0.02714 | 389 img/s
+CYCLE 66 val AUC teacher organ3d=0.9990 nodule3d=0.8170 adrenal3d=0.7838 fracture3d=0.7007 vessel3d=0.9178 synapse3d=0.7664 | mean teacher 0.8308 student 0.8171 | best 0.8308 @ 66 | 24s
+	cycle 67/100 organmnist3d head=0 lr=2.77e-05 m=0.97409 w_cons=0.370 [16/16] loss 0.1369 cls 0.1823 cons 0.05980 | 403 img/s
+	cycle 67/100 nodulemnist3d head=1 lr=2.77e-05 m=0.97432 w_cons=0.372 [19/19] loss 0.2129 cls 0.3224 cons 0.02784 | 406 img/s
+	cycle 67/100 adrenalmnist3d head=2 lr=2.77e-05 m=0.97455 w_cons=0.373 [19/19] loss 0.2419 cls 0.3744 cons 0.01897 | 412 img/s
+	cycle 67/100 fracturemnist3d head=3 lr=2.77e-05 m=0.97477 w_cons=0.374 [17/17] loss 0.5661 cls 0.8929 cons 0.01880 | 406 img/s
+	cycle 67/100 vesselmnist3d head=4 lr=2.77e-05 m=0.97500 w_cons=0.375 [21/21] loss 0.1403 cls 0.2141 cons 0.01725 | 417 img/s
+	cycle 67/100 synapsemnist3d head=5 lr=2.77e-05 m=0.97523 w_cons=0.376 [20/20] loss 0.3035 cls 0.4701 cons 0.02726 | 413 img/s
+CYCLE 67 val AUC teacher organ3d=0.9990 nodule3d=0.8165 adrenal3d=0.7844 fracture3d=0.7005 vessel3d=0.9219 synapse3d=0.7729 | mean teacher 0.8325 student 0.8230 | best 0.8325 @ 67 | 25s
+	cycle 68/100 organmnist3d head=0 lr=2.62e-05 m=0.97545 w_cons=0.377 [16/16] loss 0.1100 cls 0.1482 cons 0.04702 | 400 img/s
+	cycle 68/100 nodulemnist3d head=1 lr=2.62e-05 m=0.97568 w_cons=0.378 [19/19] loss 0.1996 cls 0.3051 cons 0.02627 | 393 img/s
+	cycle 68/100 adrenalmnist3d head=2 lr=2.62e-05 m=0.97590 w_cons=0.380 [19/19] loss 0.2356 cls 0.3698 cons 0.01626 | 413 img/s
+	cycle 68/100 fracturemnist3d head=3 lr=2.62e-05 m=0.97612 w_cons=0.381 [17/17] loss 0.5612 cls 0.8939 cons 0.01962 | 406 img/s
+	cycle 68/100 vesselmnist3d head=4 lr=2.62e-05 m=0.97635 w_cons=0.382 [21/21] loss 0.1384 cls 0.2135 cons 0.01676 | 407 img/s
+	cycle 68/100 synapsemnist3d head=5 lr=2.62e-05 m=0.97657 w_cons=0.383 [20/20] loss 0.3188 cls 0.4995 cons 0.02767 | 404 img/s
+CYCLE 68 val AUC teacher organ3d=0.9991 nodule3d=0.8173 adrenal3d=0.7811 fracture3d=0.6997 vessel3d=0.9213 synapse3d=0.7770 | mean teacher 0.8326 student 0.8336 | best 0.8326 @ 68 | 24s
+	cycle 69/100 organmnist3d head=0 lr=2.48e-05 m=0.97679 w_cons=0.384 [16/16] loss 0.0912 cls 0.1195 cons 0.04589 | 379 img/s
+	cycle 69/100 nodulemnist3d head=1 lr=2.48e-05 m=0.97701 w_cons=0.385 [19/19] loss 0.1945 cls 0.2997 cons 0.02657 | 397 img/s
+	cycle 69/100 adrenalmnist3d head=2 lr=2.48e-05 m=0.97723 w_cons=0.386 [19/19] loss 0.2303 cls 0.3658 cons 0.01501 | 414 img/s
+	cycle 69/100 fracturemnist3d head=3 lr=2.48e-05 m=0.97745 w_cons=0.387 [17/17] loss 0.5632 cls 0.9081 cons 0.01741 | 401 img/s
+	cycle 69/100 vesselmnist3d head=4 lr=2.48e-05 m=0.97767 w_cons=0.388 [21/21] loss 0.1315 cls 0.2046 cons 0.01625 | 421 img/s
+	cycle 69/100 synapsemnist3d head=5 lr=2.48e-05 m=0.97789 w_cons=0.389 [20/20] loss 0.2913 cls 0.4607 cons 0.02572 | 411 img/s
+CYCLE 69 val AUC teacher organ3d=0.9991 nodule3d=0.8194 adrenal3d=0.7793 fracture3d=0.7031 vessel3d=0.9224 synapse3d=0.7799 | mean teacher 0.8339 student 0.8360 | best 0.8339 @ 69 | 24s
+	cycle 70/100 organmnist3d head=0 lr=2.34e-05 m=0.97810 w_cons=0.391 [16/16] loss 0.0864 cls 0.1129 cons 0.04492 | 399 img/s
+	cycle 70/100 nodulemnist3d head=1 lr=2.34e-05 m=0.97832 w_cons=0.392 [19/19] loss 0.1795 cls 0.2804 cons 0.02272 | 408 img/s
+	cycle 70/100 adrenalmnist3d head=2 lr=2.34e-05 m=0.97854 w_cons=0.393 [19/19] loss 0.2256 cls 0.3615 cons 0.01551 | 406 img/s
+	cycle 70/100 fracturemnist3d head=3 lr=2.34e-05 m=0.97875 w_cons=0.394 [17/17] loss 0.5426 cls 0.8826 cons 0.01905 | 390 img/s
+	cycle 70/100 vesselmnist3d head=4 lr=2.34e-05 m=0.97896 w_cons=0.395 [21/21] loss 0.1132 cls 0.1756 cons 0.01758 | 422 img/s
+	cycle 70/100 synapsemnist3d head=5 lr=2.34e-05 m=0.97918 w_cons=0.396 [20/20] loss 0.2849 cls 0.4553 cons 0.02493 | 408 img/s
+CYCLE 70 val AUC teacher organ3d=0.9992 nodule3d=0.8221 adrenal3d=0.7781 fracture3d=0.7042 vessel3d=0.9251 synapse3d=0.7820 | mean teacher 0.8351 student 0.8300 | best 0.8351 @ 70 | 24s
+	cycle 71/100 organmnist3d head=0 lr=2.21e-05 m=0.97939 w_cons=0.397 [16/16] loss 0.0934 cls 0.1256 cons 0.04439 | 408 img/s
+	cycle 71/100 nodulemnist3d head=1 lr=2.21e-05 m=0.97960 w_cons=0.398 [19/19] loss 0.1683 cls 0.2645 cons 0.02272 | 410 img/s
+	cycle 71/100 adrenalmnist3d head=2 lr=2.21e-05 m=0.97981 w_cons=0.399 [19/19] loss 0.2214 cls 0.3574 cons 0.01654 | 413 img/s
+	cycle 71/100 fracturemnist3d head=3 lr=2.21e-05 m=0.98002 w_cons=0.400 [17/17] loss 0.5302 cls 0.8715 cons 0.01845 | 399 img/s
+	cycle 71/100 vesselmnist3d head=4 lr=2.21e-05 m=0.98023 w_cons=0.401 [21/21] loss 0.1274 cls 0.2009 cons 0.01755 | 415 img/s
+	cycle 71/100 synapsemnist3d head=5 lr=2.21e-05 m=0.98044 w_cons=0.402 [20/20] loss 0.2948 cls 0.4766 cons 0.02453 | 404 img/s
+CYCLE 71 val AUC teacher organ3d=0.9992 nodule3d=0.8222 adrenal3d=0.7739 fracture3d=0.7052 vessel3d=0.9243 synapse3d=0.7854 | mean teacher 0.8350 student 0.8354 | best 0.8351 @ 70 | 24s
+	cycle 72/100 organmnist3d head=0 lr=2.07e-05 m=0.98065 w_cons=0.403 [16/16] loss 0.0802 cls 0.1024 cons 0.04724 | 400 img/s
+	cycle 72/100 nodulemnist3d head=1 lr=2.07e-05 m=0.98085 w_cons=0.404 [19/19] loss 0.1726 cls 0.2709 cons 0.02768 | 408 img/s
+	cycle 72/100 adrenalmnist3d head=2 lr=2.07e-05 m=0.98106 w_cons=0.405 [19/19] loss 0.2196 cls 0.3587 cons 0.01552 | 412 img/s
+	cycle 72/100 fracturemnist3d head=3 lr=2.07e-05 m=0.98126 w_cons=0.406 [17/17] loss 0.5222 cls 0.8674 cons 0.01785 | 407 img/s
+	cycle 72/100 vesselmnist3d head=4 lr=2.07e-05 m=0.98147 w_cons=0.407 [21/21] loss 0.1139 cls 0.1821 cons 0.01476 | 419 img/s
+	cycle 72/100 synapsemnist3d head=5 lr=2.07e-05 m=0.98167 w_cons=0.408 [20/20] loss 0.2714 cls 0.4430 cons 0.02294 | 415 img/s
+CYCLE 72 val AUC teacher organ3d=0.9992 nodule3d=0.8223 adrenal3d=0.7724 fracture3d=0.7073 vessel3d=0.9260 synapse3d=0.7885 | mean teacher 0.8360 student 0.8339 | best 0.8360 @ 72 | 24s
+	cycle 73/100 organmnist3d head=0 lr=1.95e-05 m=0.98187 w_cons=0.409 [16/16] loss 0.0740 cls 0.0948 cons 0.04396 | 401 img/s
+	cycle 73/100 nodulemnist3d head=1 lr=1.95e-05 m=0.98207 w_cons=0.410 [19/19] loss 0.1581 cls 0.2507 cons 0.02504 | 409 img/s
+	cycle 73/100 adrenalmnist3d head=2 lr=1.95e-05 m=0.98227 w_cons=0.411 [19/19] loss 0.2186 cls 0.3602 cons 0.01597 | 415 img/s
+	cycle 73/100 fracturemnist3d head=3 lr=1.95e-05 m=0.98247 w_cons=0.412 [17/17] loss 0.5289 cls 0.8870 cons 0.01865 | 404 img/s
+	cycle 73/100 vesselmnist3d head=4 lr=1.95e-05 m=0.98267 w_cons=0.413 [21/21] loss 0.1256 cls 0.2019 cons 0.01738 | 417 img/s
+	cycle 73/100 synapsemnist3d head=5 lr=1.95e-05 m=0.98287 w_cons=0.414 [20/20] loss 0.2694 cls 0.4422 cons 0.02515 | 414 img/s
+CYCLE 73 val AUC teacher organ3d=0.9993 nodule3d=0.8214 adrenal3d=0.7727 fracture3d=0.7069 vessel3d=0.9266 synapse3d=0.7896 | mean teacher 0.8361 student 0.8320 | best 0.8361 @ 73 | 24s
+	cycle 74/100 organmnist3d head=0 lr=1.82e-05 m=0.98307 w_cons=0.415 [16/16] loss 0.0729 cls 0.0944 cons 0.04266 | 392 img/s
+	cycle 74/100 nodulemnist3d head=1 lr=1.82e-05 m=0.98326 w_cons=0.416 [19/19] loss 0.1560 cls 0.2498 cons 0.02453 | 400 img/s
+	cycle 74/100 adrenalmnist3d head=2 lr=1.82e-05 m=0.98346 w_cons=0.417 [19/19] loss 0.2249 cls 0.3748 cons 0.01561 | 412 img/s
+	cycle 74/100 fracturemnist3d head=3 lr=1.82e-05 m=0.98365 w_cons=0.418 [17/17] loss 0.5214 cls 0.8818 cons 0.02012 | 406 img/s
+	cycle 74/100 vesselmnist3d head=4 lr=1.82e-05 m=0.98384 w_cons=0.419 [21/21] loss 0.1189 cls 0.1937 cons 0.01533 | 412 img/s
+	cycle 74/100 synapsemnist3d head=5 lr=1.82e-05 m=0.98404 w_cons=0.420 [20/20] loss 0.2913 cls 0.4827 cons 0.02722 | 417 img/s
+CYCLE 74 val AUC teacher organ3d=0.9993 nodule3d=0.8201 adrenal3d=0.7715 fracture3d=0.7076 vessel3d=0.9282 synapse3d=0.7904 | mean teacher 0.8362 student 0.8314 | best 0.8362 @ 74 | 24s
+	cycle 75/100 organmnist3d head=0 lr=1.70e-05 m=0.98423 w_cons=0.421 [16/16] loss 0.0892 cls 0.1223 cons 0.04379 | 397 img/s
+	cycle 75/100 nodulemnist3d head=1 lr=1.70e-05 m=0.98442 w_cons=0.422 [19/19] loss 0.1481 cls 0.2392 cons 0.02336 | 409 img/s
+	cycle 75/100 adrenalmnist3d head=2 lr=1.70e-05 m=0.98461 w_cons=0.423 [19/19] loss 0.2138 cls 0.3600 cons 0.01432 | 401 img/s
+	cycle 75/100 fracturemnist3d head=3 lr=1.70e-05 m=0.98480 w_cons=0.424 [17/17] loss 0.5114 cls 0.8751 cons 0.01737 | 376 img/s
+	cycle 75/100 vesselmnist3d head=4 lr=1.70e-05 m=0.98498 w_cons=0.425 [21/21] loss 0.1104 cls 0.1796 cons 0.01668 | 423 img/s
+	cycle 75/100 synapsemnist3d head=5 lr=1.70e-05 m=0.98517 w_cons=0.426 [20/20] loss 0.2597 cls 0.4347 cons 0.02374 | 413 img/s
+CYCLE 75 val AUC teacher organ3d=0.9993 nodule3d=0.8195 adrenal3d=0.7715 fracture3d=0.7062 vessel3d=0.9285 synapse3d=0.7919 | mean teacher 0.8361 student 0.8326 | best 0.8362 @ 74 | 23s
+	cycle 76/100 organmnist3d head=0 lr=1.58e-05 m=0.98536 w_cons=0.427 [16/16] loss 0.0771 cls 0.1017 cons 0.04400 | 367 img/s
+	cycle 76/100 nodulemnist3d head=1 lr=1.58e-05 m=0.98554 w_cons=0.428 [19/19] loss 0.1469 cls 0.2385 cons 0.02439 | 403 img/s
+	cycle 76/100 adrenalmnist3d head=2 lr=1.58e-05 m=0.98572 w_cons=0.429 [19/19] loss 0.2170 cls 0.3683 cons 0.01543 | 406 img/s
+	cycle 76/100 fracturemnist3d head=3 lr=1.58e-05 m=0.98591 w_cons=0.430 [17/17] loss 0.5070 cls 0.8751 cons 0.01814 | 395 img/s
+	cycle 76/100 vesselmnist3d head=4 lr=1.58e-05 m=0.98609 w_cons=0.430 [21/21] loss 0.1201 cls 0.1975 cons 0.01770 | 417 img/s
+	cycle 76/100 synapsemnist3d head=5 lr=1.58e-05 m=0.98627 w_cons=0.431 [20/20] loss 0.2648 cls 0.4494 cons 0.02152 | 409 img/s
+CYCLE 76 val AUC teacher organ3d=0.9993 nodule3d=0.8191 adrenal3d=0.7712 fracture3d=0.7065 vessel3d=0.9298 synapse3d=0.7918 | mean teacher 0.8363 student 0.8347 | best 0.8363 @ 76 | 24s
+	cycle 77/100 organmnist3d head=0 lr=1.46e-05 m=0.98645 w_cons=0.432 [16/16] loss 0.0669 cls 0.0864 cons 0.04138 | 410 img/s
+	cycle 77/100 nodulemnist3d head=1 lr=1.46e-05 m=0.98663 w_cons=0.433 [19/19] loss 0.1700 cls 0.2797 cons 0.02636 | 407 img/s
+	cycle 77/100 adrenalmnist3d head=2 lr=1.46e-05 m=0.98680 w_cons=0.434 [19/19] loss 0.2033 cls 0.3482 cons 0.01437 | 410 img/s
+	cycle 77/100 fracturemnist3d head=3 lr=1.46e-05 m=0.98698 w_cons=0.435 [17/17] loss 0.4979 cls 0.8677 cons 0.01740 | 404 img/s
+	cycle 77/100 vesselmnist3d head=4 lr=1.46e-05 m=0.98716 w_cons=0.436 [21/21] loss 0.1123 cls 0.1874 cons 0.01513 | 405 img/s
+	cycle 77/100 synapsemnist3d head=5 lr=1.46e-05 m=0.98733 w_cons=0.437 [20/20] loss 0.2462 cls 0.4190 cons 0.02323 | 392 img/s
+CYCLE 77 val AUC teacher organ3d=0.9993 nodule3d=0.8177 adrenal3d=0.7697 fracture3d=0.7074 vessel3d=0.9301 synapse3d=0.7942 | mean teacher 0.8364 student 0.8413 | best 0.8364 @ 77 | 24s
+	cycle 78/100 organmnist3d head=0 lr=1.35e-05 m=0.98751 w_cons=0.438 [16/16] loss 0.0832 cls 0.1138 cons 0.04384 | 402 img/s
+	cycle 78/100 nodulemnist3d head=1 lr=1.35e-05 m=0.98768 w_cons=0.438 [19/19] loss 0.1388 cls 0.2275 cons 0.02511 | 408 img/s
+	cycle 78/100 adrenalmnist3d head=2 lr=1.35e-05 m=0.98785 w_cons=0.439 [19/19] loss 0.2106 cls 0.3623 cons 0.01685 | 414 img/s
+	cycle 78/100 fracturemnist3d head=3 lr=1.35e-05 m=0.98802 w_cons=0.440 [17/17] loss 0.4921 cls 0.8654 cons 0.01730 | 405 img/s
+	cycle 78/100 vesselmnist3d head=4 lr=1.35e-05 m=0.98819 w_cons=0.441 [21/21] loss 0.1099 cls 0.1829 cons 0.01742 | 405 img/s
+	cycle 78/100 synapsemnist3d head=5 lr=1.35e-05 m=0.98836 w_cons=0.442 [20/20] loss 0.2477 cls 0.4253 cons 0.02326 | 399 img/s
+CYCLE 78 val AUC teacher organ3d=0.9994 nodule3d=0.8162 adrenal3d=0.7706 fracture3d=0.7085 vessel3d=0.9311 synapse3d=0.7959 | mean teacher 0.8370 student 0.8372 | best 0.8370 @ 78 | 24s
+	cycle 79/100 organmnist3d head=0 lr=1.25e-05 m=0.98853 w_cons=0.443 [16/16] loss 0.0722 cls 0.0968 cons 0.04122 | 394 img/s
+	cycle 79/100 nodulemnist3d head=1 lr=1.25e-05 m=0.98869 w_cons=0.443 [19/19] loss 0.1327 cls 0.2192 cons 0.02419 | 363 img/s
+	cycle 79/100 adrenalmnist3d head=2 lr=1.25e-05 m=0.98886 w_cons=0.444 [19/19] loss 0.2123 cls 0.3706 cons 0.01424 | 414 img/s
+	cycle 79/100 fracturemnist3d head=3 lr=1.25e-05 m=0.98902 w_cons=0.445 [17/17] loss 0.4714 cls 0.8351 cons 0.01798 | 409 img/s
+	cycle 79/100 vesselmnist3d head=4 lr=1.25e-05 m=0.98918 w_cons=0.446 [21/21] loss 0.1051 cls 0.1766 cons 0.01618 | 419 img/s
+	cycle 79/100 synapsemnist3d head=5 lr=1.25e-05 m=0.98935 w_cons=0.447 [20/20] loss 0.2481 cls 0.4303 cons 0.02241 | 404 img/s
+CYCLE 79 val AUC teacher organ3d=0.9994 nodule3d=0.8141 adrenal3d=0.7712 fracture3d=0.7100 vessel3d=0.9324 synapse3d=0.7968 | mean teacher 0.8373 student 0.8273 | best 0.8373 @ 79 | 24s
+	cycle 80/100 organmnist3d head=0 lr=1.14e-05 m=0.98951 w_cons=0.448 [16/16] loss 0.0687 cls 0.0925 cons 0.03946 | 407 img/s
+	cycle 80/100 nodulemnist3d head=1 lr=1.14e-05 m=0.98967 w_cons=0.448 [19/19] loss 0.1450 cls 0.2410 cons 0.02695 | 416 img/s
+	cycle 80/100 adrenalmnist3d head=2 lr=1.14e-05 m=0.98983 w_cons=0.449 [19/19] loss 0.1954 cls 0.3434 cons 0.01381 | 414 img/s
+	cycle 80/100 fracturemnist3d head=3 lr=1.14e-05 m=0.98998 w_cons=0.450 [17/17] loss 0.4757 cls 0.8502 cons 0.01785 | 380 img/s
+	cycle 80/100 vesselmnist3d head=4 lr=1.14e-05 m=0.99014 w_cons=0.451 [21/21] loss 0.1071 cls 0.1817 cons 0.01611 | 408 img/s
+	cycle 80/100 synapsemnist3d head=5 lr=1.14e-05 m=0.99030 w_cons=0.451 [20/20] loss 0.2429 cls 0.4248 cons 0.02183 | 407 img/s
+CYCLE 80 val AUC teacher organ3d=0.9994 nodule3d=0.8133 adrenal3d=0.7703 fracture3d=0.7092 vessel3d=0.9328 synapse3d=0.7989 | mean teacher 0.8373 student 0.8384 | best 0.8373 @ 80 | 24s
+	cycle 81/100 organmnist3d head=0 lr=1.05e-05 m=0.99045 w_cons=0.452 [16/16] loss 0.0576 cls 0.0734 cons 0.03840 | 384 img/s
+	cycle 81/100 nodulemnist3d head=1 lr=1.05e-05 m=0.99060 w_cons=0.453 [19/19] loss 0.1278 cls 0.2141 cons 0.02359 | 400 img/s
+	cycle 81/100 adrenalmnist3d head=2 lr=1.05e-05 m=0.99076 w_cons=0.454 [19/19] loss 0.1986 cls 0.3502 cons 0.01603 | 410 img/s
+	cycle 81/100 fracturemnist3d head=3 lr=1.05e-05 m=0.99091 w_cons=0.455 [17/17] loss 0.4704 cls 0.8465 cons 0.01910 | 394 img/s
+	cycle 81/100 vesselmnist3d head=4 lr=1.05e-05 m=0.99106 w_cons=0.455 [21/21] loss 0.1026 cls 0.1758 cons 0.01503 | 412 img/s
+	cycle 81/100 synapsemnist3d head=5 lr=1.05e-05 m=0.99121 w_cons=0.456 [20/20] loss 0.2414 cls 0.4246 cons 0.02273 | 393 img/s
+CYCLE 81 val AUC teacher organ3d=0.9994 nodule3d=0.8129 adrenal3d=0.7712 fracture3d=0.7095 vessel3d=0.9332 synapse3d=0.8002 | mean teacher 0.8377 student 0.8266 | best 0.8377 @ 81 | 24s
+	cycle 82/100 organmnist3d head=0 lr=9.51e-06 m=0.99135 w_cons=0.457 [16/16] loss 0.0545 cls 0.0658 cons 0.04104 | 410 img/s
+	cycle 82/100 nodulemnist3d head=1 lr=9.51e-06 m=0.99150 w_cons=0.458 [19/19] loss 0.1377 cls 0.2343 cons 0.02314 | 413 img/s
+	cycle 82/100 adrenalmnist3d head=2 lr=9.51e-06 m=0.99165 w_cons=0.458 [19/19] loss 0.1974 cls 0.3527 cons 0.01375 | 401 img/s
+	cycle 82/100 fracturemnist3d head=3 lr=9.51e-06 m=0.99179 w_cons=0.459 [17/17] loss 0.4660 cls 0.8462 cons 0.01780 | 374 img/s
+	cycle 82/100 vesselmnist3d head=4 lr=9.51e-06 m=0.99193 w_cons=0.460 [21/21] loss 0.0977 cls 0.1685 cons 0.01434 | 419 img/s
+	cycle 82/100 synapsemnist3d head=5 lr=9.51e-06 m=0.99208 w_cons=0.460 [20/20] loss 0.2357 cls 0.4185 cons 0.02134 | 398 img/s
+CYCLE 82 val AUC teacher organ3d=0.9994 nodule3d=0.8116 adrenal3d=0.7715 fracture3d=0.7117 vessel3d=0.9334 synapse3d=0.8009 | mean teacher 0.8381 student 0.8388 | best 0.8381 @ 82 | 24s
+	cycle 83/100 organmnist3d head=0 lr=8.62e-06 m=0.99222 w_cons=0.461 [16/16] loss 0.0593 cls 0.0738 cons 0.04243 | 386 img/s
+	cycle 83/100 nodulemnist3d head=1 lr=8.62e-06 m=0.99236 w_cons=0.462 [19/19] loss 0.1263 cls 0.2144 cons 0.02356 | 401 img/s
+	cycle 83/100 adrenalmnist3d head=2 lr=8.62e-06 m=0.99249 w_cons=0.462 [19/19] loss 0.1995 cls 0.3594 cons 0.01377 | 397 img/s
+	cycle 83/100 fracturemnist3d head=3 lr=8.62e-06 m=0.99263 w_cons=0.463 [17/17] loss 0.4588 cls 0.8393 cons 0.01784 | 401 img/s
+	cycle 83/100 vesselmnist3d head=4 lr=8.62e-06 m=0.99277 w_cons=0.464 [21/21] loss 0.1021 cls 0.1772 cons 0.01531 | 415 img/s
+	cycle 83/100 synapsemnist3d head=5 lr=8.62e-06 m=0.99290 w_cons=0.465 [20/20] loss 0.2339 cls 0.4180 cons 0.02172 | 407 img/s
+CYCLE 83 val AUC teacher organ3d=0.9995 nodule3d=0.8100 adrenal3d=0.7709 fracture3d=0.7134 vessel3d=0.9334 synapse3d=0.8018 | mean teacher 0.8382 student 0.8415 | best 0.8382 @ 83 | 25s
+	cycle 84/100 organmnist3d head=0 lr=7.77e-06 m=0.99304 w_cons=0.465 [16/16] loss 0.0523 cls 0.0626 cons 0.04036 | 403 img/s
+	cycle 84/100 nodulemnist3d head=1 lr=7.77e-06 m=0.99317 w_cons=0.466 [19/19] loss 0.1223 cls 0.2069 cons 0.02537 | 410 img/s
+	cycle 84/100 adrenalmnist3d head=2 lr=7.77e-06 m=0.99330 w_cons=0.467 [19/19] loss 0.1918 cls 0.3469 cons 0.01436 | 397 img/s
+	cycle 84/100 fracturemnist3d head=3 lr=7.77e-06 m=0.99343 w_cons=0.467 [17/17] loss 0.4497 cls 0.8274 cons 0.01896 | 396 img/s
+	cycle 84/100 vesselmnist3d head=4 lr=7.77e-06 m=0.99356 w_cons=0.468 [21/21] loss 0.0958 cls 0.1665 cons 0.01534 | 414 img/s
+	cycle 84/100 synapsemnist3d head=5 lr=7.77e-06 m=0.99369 w_cons=0.468 [20/20] loss 0.2434 cls 0.4378 cons 0.02279 | 410 img/s
+CYCLE 84 val AUC teacher organ3d=0.9995 nodule3d=0.8097 adrenal3d=0.7727 fracture3d=0.7140 vessel3d=0.9330 synapse3d=0.8021 | mean teacher 0.8385 student 0.8411 | best 0.8385 @ 84 | 24s
+	cycle 85/100 organmnist3d head=0 lr=6.97e-06 m=0.99382 w_cons=0.469 [16/16] loss 0.0550 cls 0.0678 cons 0.04039 | 389 img/s
+	cycle 85/100 nodulemnist3d head=1 lr=6.97e-06 m=0.99394 w_cons=0.470 [19/19] loss 0.1121 cls 0.1897 cons 0.02451 | 394 img/s
+	cycle 85/100 adrenalmnist3d head=2 lr=6.97e-06 m=0.99407 w_cons=0.470 [19/19] loss 0.1880 cls 0.3423 cons 0.01423 | 399 img/s
+	cycle 85/100 fracturemnist3d head=3 lr=6.97e-06 m=0.99419 w_cons=0.471 [17/17] loss 0.4523 cls 0.8381 cons 0.01887 | 406 img/s
+	cycle 85/100 vesselmnist3d head=4 lr=6.97e-06 m=0.99431 w_cons=0.472 [21/21] loss 0.0936 cls 0.1639 cons 0.01486 | 398 img/s
+	cycle 85/100 synapsemnist3d head=5 lr=6.97e-06 m=0.99443 w_cons=0.472 [20/20] loss 0.2286 cls 0.4142 cons 0.02110 | 373 img/s
+CYCLE 85 val AUC teacher organ3d=0.9995 nodule3d=0.8095 adrenal3d=0.7727 fracture3d=0.7147 vessel3d=0.9332 synapse3d=0.8034 | mean teacher 0.8388 student 0.8393 | best 0.8388 @ 85 | 25s
+	cycle 86/100 organmnist3d head=0 lr=6.21e-06 m=0.99455 w_cons=0.473 [16/16] loss 0.0575 cls 0.0747 cons 0.03835 | 396 img/s
+	cycle 86/100 nodulemnist3d head=1 lr=6.21e-06 m=0.99467 w_cons=0.473 [19/19] loss 0.1197 cls 0.2054 cons 0.02438 | 395 img/s
+	cycle 86/100 adrenalmnist3d head=2 lr=6.21e-06 m=0.99479 w_cons=0.474 [19/19] loss 0.1900 cls 0.3490 cons 0.01349 | 413 img/s
+	cycle 86/100 fracturemnist3d head=3 lr=6.21e-06 m=0.99490 w_cons=0.475 [17/17] loss 0.4561 cls 0.8516 cons 0.01822 | 404 img/s
+	cycle 86/100 vesselmnist3d head=4 lr=6.21e-06 m=0.99502 w_cons=0.475 [21/21] loss 0.0915 cls 0.1611 cons 0.01449 | 408 img/s
+	cycle 86/100 synapsemnist3d head=5 lr=6.21e-06 m=0.99513 w_cons=0.476 [20/20] loss 0.2265 cls 0.4123 cons 0.02158 | 402 img/s
+CYCLE 86 val AUC teacher organ3d=0.9995 nodule3d=0.8086 adrenal3d=0.7733 fracture3d=0.7155 vessel3d=0.9333 synapse3d=0.8035 | mean teacher 0.8390 student 0.8406 | best 0.8390 @ 86 | 24s
+	cycle 87/100 organmnist3d head=0 lr=5.50e-06 m=0.99524 w_cons=0.476 [16/16] loss 0.0639 cls 0.0855 cons 0.04019 | 381 img/s
+	cycle 87/100 nodulemnist3d head=1 lr=5.50e-06 m=0.99535 w_cons=0.477 [19/19] loss 0.1105 cls 0.1901 cons 0.02324 | 404 img/s
+	cycle 87/100 adrenalmnist3d head=2 lr=5.50e-06 m=0.99546 w_cons=0.477 [19/19] loss 0.1758 cls 0.3240 cons 0.01336 | 415 img/s
+	cycle 87/100 fracturemnist3d head=3 lr=5.50e-06 m=0.99557 w_cons=0.478 [17/17] loss 0.4393 cls 0.8249 cons 0.01792 | 403 img/s
+	cycle 87/100 vesselmnist3d head=4 lr=5.50e-06 m=0.99568 w_cons=0.478 [21/21] loss 0.0938 cls 0.1660 cons 0.01507 | 401 img/s
+	cycle 87/100 synapsemnist3d head=5 lr=5.50e-06 m=0.99578 w_cons=0.479 [20/20] loss 0.2253 cls 0.4125 cons 0.02162 | 401 img/s
+CYCLE 87 val AUC teacher organ3d=0.9995 nodule3d=0.8083 adrenal3d=0.7730 fracture3d=0.7166 vessel3d=0.9333 synapse3d=0.8045 | mean teacher 0.8392 student 0.8387 | best 0.8392 @ 87 | 24s
+	cycle 88/100 organmnist3d head=0 lr=4.85e-06 m=0.99589 w_cons=0.479 [16/16] loss 0.0581 cls 0.0721 cons 0.04285 | 399 img/s
+	cycle 88/100 nodulemnist3d head=1 lr=4.85e-06 m=0.99599 w_cons=0.480 [19/19] loss 0.1075 cls 0.1846 cons 0.02391 | 411 img/s
+	cycle 88/100 adrenalmnist3d head=2 lr=4.85e-06 m=0.99609 w_cons=0.480 [19/19] loss 0.1902 cls 0.3530 cons 0.01420 | 407 img/s
+	cycle 88/100 fracturemnist3d head=3 lr=4.85e-06 m=0.99619 w_cons=0.481 [17/17] loss 0.4385 cls 0.8281 cons 0.01822 | 401 img/s
+	cycle 88/100 vesselmnist3d head=4 lr=4.85e-06 m=0.99629 w_cons=0.481 [21/21] loss 0.0917 cls 0.1631 cons 0.01477 | 402 img/s
+	cycle 88/100 synapsemnist3d head=5 lr=4.85e-06 m=0.99639 w_cons=0.482 [20/20] loss 0.2243 cls 0.4130 cons 0.02151 | 416 img/s
+CYCLE 88 val AUC teacher organ3d=0.9995 nodule3d=0.8080 adrenal3d=0.7733 fracture3d=0.7172 vessel3d=0.9333 synapse3d=0.8051 | mean teacher 0.8394 student 0.8415 | best 0.8394 @ 88 | 24s
+	cycle 89/100 organmnist3d head=0 lr=4.24e-06 m=0.99649 w_cons=0.482 [16/16] loss 0.0561 cls 0.0726 cons 0.03841 | 396 img/s
+	cycle 89/100 nodulemnist3d head=1 lr=4.24e-06 m=0.99658 w_cons=0.483 [19/19] loss 0.1096 cls 0.1895 cons 0.02404 | 418 img/s
+	cycle 89/100 adrenalmnist3d head=2 lr=4.24e-06 m=0.99668 w_cons=0.483 [19/19] loss 0.1823 cls 0.3399 cons 0.01384 | 422 img/s
+	cycle 89/100 fracturemnist3d head=3 lr=4.24e-06 m=0.99677 w_cons=0.484 [17/17] loss 0.4354 cls 0.8257 cons 0.01907 | 406 img/s
+	cycle 89/100 vesselmnist3d head=4 lr=4.24e-06 m=0.99686 w_cons=0.484 [21/21] loss 0.0892 cls 0.1589 cons 0.01495 | 421 img/s
+	cycle 89/100 synapsemnist3d head=5 lr=4.24e-06 m=0.99695 w_cons=0.485 [20/20] loss 0.2212 cls 0.4094 cons 0.02128 | 409 img/s
+CYCLE 89 val AUC teacher organ3d=0.9995 nodule3d=0.8078 adrenal3d=0.7739 fracture3d=0.7171 vessel3d=0.9336 synapse3d=0.8052 | mean teacher 0.8395 student 0.8379 | best 0.8395 @ 89 | 24s
+	cycle 90/100 organmnist3d head=0 lr=3.68e-06 m=0.99704 w_cons=0.485 [16/16] loss 0.0457 cls 0.0537 cons 0.03726 | 393 img/s
+	cycle 90/100 nodulemnist3d head=1 lr=3.68e-06 m=0.99713 w_cons=0.486 [19/19] loss 0.1042 cls 0.1804 cons 0.02342 | 409 img/s
+	cycle 90/100 adrenalmnist3d head=2 lr=3.68e-06 m=0.99722 w_cons=0.486 [19/19] loss 0.1842 cls 0.3454 cons 0.01381 | 355 img/s
+	cycle 90/100 fracturemnist3d head=3 lr=3.68e-06 m=0.99730 w_cons=0.487 [17/17] loss 0.4299 cls 0.8202 cons 0.01802 | 385 img/s
+	cycle 90/100 vesselmnist3d head=4 lr=3.68e-06 m=0.99739 w_cons=0.487 [21/21] loss 0.0904 cls 0.1623 cons 0.01474 | 418 img/s
+	cycle 90/100 synapsemnist3d head=5 lr=3.68e-06 m=0.99747 w_cons=0.487 [20/20] loss 0.2193 cls 0.4087 cons 0.02014 | 409 img/s
+CYCLE 90 val AUC teacher organ3d=0.9995 nodule3d=0.8077 adrenal3d=0.7739 fracture3d=0.7171 vessel3d=0.9336 synapse3d=0.8055 | mean teacher 0.8395 student 0.8399 | best 0.8395 @ 90 | 24s
+	cycle 91/100 organmnist3d head=0 lr=3.18e-06 m=0.99755 w_cons=0.488 [16/16] loss 0.0482 cls 0.0583 cons 0.03765 | 388 img/s
+	cycle 91/100 nodulemnist3d head=1 lr=3.18e-06 m=0.99763 w_cons=0.488 [19/19] loss 0.1137 cls 0.1991 cons 0.02404 | 395 img/s
+	cycle 91/100 adrenalmnist3d head=2 lr=3.18e-06 m=0.99771 w_cons=0.489 [19/19] loss 0.1787 cls 0.3358 cons 0.01423 | 392 img/s
+	cycle 91/100 fracturemnist3d head=3 lr=3.18e-06 m=0.99779 w_cons=0.489 [17/17] loss 0.4243 cls 0.8121 cons 0.01905 | 413 img/s
+	cycle 91/100 vesselmnist3d head=4 lr=3.18e-06 m=0.99787 w_cons=0.489 [21/21] loss 0.0906 cls 0.1628 cons 0.01538 | 165 img/s
+	cycle 91/100 synapsemnist3d head=5 lr=3.18e-06 m=0.99794 w_cons=0.490 [20/20] loss 0.2128 cls 0.3971 cons 0.02083 | 411 img/s
+CYCLE 91 val AUC teacher organ3d=0.9995 nodule3d=0.8086 adrenal3d=0.7733 fracture3d=0.7174 vessel3d=0.9336 synapse3d=0.8054 | mean teacher 0.8396 student 0.8390 | best 0.8396 @ 91 | 29s
+	cycle 92/100 organmnist3d head=0 lr=2.72e-06 m=0.99801 w_cons=0.490 [16/16] loss 0.0507 cls 0.0639 cons 0.03709 | 380 img/s
+	cycle 92/100 nodulemnist3d head=1 lr=2.72e-06 m=0.99809 w_cons=0.490 [19/19] loss 0.1103 cls 0.1928 cons 0.02465 | 396 img/s
+	cycle 92/100 adrenalmnist3d head=2 lr=2.72e-06 m=0.99816 w_cons=0.491 [19/19] loss 0.1816 cls 0.3436 cons 0.01343 | 417 img/s
+	cycle 92/100 fracturemnist3d head=3 lr=2.72e-06 m=0.99823 w_cons=0.491 [17/17] loss 0.4273 cls 0.8224 cons 0.01787 | 400 img/s
+	cycle 92/100 vesselmnist3d head=4 lr=2.72e-06 m=0.99830 w_cons=0.491 [21/21] loss 0.0834 cls 0.1499 cons 0.01465 | 426 img/s
+	cycle 92/100 synapsemnist3d head=5 lr=2.72e-06 m=0.99836 w_cons=0.492 [20/20] loss 0.2198 cls 0.4127 cons 0.02043 | 418 img/s
+CYCLE 92 val AUC teacher organ3d=0.9995 nodule3d=0.8080 adrenal3d=0.7733 fracture3d=0.7178 vessel3d=0.9332 synapse3d=0.8052 | mean teacher 0.8395 student 0.8430 | best 0.8396 @ 91 | 24s
+	cycle 93/100 organmnist3d head=0 lr=2.32e-06 m=0.99843 w_cons=0.492 [16/16] loss 0.0480 cls 0.0576 cons 0.03812 | 404 img/s
+	cycle 93/100 nodulemnist3d head=1 lr=2.32e-06 m=0.99849 w_cons=0.492 [19/19] loss 0.0911 cls 0.1574 cons 0.02274 | 421 img/s
+	cycle 93/100 adrenalmnist3d head=2 lr=2.32e-06 m=0.99856 w_cons=0.493 [19/19] loss 0.1870 cls 0.3554 cons 0.01364 | 409 img/s
+	cycle 93/100 fracturemnist3d head=3 lr=2.32e-06 m=0.99862 w_cons=0.493 [17/17] loss 0.4225 cls 0.8162 cons 0.01776 | 396 img/s
+	cycle 93/100 vesselmnist3d head=4 lr=2.32e-06 m=0.99868 w_cons=0.493 [21/21] loss 0.0938 cls 0.1709 cons 0.01469 | 408 img/s
+	cycle 93/100 synapsemnist3d head=5 lr=2.32e-06 m=0.99874 w_cons=0.494 [20/20] loss 0.2160 cls 0.4063 cons 0.02081 | 404 img/s
+CYCLE 93 val AUC teacher organ3d=0.9995 nodule3d=0.8081 adrenal3d=0.7733 fracture3d=0.7173 vessel3d=0.9333 synapse3d=0.8057 | mean teacher 0.8395 student 0.8403 | best 0.8396 @ 91 | 23s
+	cycle 94/100 organmnist3d head=0 lr=1.97e-06 m=0.99880 w_cons=0.494 [16/16] loss 0.0561 cls 0.0737 cons 0.03817 | 408 img/s
+	cycle 94/100 nodulemnist3d head=1 lr=1.97e-06 m=0.99885 w_cons=0.494 [19/19] loss 0.0878 cls 0.1502 cons 0.02388 | 380 img/s
+	cycle 94/100 adrenalmnist3d head=2 lr=1.97e-06 m=0.99891 w_cons=0.495 [19/19] loss 0.1810 cls 0.3446 cons 0.01375 | 410 img/s
+	cycle 94/100 fracturemnist3d head=3 lr=1.97e-06 m=0.99896 w_cons=0.495 [17/17] loss 0.4241 cls 0.8218 cons 0.01801 | 387 img/s
+	cycle 94/100 vesselmnist3d head=4 lr=1.97e-06 m=0.99901 w_cons=0.495 [21/21] loss 0.0866 cls 0.1567 cons 0.01503 | 423 img/s
+	cycle 94/100 synapsemnist3d head=5 lr=1.97e-06 m=0.99906 w_cons=0.495 [20/20] loss 0.2158 cls 0.4078 cons 0.02010 | 390 img/s
+CYCLE 94 val AUC teacher organ3d=0.9995 nodule3d=0.8078 adrenal3d=0.7736 fracture3d=0.7177 vessel3d=0.9336 synapse3d=0.8061 | mean teacher 0.8397 student 0.8397 | best 0.8397 @ 94 | 24s
+	cycle 95/100 organmnist3d head=0 lr=1.68e-06 m=0.99911 w_cons=0.496 [16/16] loss 0.0515 cls 0.0633 cons 0.03943 | 404 img/s
+	cycle 95/100 nodulemnist3d head=1 lr=1.68e-06 m=0.99916 w_cons=0.496 [19/19] loss 0.1014 cls 0.1758 cons 0.02563 | 396 img/s
+	cycle 95/100 adrenalmnist3d head=2 lr=1.68e-06 m=0.99921 w_cons=0.496 [19/19] loss 0.1766 cls 0.3373 cons 0.01333 | 402 img/s
+	cycle 95/100 fracturemnist3d head=3 lr=1.68e-06 m=0.99926 w_cons=0.496 [17/17] loss 0.4155 cls 0.8066 cons 0.01848 | 413 img/s
+	cycle 95/100 vesselmnist3d head=4 lr=1.68e-06 m=0.99930 w_cons=0.496 [21/21] loss 0.0853 cls 0.1551 cons 0.01457 | 412 img/s
+	cycle 95/100 synapsemnist3d head=5 lr=1.68e-06 m=0.99934 w_cons=0.497 [20/20] loss 0.2176 cls 0.4125 cons 0.02017 | 402 img/s
+CYCLE 95 val AUC teacher organ3d=0.9995 nodule3d=0.8073 adrenal3d=0.7736 fracture3d=0.7180 vessel3d=0.9333 synapse3d=0.8060 | mean teacher 0.8396 student 0.8408 | best 0.8397 @ 94 | 24s
+	cycle 96/100 organmnist3d head=0 lr=1.43e-06 m=0.99938 w_cons=0.497 [16/16] loss 0.0483 cls 0.0569 cons 0.03954 | 386 img/s
+	cycle 96/100 nodulemnist3d head=1 lr=1.43e-06 m=0.99942 w_cons=0.497 [19/19] loss 0.0941 cls 0.1632 cons 0.02419 | 419 img/s
+	cycle 96/100 adrenalmnist3d head=2 lr=1.43e-06 m=0.99946 w_cons=0.497 [19/19] loss 0.1759 cls 0.3365 cons 0.01360 | 413 img/s
+	cycle 96/100 fracturemnist3d head=3 lr=1.43e-06 m=0.99950 w_cons=0.498 [17/17] loss 0.4201 cls 0.8186 cons 0.01766 | 401 img/s
+	cycle 96/100 vesselmnist3d head=4 lr=1.43e-06 m=0.99954 w_cons=0.498 [21/21] loss 0.0852 cls 0.1551 cons 0.01478 | 409 img/s
+	cycle 96/100 synapsemnist3d head=5 lr=1.43e-06 m=0.99957 w_cons=0.498 [20/20] loss 0.2092 cls 0.3960 cons 0.02072 | 409 img/s
+CYCLE 96 val AUC teacher organ3d=0.9995 nodule3d=0.8071 adrenal3d=0.7736 fracture3d=0.7182 vessel3d=0.9334 synapse3d=0.8061 | mean teacher 0.8397 student 0.8412 | best 0.8397 @ 94 | 23s
+	cycle 97/100 organmnist3d head=0 lr=1.24e-06 m=0.99961 w_cons=0.498 [16/16] loss 0.0506 cls 0.0627 cons 0.03835 | 408 img/s
+	cycle 97/100 nodulemnist3d head=1 lr=1.24e-06 m=0.99964 w_cons=0.498 [19/19] loss 0.0905 cls 0.1564 cons 0.02412 | 408 img/s
+	cycle 97/100 adrenalmnist3d head=2 lr=1.24e-06 m=0.99967 w_cons=0.498 [19/19] loss 0.1771 cls 0.3398 cons 0.01331 | 409 img/s
+	cycle 97/100 fracturemnist3d head=3 lr=1.24e-06 m=0.99970 w_cons=0.498 [17/17] loss 0.4133 cls 0.8062 cons 0.01809 | 396 img/s
+	cycle 97/100 vesselmnist3d head=4 lr=1.24e-06 m=0.99973 w_cons=0.499 [21/21] loss 0.0802 cls 0.1454 cons 0.01471 | 412 img/s
+	cycle 97/100 synapsemnist3d head=5 lr=1.24e-06 m=0.99975 w_cons=0.499 [20/20] loss 0.2152 cls 0.4089 cons 0.02053 | 415 img/s
+CYCLE 97 val AUC teacher organ3d=0.9995 nodule3d=0.8072 adrenal3d=0.7733 fracture3d=0.7182 vessel3d=0.9337 synapse3d=0.8063 | mean teacher 0.8397 student 0.8398 | best 0.8397 @ 94 | 23s
+	cycle 98/100 organmnist3d head=0 lr=1.11e-06 m=0.99978 w_cons=0.499 [16/16] loss 0.0503 cls 0.0632 cons 0.03737 | 403 img/s
+	cycle 98/100 nodulemnist3d head=1 lr=1.11e-06 m=0.99980 w_cons=0.499 [19/19] loss 0.0996 cls 0.1726 cons 0.02625 | 411 img/s
+	cycle 98/100 adrenalmnist3d head=2 lr=1.11e-06 m=0.99982 w_cons=0.499 [19/19] loss 0.1768 cls 0.3391 cons 0.01384 | 409 img/s
+	cycle 98/100 fracturemnist3d head=3 lr=1.11e-06 m=0.99985 w_cons=0.499 [17/17] loss 0.4179 cls 0.8163 cons 0.01828 | 386 img/s
+	cycle 98/100 vesselmnist3d head=4 lr=1.11e-06 m=0.99987 w_cons=0.499 [21/21] loss 0.0891 cls 0.1629 cons 0.01499 | 409 img/s
+	cycle 98/100 synapsemnist3d head=5 lr=1.11e-06 m=0.99988 w_cons=0.499 [20/20] loss 0.2121 cls 0.4034 cons 0.02035 | 383 img/s
+CYCLE 98 val AUC teacher organ3d=0.9995 nodule3d=0.8073 adrenal3d=0.7736 fracture3d=0.7180 vessel3d=0.9337 synapse3d=0.8061 | mean teacher 0.8397 student 0.8400 | best 0.8397 @ 94 | 24s
+	cycle 99/100 organmnist3d head=0 lr=1.03e-06 m=0.99990 w_cons=0.500 [16/16] loss 0.0530 cls 0.0678 cons 0.03807 | 396 img/s
+	cycle 99/100 nodulemnist3d head=1 lr=1.03e-06 m=0.99992 w_cons=0.500 [19/19] loss 0.0978 cls 0.1704 cons 0.02506 | 411 img/s
+	cycle 99/100 adrenalmnist3d head=2 lr=1.03e-06 m=0.99993 w_cons=0.500 [19/19] loss 0.1690 cls 0.3244 cons 0.01343 | 409 img/s
+	cycle 99/100 fracturemnist3d head=3 lr=1.03e-06 m=0.99994 w_cons=0.500 [17/17] loss 0.4188 cls 0.8190 cons 0.01806 | 406 img/s
+	cycle 99/100 vesselmnist3d head=4 lr=1.03e-06 m=0.99996 w_cons=0.500 [21/21] loss 0.0861 cls 0.1571 cons 0.01509 | 417 img/s
+	cycle 99/100 synapsemnist3d head=5 lr=1.03e-06 m=0.99997 w_cons=0.500 [20/20] loss 0.2088 cls 0.3971 cons 0.02028 | 406 img/s
+CYCLE 99 val AUC teacher organ3d=0.9995 nodule3d=0.8071 adrenal3d=0.7733 fracture3d=0.7180 vessel3d=0.9338 synapse3d=0.8061 | mean teacher 0.8397 student 0.8410 | best 0.8397 @ 94 | 23s
+	cycle 100/100 organmnist3d head=0 lr=1.00e-06 m=0.99998 w_cons=0.500 [16/16] loss 0.0609 cls 0.0827 cons 0.03904 | 402 img/s
+	cycle 100/100 nodulemnist3d head=1 lr=1.00e-06 m=0.99998 w_cons=0.500 [19/19] loss 0.0868 cls 0.1500 cons 0.02364 | 411 img/s
+	cycle 100/100 adrenalmnist3d head=2 lr=1.00e-06 m=0.99999 w_cons=0.500 [19/19] loss 0.1728 cls 0.3321 cons 0.01353 | 414 img/s
+	cycle 100/100 fracturemnist3d head=3 lr=1.00e-06 m=0.99999 w_cons=0.500 [17/17] loss 0.4121 cls 0.8056 cons 0.01862 | 398 img/s
+	cycle 100/100 vesselmnist3d head=4 lr=1.00e-06 m=1.00000 w_cons=0.500 [21/21] loss 0.0895 cls 0.1645 cons 0.01455 | 418 img/s
+	cycle 100/100 synapsemnist3d head=5 lr=1.00e-06 m=1.00000 w_cons=0.500 [20/20] loss 0.2058 cls 0.3918 cons 0.01984 | 405 img/s
+CYCLE 100 val AUC teacher organ3d=0.9995 nodule3d=0.8070 adrenal3d=0.7736 fracture3d=0.7182 vessel3d=0.9337 synapse3d=0.8063 | mean teacher 0.8397 student 0.8401 | best 0.8397 @ 100 | 24s
+
+TEST (%)  AUC / ACC, delta vs single-dataset ViT-B/16 (10-seed mean)
+dataset                        teacher_best(c100)               teacher_last(c100)               student_last(c100)          single
+organmnist3d       99.24 ( +1.05)   88.69 ( +9.44)   99.24 ( +1.05)   88.69 ( +9.44)   99.28 ( +1.09)   89.18 ( +9.93)   98.19   79.25
+nodulemnist3d      85.11 ( +3.22)   86.13 ( +4.23)   85.11 ( +3.22)   86.13 ( +4.23)   82.62 ( +0.73)   84.84 ( +2.94)   81.89   81.90
+adrenalmnist3d     85.47 ( +4.68)   80.20 ( +0.17)   85.47 ( +4.68)   80.20 ( +0.17)   85.45 ( +4.66)   82.21 ( +2.18)   80.79   80.03
+fracturemnist3d    69.98 ( +3.88)   51.67 ( +4.79)   69.98 ( +3.88)   51.67 ( +4.79)   69.68 ( +3.58)   52.92 ( +6.04)   66.10   46.88
+vesselmnist3d      86.29 ( +9.86)   89.79 ( +1.52)   86.29 ( +9.86)   89.79 ( +1.52)   87.44 (+11.01)   90.31 ( +2.04)   76.43   88.27
+synapsemnist3d     76.93 ( +9.23)   75.57 ( +2.33)   76.93 ( +9.23)   75.57 ( +2.33)   78.40 (+10.70)   77.27 ( +4.03)   67.70   73.24
+CYCLIC DONE in 2596s this job; results in /scratch/nugra/medmnistplus_runs/cyclic/cyclic3d_seed252139603

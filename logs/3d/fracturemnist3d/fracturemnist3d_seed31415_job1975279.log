@@ -1,0 +1,27 @@
+RUN dataset=fracturemnist3d seed=31415 dim=3d node=sg012 gpu=NVIDIA A100-SXM4-80GB
+weights tag: augreg2_in21k_ft_in1k
+	Run Details: dataset=fracturemnist3d size=28 patch=4 seed=31415 task=multi-class classes=3
+		Epoch 0: train loss 1.3244 | val loss 1.0790 ACC 0.4078 AUC 0.6450 | best epoch 0 | 13.4s
+		Epoch 1: train loss 1.0878 | val loss 1.0576 ACC 0.4078 AUC 0.5239 | best epoch 1 | 13.1s
+		Epoch 2: train loss 1.0284 | val loss 1.0877 ACC 0.4078 AUC 0.6431 | best epoch 1 | 15.0s
+		Epoch 3: train loss 1.0673 | val loss 1.0841 ACC 0.3883 AUC 0.6350 | best epoch 1 | 13.0s
+		Epoch 4: train loss 1.0498 | val loss 1.0444 ACC 0.4757 AUC 0.6304 | best epoch 4 | 13.3s
+		Epoch 5: train loss 0.9806 | val loss 1.0366 ACC 0.4175 AUC 0.6314 | best epoch 5 | 13.2s
+		Epoch 6: train loss 1.0027 | val loss 1.0373 ACC 0.4660 AUC 0.6584 | best epoch 5 | 13.3s
+		Epoch 7: train loss 1.0066 | val loss 1.0194 ACC 0.4854 AUC 0.6379 | best epoch 7 | 13.1s
+		Epoch 8: train loss 0.9592 | val loss 1.0583 ACC 0.4466 AUC 0.6541 | best epoch 7 | 13.2s
+		Epoch 9: train loss 0.9795 | val loss 1.1677 ACC 0.4078 AUC 0.6322 | best epoch 7 | 13.1s
+		Epoch 10: train loss 0.9559 | val loss 1.1293 ACC 0.4272 AUC 0.6356 | best epoch 7 | 13.0s
+		Epoch 11: train loss 0.9511 | val loss 1.1207 ACC 0.5049 AUC 0.6558 | best epoch 7 | 13.2s
+		Epoch 12: train loss 0.8970 | val loss 1.0008 ACC 0.4660 AUC 0.6687 | best epoch 12 | 13.3s
+		Epoch 13: train loss 0.9446 | val loss 1.1294 ACC 0.4854 AUC 0.6474 | best epoch 12 | 13.2s
+		Epoch 14: train loss 0.8785 | val loss 1.1537 ACC 0.4369 AUC 0.6400 | best epoch 12 | 13.2s
+		Epoch 15: train loss 0.8885 | val loss 1.0749 ACC 0.4078 AUC 0.6367 | best epoch 12 | 13.1s
+		Epoch 16: train loss 0.8586 | val loss 1.0525 ACC 0.4757 AUC 0.6664 | best epoch 12 | 13.2s
+		Epoch 17: train loss 0.8305 | val loss 1.0104 ACC 0.5534 AUC 0.7024 | best epoch 12 | 13.1s
+	Early stopping!
+	Run the evaluation ...
+			ACC: 0.48333333333333334
+			AUC: 0.6653590153327489
+	Finished current run.
+	Elapsed time: 243.2s

@@ -1,0 +1,210 @@
+JOB 2379373 node=sg237 gpu=NVIDIA A100-SXM4-80GB start=Wed Nov 25 09:55:58 MST 2026
+CYCLIC RUN exp=ablation3d_fracturemnist3d seed=115149041 cycles=100 datasets=fracturemnist3d
+	output=/scratch/nugra/medmnistplus_runs/cyclic/ablation3d_fracturemnist3d_seed115149041
+	args={'data_path': '/scratch/nugra/medmnistplus_data', 'output_path': '/scratch/nugra/medmnistplus_runs/cyclic', 'dim': '3d', 'exp': 'ablation3d_fracturemnist3d', 'datasets': ['fracturemnist3d'], 'seed': 115149041, 'size': 224, 'size3d': 28, 'patch3d': 4, 'cycles': 100, 'warmup_cycles': 5, 'lr': 0.0001, 'warmup_lr': 1e-06, 'min_lr': 1e-06, 'weight_decay': 0.01, 'momentum_teacher': 0.9, 'projector_features': 1376, 'clip_grad': None, 'batch_size': 64, 'batch_size_eval': 256, 'workers': 8, 'device': 'cuda', 'amp': True, 'limit': 0, 'print_freq': 200, 'stop_after': 0, 'no_pretrained': False, 'smoke': False}
+	fracturemnist3d multi-class                classes  3 train/val/test 1027/103/240
+	cycle 1/100 fracturemnist3d head=0 lr=1.00e-06 m=0.90000 w_cons=0.000 [17/17] loss 1.0810 cls 1.0810 cons 0.36144 | 249 img/s
+CYCLE 1 val AUC teacher fracture3d=0.4512 | mean teacher 0.4512 student 0.5818 | best 0.4512 @ 1 | 6s
+	cycle 2/100 fracturemnist3d head=0 lr=2.58e-05 m=0.90002 w_cons=0.000 [17/17] loss 1.0573 cls 1.0573 cons 0.71675 | 390 img/s
+CYCLE 2 val AUC teacher fracture3d=0.6262 | mean teacher 0.6262 student 0.6254 | best 0.6262 @ 2 | 4s
+	cycle 3/100 fracturemnist3d head=0 lr=5.05e-05 m=0.90010 w_cons=0.000 [17/17] loss 1.0316 cls 1.0317 cons 0.73858 | 398 img/s
+CYCLE 3 val AUC teacher fracture3d=0.6555 | mean teacher 0.6555 student 0.6180 | best 0.6555 @ 3 | 5s
+	cycle 4/100 fracturemnist3d head=0 lr=7.52e-05 m=0.90022 w_cons=0.001 [17/17] loss 1.0407 cls 1.0412 cons 0.57128 | 400 img/s
+CYCLE 4 val AUC teacher fracture3d=0.6667 | mean teacher 0.6667 student 0.6507 | best 0.6667 @ 4 | 4s
+	cycle 5/100 fracturemnist3d head=0 lr=1.00e-04 m=0.90039 w_cons=0.002 [17/17] loss 1.2512 cls 1.2519 cons 0.91235 | 403 img/s
+CYCLE 5 val AUC teacher fracture3d=0.6529 | mean teacher 0.6529 student 0.6525 | best 0.6667 @ 4 | 4s
+	cycle 6/100 fracturemnist3d head=0 lr=1.00e-04 m=0.90062 w_cons=0.003 [17/17] loss 1.0123 cls 1.0130 cons 0.76405 | 372 img/s
+CYCLE 6 val AUC teacher fracture3d=0.6512 | mean teacher 0.6512 student 0.6455 | best 0.6667 @ 4 | 4s
+	cycle 7/100 fracturemnist3d head=0 lr=9.99e-05 m=0.90089 w_cons=0.004 [17/17] loss 0.9832 cls 0.9858 cons 0.38656 | 419 img/s
+CYCLE 7 val AUC teacher fracture3d=0.6571 | mean teacher 0.6571 student 0.6708 | best 0.6667 @ 4 | 4s
+	cycle 8/100 fracturemnist3d head=0 lr=9.98e-05 m=0.90120 w_cons=0.006 [17/17] loss 0.9873 cls 0.9919 cons 0.23262 | 402 img/s
+CYCLE 8 val AUC teacher fracture3d=0.6654 | mean teacher 0.6654 student 0.6776 | best 0.6667 @ 4 | 4s
+	cycle 9/100 fracturemnist3d head=0 lr=9.96e-05 m=0.90157 w_cons=0.008 [17/17] loss 1.0171 cls 1.0241 cons 0.14191 | 388 img/s
+CYCLE 9 val AUC teacher fracture3d=0.6683 | mean teacher 0.6683 student 0.6873 | best 0.6683 @ 9 | 4s
+	cycle 10/100 fracturemnist3d head=0 lr=9.93e-05 m=0.90199 w_cons=0.010 [17/17] loss 0.9840 cls 0.9928 cons 0.10577 | 390 img/s
+CYCLE 10 val AUC teacher fracture3d=0.6771 | mean teacher 0.6771 student 0.6435 | best 0.6771 @ 10 | 4s
+	cycle 11/100 fracturemnist3d head=0 lr=9.90e-05 m=0.90245 w_cons=0.012 [17/17] loss 1.0226 cls 1.0340 cons 0.10452 | 420 img/s
+CYCLE 11 val AUC teacher fracture3d=0.6795 | mean teacher 0.6795 student 0.6825 | best 0.6795 @ 11 | 4s
+	cycle 12/100 fracturemnist3d head=0 lr=9.87e-05 m=0.90296 w_cons=0.015 [17/17] loss 0.9745 cls 0.9878 cons 0.08538 | 357 img/s
+CYCLE 12 val AUC teacher fracture3d=0.6823 | mean teacher 0.6823 student 0.6955 | best 0.6823 @ 12 | 4s
+	cycle 13/100 fracturemnist3d head=0 lr=9.83e-05 m=0.90351 w_cons=0.018 [17/17] loss 0.9542 cls 0.9701 cons 0.06563 | 391 img/s
+CYCLE 13 val AUC teacher fracture3d=0.6829 | mean teacher 0.6829 student 0.6510 | best 0.6829 @ 13 | 4s
+	cycle 14/100 fracturemnist3d head=0 lr=9.78e-05 m=0.90411 w_cons=0.021 [17/17] loss 0.9643 cls 0.9835 cons 0.04939 | 410 img/s
+CYCLE 14 val AUC teacher fracture3d=0.6858 | mean teacher 0.6858 student 0.7003 | best 0.6858 @ 14 | 4s
+	cycle 15/100 fracturemnist3d head=0 lr=9.73e-05 m=0.90476 w_cons=0.024 [17/17] loss 0.9520 cls 0.9743 cons 0.03431 | 397 img/s
+CYCLE 15 val AUC teacher fracture3d=0.6854 | mean teacher 0.6854 student 0.6845 | best 0.6858 @ 14 | 4s
+	cycle 16/100 fracturemnist3d head=0 lr=9.68e-05 m=0.90545 w_cons=0.027 [17/17] loss 0.9314 cls 0.9565 cons 0.03626 | 397 img/s
+CYCLE 16 val AUC teacher fracture3d=0.6863 | mean teacher 0.6863 student 0.6897 | best 0.6863 @ 16 | 4s
+	cycle 17/100 fracturemnist3d head=0 lr=9.62e-05 m=0.90618 w_cons=0.031 [17/17] loss 0.9323 cls 0.9611 cons 0.02959 | 402 img/s
+CYCLE 17 val AUC teacher fracture3d=0.6856 | mean teacher 0.6856 student 0.6749 | best 0.6863 @ 16 | 4s
+	cycle 18/100 fracturemnist3d head=0 lr=9.55e-05 m=0.90696 w_cons=0.035 [17/17] loss 0.9518 cls 0.9854 cons 0.02160 | 419 img/s
+CYCLE 18 val AUC teacher fracture3d=0.6877 | mean teacher 0.6877 student 0.6708 | best 0.6877 @ 18 | 4s
+	cycle 19/100 fracturemnist3d head=0 lr=9.48e-05 m=0.90778 w_cons=0.039 [17/17] loss 0.9328 cls 0.9696 cons 0.02287 | 404 img/s
+CYCLE 19 val AUC teacher fracture3d=0.6870 | mean teacher 0.6870 student 0.6754 | best 0.6877 @ 18 | 4s
+	cycle 20/100 fracturemnist3d head=0 lr=9.40e-05 m=0.90865 w_cons=0.043 [17/17] loss 0.9376 cls 0.9790 cons 0.02167 | 401 img/s
+CYCLE 20 val AUC teacher fracture3d=0.6844 | mean teacher 0.6844 student 0.6525 | best 0.6877 @ 18 | 4s
+	cycle 21/100 fracturemnist3d head=0 lr=9.32e-05 m=0.90955 w_cons=0.048 [17/17] loss 0.9189 cls 0.9639 cons 0.02007 | 387 img/s
+CYCLE 21 val AUC teacher fracture3d=0.6859 | mean teacher 0.6859 student 0.7026 | best 0.6877 @ 18 | 4s
+	cycle 22/100 fracturemnist3d head=0 lr=9.24e-05 m=0.91049 w_cons=0.052 [17/17] loss 0.9352 cls 0.9859 cons 0.01955 | 398 img/s
+CYCLE 22 val AUC teacher fracture3d=0.6909 | mean teacher 0.6909 student 0.7130 | best 0.6909 @ 22 | 4s
+	cycle 23/100 fracturemnist3d head=0 lr=9.15e-05 m=0.91147 w_cons=0.057 [17/17] loss 0.9133 cls 0.9678 cons 0.01816 | 386 img/s
+CYCLE 23 val AUC teacher fracture3d=0.6884 | mean teacher 0.6884 student 0.6499 | best 0.6909 @ 22 | 4s
+	cycle 24/100 fracturemnist3d head=0 lr=9.05e-05 m=0.91249 w_cons=0.062 [17/17] loss 0.9086 cls 0.9680 cons 0.01744 | 395 img/s
+CYCLE 24 val AUC teacher fracture3d=0.6873 | mean teacher 0.6873 student 0.6893 | best 0.6909 @ 22 | 4s
+	cycle 25/100 fracturemnist3d head=0 lr=8.96e-05 m=0.91355 w_cons=0.068 [17/17] loss 0.8967 cls 0.9607 cons 0.01638 | 391 img/s
+CYCLE 25 val AUC teacher fracture3d=0.6939 | mean teacher 0.6939 student 0.7063 | best 0.6939 @ 25 | 4s
+	cycle 26/100 fracturemnist3d head=0 lr=8.85e-05 m=0.91464 w_cons=0.073 [17/17] loss 0.8971 cls 0.9667 cons 0.01611 | 401 img/s
+CYCLE 26 val AUC teacher fracture3d=0.6940 | mean teacher 0.6940 student 0.7085 | best 0.6940 @ 26 | 4s
+	cycle 27/100 fracturemnist3d head=0 lr=8.75e-05 m=0.91577 w_cons=0.079 [17/17] loss 0.8942 cls 0.9694 cons 0.01514 | 409 img/s
+CYCLE 27 val AUC teacher fracture3d=0.6989 | mean teacher 0.6989 student 0.6932 | best 0.6989 @ 27 | 4s
+	cycle 28/100 fracturemnist3d head=0 lr=8.64e-05 m=0.91693 w_cons=0.085 [17/17] loss 0.8882 cls 0.9692 cons 0.01253 | 411 img/s
+CYCLE 28 val AUC teacher fracture3d=0.7051 | mean teacher 0.7051 student 0.7005 | best 0.7051 @ 28 | 4s
+	cycle 29/100 fracturemnist3d head=0 lr=8.52e-05 m=0.91813 w_cons=0.091 [17/17] loss 0.8856 cls 0.9725 cons 0.01424 | 396 img/s
+CYCLE 29 val AUC teacher fracture3d=0.7040 | mean teacher 0.7040 student 0.6875 | best 0.7051 @ 28 | 4s
+	cycle 30/100 fracturemnist3d head=0 lr=8.40e-05 m=0.91935 w_cons=0.097 [17/17] loss 0.8891 cls 0.9831 cons 0.01152 | 397 img/s
+CYCLE 30 val AUC teacher fracture3d=0.7015 | mean teacher 0.7015 student 0.6847 | best 0.7051 @ 28 | 4s
+	cycle 31/100 fracturemnist3d head=0 lr=8.28e-05 m=0.92061 w_cons=0.103 [17/17] loss 0.8571 cls 0.9541 cons 0.01211 | 382 img/s
+CYCLE 31 val AUC teacher fracture3d=0.7035 | mean teacher 0.7035 student 0.7006 | best 0.7051 @ 28 | 4s
+	cycle 32/100 fracturemnist3d head=0 lr=8.15e-05 m=0.92190 w_cons=0.109 [17/17] loss 0.8511 cls 0.9544 cons 0.01137 | 395 img/s
+CYCLE 32 val AUC teacher fracture3d=0.7029 | mean teacher 0.7029 student 0.7101 | best 0.7051 @ 28 | 4s
+	cycle 33/100 fracturemnist3d head=0 lr=8.03e-05 m=0.92321 w_cons=0.116 [17/17] loss 0.8465 cls 0.9561 cons 0.01189 | 400 img/s
+CYCLE 33 val AUC teacher fracture3d=0.7048 | mean teacher 0.7048 student 0.7072 | best 0.7051 @ 28 | 4s
+	cycle 34/100 fracturemnist3d head=0 lr=7.89e-05 m=0.92455 w_cons=0.123 [17/17] loss 0.8295 cls 0.9438 cons 0.01292 | 401 img/s
+CYCLE 34 val AUC teacher fracture3d=0.7037 | mean teacher 0.7037 student 0.7144 | best 0.7051 @ 28 | 4s
+	cycle 35/100 fracturemnist3d head=0 lr=7.76e-05 m=0.92591 w_cons=0.130 [17/17] loss 0.8259 cls 0.9473 cons 0.01028 | 413 img/s
+CYCLE 35 val AUC teacher fracture3d=0.7044 | mean teacher 0.7044 student 0.7150 | best 0.7051 @ 28 | 4s
+	cycle 36/100 fracturemnist3d head=0 lr=7.62e-05 m=0.92730 w_cons=0.137 [17/17] loss 0.8155 cls 0.9427 cons 0.01066 | 400 img/s
+CYCLE 36 val AUC teacher fracture3d=0.7088 | mean teacher 0.7088 student 0.7214 | best 0.7088 @ 36 | 4s
+	cycle 37/100 fracturemnist3d head=0 lr=7.48e-05 m=0.92871 w_cons=0.144 [17/17] loss 0.7967 cls 0.9283 cons 0.01164 | 403 img/s
+CYCLE 37 val AUC teacher fracture3d=0.7121 | mean teacher 0.7121 student 0.7194 | best 0.7121 @ 37 | 4s
+	cycle 38/100 fracturemnist3d head=0 lr=7.33e-05 m=0.93014 w_cons=0.151 [17/17] loss 0.8314 cls 0.9761 cons 0.01636 | 395 img/s
+CYCLE 38 val AUC teacher fracture3d=0.7126 | mean teacher 0.7126 student 0.7307 | best 0.7126 @ 38 | 4s
+	cycle 39/100 fracturemnist3d head=0 lr=7.19e-05 m=0.93159 w_cons=0.158 [17/17] loss 0.8029 cls 0.9510 cons 0.01363 | 404 img/s
+CYCLE 39 val AUC teacher fracture3d=0.7138 | mean teacher 0.7138 student 0.7162 | best 0.7138 @ 39 | 4s
+	cycle 40/100 fracturemnist3d head=0 lr=7.04e-05 m=0.93306 w_cons=0.165 [17/17] loss 0.7930 cls 0.9478 cons 0.01164 | 392 img/s
+CYCLE 40 val AUC teacher fracture3d=0.7149 | mean teacher 0.7149 student 0.7205 | best 0.7149 @ 40 | 4s
+	cycle 41/100 fracturemnist3d head=0 lr=6.89e-05 m=0.93455 w_cons=0.173 [17/17] loss 0.7805 cls 0.9411 cons 0.01107 | 396 img/s
+CYCLE 41 val AUC teacher fracture3d=0.7130 | mean teacher 0.7130 student 0.7218 | best 0.7149 @ 40 | 4s
+	cycle 42/100 fracturemnist3d head=0 lr=6.73e-05 m=0.93605 w_cons=0.180 [17/17] loss 0.7707 cls 0.9377 cons 0.01119 | 397 img/s
+CYCLE 42 val AUC teacher fracture3d=0.7141 | mean teacher 0.7141 student 0.7304 | best 0.7149 @ 40 | 4s
+	cycle 43/100 fracturemnist3d head=0 lr=6.58e-05 m=0.93757 w_cons=0.188 [17/17] loss 0.8140 cls 0.9991 cons 0.01348 | 392 img/s
+CYCLE 43 val AUC teacher fracture3d=0.7152 | mean teacher 0.7152 student 0.7035 | best 0.7152 @ 43 | 4s
+	cycle 44/100 fracturemnist3d head=0 lr=6.42e-05 m=0.93909 w_cons=0.195 [17/17] loss 0.7638 cls 0.9472 cons 0.00910 | 399 img/s
+CYCLE 44 val AUC teacher fracture3d=0.7175 | mean teacher 0.7175 student 0.7229 | best 0.7175 @ 44 | 4s
+	cycle 45/100 fracturemnist3d head=0 lr=6.27e-05 m=0.94063 w_cons=0.203 [17/17] loss 0.7428 cls 0.9293 cons 0.01136 | 395 img/s
+CYCLE 45 val AUC teacher fracture3d=0.7179 | mean teacher 0.7179 student 0.7334 | best 0.7179 @ 45 | 4s
+	cycle 46/100 fracturemnist3d head=0 lr=6.11e-05 m=0.94218 w_cons=0.211 [17/17] loss 0.7326 cls 0.9254 cons 0.01085 | 392 img/s
+CYCLE 46 val AUC teacher fracture3d=0.7202 | mean teacher 0.7202 student 0.7300 | best 0.7202 @ 46 | 4s
+	cycle 47/100 fracturemnist3d head=0 lr=5.95e-05 m=0.94373 w_cons=0.219 [17/17] loss 0.7343 cls 0.9367 cons 0.01081 | 410 img/s
+CYCLE 47 val AUC teacher fracture3d=0.7214 | mean teacher 0.7214 student 0.7389 | best 0.7214 @ 47 | 4s
+	cycle 48/100 fracturemnist3d head=0 lr=5.78e-05 m=0.94529 w_cons=0.226 [17/17] loss 0.7144 cls 0.9208 cons 0.00959 | 387 img/s
+CYCLE 48 val AUC teacher fracture3d=0.7225 | mean teacher 0.7225 student 0.7169 | best 0.7225 @ 48 | 4s
+	cycle 49/100 fracturemnist3d head=0 lr=5.62e-05 m=0.94686 w_cons=0.234 [17/17] loss 0.7063 cls 0.9197 cons 0.00870 | 406 img/s
+CYCLE 49 val AUC teacher fracture3d=0.7234 | mean teacher 0.7234 student 0.7096 | best 0.7234 @ 49 | 4s
+	cycle 50/100 fracturemnist3d head=0 lr=5.46e-05 m=0.94843 w_cons=0.242 [17/17] loss 0.6827 cls 0.8979 cons 0.00927 | 397 img/s
+CYCLE 50 val AUC teacher fracture3d=0.7220 | mean teacher 0.7220 student 0.7065 | best 0.7234 @ 49 | 4s
+	cycle 51/100 fracturemnist3d head=0 lr=5.30e-05 m=0.95000 w_cons=0.250 [17/17] loss 0.6954 cls 0.9227 cons 0.01374 | 407 img/s
+CYCLE 51 val AUC teacher fracture3d=0.7217 | mean teacher 0.7217 student 0.6928 | best 0.7234 @ 49 | 4s
+	cycle 52/100 fracturemnist3d head=0 lr=5.13e-05 m=0.95157 w_cons=0.258 [17/17] loss 0.6771 cls 0.9091 cons 0.00939 | 398 img/s
+CYCLE 52 val AUC teacher fracture3d=0.7229 | mean teacher 0.7229 student 0.7121 | best 0.7234 @ 49 | 4s
+	cycle 53/100 fracturemnist3d head=0 lr=4.97e-05 m=0.95314 w_cons=0.266 [17/17] loss 0.6755 cls 0.9164 cons 0.00963 | 414 img/s
+CYCLE 53 val AUC teacher fracture3d=0.7240 | mean teacher 0.7240 student 0.7090 | best 0.7240 @ 53 | 4s
+	cycle 54/100 fracturemnist3d head=0 lr=4.80e-05 m=0.95471 w_cons=0.274 [17/17] loss 0.6634 cls 0.9095 cons 0.00970 | 416 img/s
+CYCLE 54 val AUC teacher fracture3d=0.7245 | mean teacher 0.7245 student 0.7114 | best 0.7245 @ 54 | 4s
+	cycle 55/100 fracturemnist3d head=0 lr=4.64e-05 m=0.95627 w_cons=0.281 [17/17] loss 0.6582 cls 0.9122 cons 0.00942 | 408 img/s
+CYCLE 55 val AUC teacher fracture3d=0.7248 | mean teacher 0.7248 student 0.7144 | best 0.7248 @ 55 | 4s
+	cycle 56/100 fracturemnist3d head=0 lr=4.48e-05 m=0.95782 w_cons=0.289 [17/17] loss 0.6510 cls 0.9115 cons 0.01031 | 398 img/s
+CYCLE 56 val AUC teacher fracture3d=0.7267 | mean teacher 0.7267 student 0.7292 | best 0.7267 @ 56 | 4s
+	cycle 57/100 fracturemnist3d head=0 lr=4.32e-05 m=0.95937 w_cons=0.297 [17/17] loss 0.6446 cls 0.9128 cons 0.00940 | 390 img/s
+CYCLE 57 val AUC teacher fracture3d=0.7278 | mean teacher 0.7278 student 0.7275 | best 0.7278 @ 57 | 4s
+	cycle 58/100 fracturemnist3d head=0 lr=4.15e-05 m=0.96091 w_cons=0.305 [17/17] loss 0.6268 cls 0.8976 cons 0.00864 | 373 img/s
+CYCLE 58 val AUC teacher fracture3d=0.7294 | mean teacher 0.7294 student 0.7150 | best 0.7294 @ 58 | 4s
+	cycle 59/100 fracturemnist3d head=0 lr=3.99e-05 m=0.96243 w_cons=0.312 [17/17] loss 0.6147 cls 0.8898 cons 0.00838 | 399 img/s
+CYCLE 59 val AUC teacher fracture3d=0.7294 | mean teacher 0.7294 student 0.7456 | best 0.7294 @ 59 | 4s
+	cycle 60/100 fracturemnist3d head=0 lr=3.83e-05 m=0.96395 w_cons=0.320 [17/17] loss 0.6114 cls 0.8940 cons 0.01019 | 391 img/s
+CYCLE 60 val AUC teacher fracture3d=0.7306 | mean teacher 0.7306 student 0.7479 | best 0.7306 @ 60 | 4s
+	cycle 61/100 fracturemnist3d head=0 lr=3.68e-05 m=0.96545 w_cons=0.327 [17/17] loss 0.6246 cls 0.9232 cons 0.01097 | 408 img/s
+CYCLE 61 val AUC teacher fracture3d=0.7311 | mean teacher 0.7311 student 0.7227 | best 0.7311 @ 61 | 4s
+	cycle 62/100 fracturemnist3d head=0 lr=3.52e-05 m=0.96694 w_cons=0.335 [17/17] loss 0.6102 cls 0.9123 cons 0.00949 | 407 img/s
+CYCLE 62 val AUC teacher fracture3d=0.7323 | mean teacher 0.7323 student 0.7267 | best 0.7323 @ 62 | 5s
+	cycle 63/100 fracturemnist3d head=0 lr=3.37e-05 m=0.96841 w_cons=0.342 [17/17] loss 0.5987 cls 0.9046 cons 0.01015 | 386 img/s
+CYCLE 63 val AUC teacher fracture3d=0.7320 | mean teacher 0.7320 student 0.7262 | best 0.7323 @ 62 | 4s
+	cycle 64/100 fracturemnist3d head=0 lr=3.21e-05 m=0.96986 w_cons=0.349 [17/17] loss 0.5819 cls 0.8896 cons 0.00866 | 401 img/s
+CYCLE 64 val AUC teacher fracture3d=0.7316 | mean teacher 0.7316 student 0.7192 | best 0.7323 @ 62 | 4s
+	cycle 65/100 fracturemnist3d head=0 lr=3.06e-05 m=0.97129 w_cons=0.356 [17/17] loss 0.5882 cls 0.9087 cons 0.00964 | 371 img/s
+CYCLE 65 val AUC teacher fracture3d=0.7315 | mean teacher 0.7315 student 0.7153 | best 0.7323 @ 62 | 4s
+	cycle 66/100 fracturemnist3d head=0 lr=2.91e-05 m=0.97270 w_cons=0.363 [17/17] loss 0.5629 cls 0.8794 cons 0.00868 | 399 img/s
+CYCLE 66 val AUC teacher fracture3d=0.7318 | mean teacher 0.7318 student 0.7134 | best 0.7323 @ 62 | 4s
+	cycle 67/100 fracturemnist3d head=0 lr=2.77e-05 m=0.97409 w_cons=0.370 [17/17] loss 0.5501 cls 0.8687 cons 0.00853 | 413 img/s
+CYCLE 67 val AUC teacher fracture3d=0.7313 | mean teacher 0.7313 student 0.7167 | best 0.7323 @ 62 | 3s
+	cycle 68/100 fracturemnist3d head=0 lr=2.62e-05 m=0.97545 w_cons=0.377 [17/17] loss 0.5461 cls 0.8712 cons 0.00956 | 415 img/s
+CYCLE 68 val AUC teacher fracture3d=0.7317 | mean teacher 0.7317 student 0.7221 | best 0.7323 @ 62 | 4s
+	cycle 69/100 fracturemnist3d head=0 lr=2.48e-05 m=0.97679 w_cons=0.384 [17/17] loss 0.5435 cls 0.8768 cons 0.00861 | 401 img/s
+CYCLE 69 val AUC teacher fracture3d=0.7317 | mean teacher 0.7317 student 0.7305 | best 0.7323 @ 62 | 4s
+	cycle 70/100 fracturemnist3d head=0 lr=2.34e-05 m=0.97810 w_cons=0.391 [17/17] loss 0.5384 cls 0.8778 cons 0.00869 | 407 img/s
+CYCLE 70 val AUC teacher fracture3d=0.7323 | mean teacher 0.7323 student 0.7317 | best 0.7323 @ 70 | 4s
+	cycle 71/100 fracturemnist3d head=0 lr=2.21e-05 m=0.97939 w_cons=0.397 [17/17] loss 0.5180 cls 0.8533 cons 0.00851 | 405 img/s
+CYCLE 71 val AUC teacher fracture3d=0.7325 | mean teacher 0.7325 student 0.7197 | best 0.7325 @ 71 | 4s
+	cycle 72/100 fracturemnist3d head=0 lr=2.07e-05 m=0.98065 w_cons=0.403 [17/17] loss 0.5245 cls 0.8718 cons 0.01055 | 414 img/s
+CYCLE 72 val AUC teacher fracture3d=0.7319 | mean teacher 0.7319 student 0.7187 | best 0.7325 @ 71 | 3s
+	cycle 73/100 fracturemnist3d head=0 lr=1.95e-05 m=0.98187 w_cons=0.409 [17/17] loss 0.5188 cls 0.8719 cons 0.00920 | 387 img/s
+CYCLE 73 val AUC teacher fracture3d=0.7318 | mean teacher 0.7318 student 0.7222 | best 0.7325 @ 71 | 4s
+	cycle 74/100 fracturemnist3d head=0 lr=1.82e-05 m=0.98307 w_cons=0.415 [17/17] loss 0.5136 cls 0.8725 cons 0.00842 | 391 img/s
+CYCLE 74 val AUC teacher fracture3d=0.7317 | mean teacher 0.7317 student 0.7212 | best 0.7325 @ 71 | 4s
+	cycle 75/100 fracturemnist3d head=0 lr=1.70e-05 m=0.98423 w_cons=0.421 [17/17] loss 0.4976 cls 0.8531 cons 0.00900 | 404 img/s
+CYCLE 75 val AUC teacher fracture3d=0.7314 | mean teacher 0.7314 student 0.7169 | best 0.7325 @ 71 | 4s
+	cycle 76/100 fracturemnist3d head=0 lr=1.58e-05 m=0.98536 w_cons=0.427 [17/17] loss 0.4917 cls 0.8503 cons 0.01017 | 404 img/s
+CYCLE 76 val AUC teacher fracture3d=0.7305 | mean teacher 0.7305 student 0.7132 | best 0.7325 @ 71 | 4s
+	cycle 77/100 fracturemnist3d head=0 lr=1.46e-05 m=0.98645 w_cons=0.432 [17/17] loss 0.4919 cls 0.8583 cons 0.01060 | 385 img/s
+CYCLE 77 val AUC teacher fracture3d=0.7304 | mean teacher 0.7304 student 0.7183 | best 0.7325 @ 71 | 4s
+	cycle 78/100 fracturemnist3d head=0 lr=1.35e-05 m=0.98751 w_cons=0.438 [17/17] loss 0.4916 cls 0.8665 cons 0.00979 | 389 img/s
+CYCLE 78 val AUC teacher fracture3d=0.7305 | mean teacher 0.7305 student 0.7010 | best 0.7325 @ 71 | 4s
+	cycle 79/100 fracturemnist3d head=0 lr=1.25e-05 m=0.98853 w_cons=0.443 [17/17] loss 0.4787 cls 0.8511 cons 0.00965 | 393 img/s
+CYCLE 79 val AUC teacher fracture3d=0.7315 | mean teacher 0.7315 student 0.7171 | best 0.7325 @ 71 | 4s
+	cycle 80/100 fracturemnist3d head=0 lr=1.14e-05 m=0.98951 w_cons=0.448 [17/17] loss 0.4683 cls 0.8398 cons 0.00968 | 403 img/s
+CYCLE 80 val AUC teacher fracture3d=0.7311 | mean teacher 0.7311 student 0.7069 | best 0.7325 @ 71 | 4s
+	cycle 81/100 fracturemnist3d head=0 lr=1.05e-05 m=0.99045 w_cons=0.452 [17/17] loss 0.4650 cls 0.8413 cons 0.00935 | 417 img/s
+CYCLE 81 val AUC teacher fracture3d=0.7315 | mean teacher 0.7315 student 0.6969 | best 0.7325 @ 71 | 4s
+	cycle 82/100 fracturemnist3d head=0 lr=9.51e-06 m=0.99135 w_cons=0.457 [17/17] loss 0.4598 cls 0.8379 cons 0.01021 | 406 img/s
+CYCLE 82 val AUC teacher fracture3d=0.7311 | mean teacher 0.7311 student 0.6938 | best 0.7325 @ 71 | 4s
+	cycle 83/100 fracturemnist3d head=0 lr=8.62e-06 m=0.99222 w_cons=0.461 [17/17] loss 0.4481 cls 0.8228 cons 0.01010 | 406 img/s
+CYCLE 83 val AUC teacher fracture3d=0.7323 | mean teacher 0.7323 student 0.7094 | best 0.7325 @ 71 | 4s
+	cycle 84/100 fracturemnist3d head=0 lr=7.77e-06 m=0.99304 w_cons=0.465 [17/17] loss 0.4612 cls 0.8539 cons 0.00973 | 403 img/s
+CYCLE 84 val AUC teacher fracture3d=0.7319 | mean teacher 0.7319 student 0.7077 | best 0.7325 @ 71 | 4s
+	cycle 85/100 fracturemnist3d head=0 lr=6.97e-06 m=0.99382 w_cons=0.469 [17/17] loss 0.4597 cls 0.8577 cons 0.00927 | 421 img/s
+CYCLE 85 val AUC teacher fracture3d=0.7316 | mean teacher 0.7316 student 0.7061 | best 0.7325 @ 71 | 4s
+	cycle 86/100 fracturemnist3d head=0 lr=6.21e-06 m=0.99455 w_cons=0.473 [17/17] loss 0.4395 cls 0.8252 cons 0.00935 | 394 img/s
+CYCLE 86 val AUC teacher fracture3d=0.7317 | mean teacher 0.7317 student 0.7068 | best 0.7325 @ 71 | 4s
+	cycle 87/100 fracturemnist3d head=0 lr=5.50e-06 m=0.99524 w_cons=0.476 [17/17] loss 0.4437 cls 0.8388 cons 0.00918 | 418 img/s
+CYCLE 87 val AUC teacher fracture3d=0.7321 | mean teacher 0.7321 student 0.7088 | best 0.7325 @ 71 | 3s
+	cycle 88/100 fracturemnist3d head=0 lr=4.85e-06 m=0.99589 w_cons=0.479 [17/17] loss 0.4403 cls 0.8369 cons 0.00979 | 397 img/s
+CYCLE 88 val AUC teacher fracture3d=0.7318 | mean teacher 0.7318 student 0.7071 | best 0.7325 @ 71 | 4s
+	cycle 89/100 fracturemnist3d head=0 lr=4.24e-06 m=0.99649 w_cons=0.482 [17/17] loss 0.4399 cls 0.8417 cons 0.00891 | 397 img/s
+CYCLE 89 val AUC teacher fracture3d=0.7318 | mean teacher 0.7318 student 0.7145 | best 0.7325 @ 71 | 4s
+	cycle 90/100 fracturemnist3d head=0 lr=3.68e-06 m=0.99704 w_cons=0.485 [17/17] loss 0.4298 cls 0.8262 cons 0.00912 | 370 img/s
+CYCLE 90 val AUC teacher fracture3d=0.7316 | mean teacher 0.7316 student 0.7131 | best 0.7325 @ 71 | 4s
+	cycle 91/100 fracturemnist3d head=0 lr=3.18e-06 m=0.99755 w_cons=0.488 [17/17] loss 0.4209 cls 0.8130 cons 0.00905 | 419 img/s
+CYCLE 91 val AUC teacher fracture3d=0.7320 | mean teacher 0.7320 student 0.7103 | best 0.7325 @ 71 | 3s
+	cycle 92/100 fracturemnist3d head=0 lr=2.72e-06 m=0.99801 w_cons=0.490 [17/17] loss 0.4238 cls 0.8216 cons 0.00993 | 413 img/s
+CYCLE 92 val AUC teacher fracture3d=0.7314 | mean teacher 0.7314 student 0.7088 | best 0.7325 @ 71 | 4s
+	cycle 93/100 fracturemnist3d head=0 lr=2.32e-06 m=0.99843 w_cons=0.492 [17/17] loss 0.4264 cls 0.8298 cons 0.01020 | 400 img/s
+CYCLE 93 val AUC teacher fracture3d=0.7318 | mean teacher 0.7318 student 0.7003 | best 0.7325 @ 71 | 4s
+	cycle 94/100 fracturemnist3d head=0 lr=1.97e-06 m=0.99880 w_cons=0.494 [17/17] loss 0.4312 cls 0.8418 cons 0.01071 | 408 img/s
+CYCLE 94 val AUC teacher fracture3d=0.7317 | mean teacher 0.7317 student 0.7076 | best 0.7325 @ 71 | 3s
+	cycle 95/100 fracturemnist3d head=0 lr=1.68e-06 m=0.99911 w_cons=0.496 [17/17] loss 0.4309 cls 0.8450 cons 0.00938 | 406 img/s
+CYCLE 95 val AUC teacher fracture3d=0.7317 | mean teacher 0.7317 student 0.7094 | best 0.7325 @ 71 | 4s
+	cycle 96/100 fracturemnist3d head=0 lr=1.43e-06 m=0.99938 w_cons=0.497 [17/17] loss 0.4232 cls 0.8314 cons 0.00985 | 391 img/s
+CYCLE 96 val AUC teacher fracture3d=0.7319 | mean teacher 0.7319 student 0.7108 | best 0.7325 @ 71 | 4s
+	cycle 97/100 fracturemnist3d head=0 lr=1.24e-06 m=0.99961 w_cons=0.498 [17/17] loss 0.4175 cls 0.8224 cons 0.00941 | 408 img/s
+CYCLE 97 val AUC teacher fracture3d=0.7320 | mean teacher 0.7320 student 0.7094 | best 0.7325 @ 71 | 4s
+	cycle 98/100 fracturemnist3d head=0 lr=1.11e-06 m=0.99978 w_cons=0.499 [17/17] loss 0.4172 cls 0.8231 cons 0.00939 | 393 img/s
+CYCLE 98 val AUC teacher fracture3d=0.7313 | mean teacher 0.7313 student 0.7089 | best 0.7325 @ 71 | 4s
+	cycle 99/100 fracturemnist3d head=0 lr=1.03e-06 m=0.99990 w_cons=0.500 [17/17] loss 0.4209 cls 0.8318 cons 0.00919 | 399 img/s
+CYCLE 99 val AUC teacher fracture3d=0.7315 | mean teacher 0.7315 student 0.7092 | best 0.7325 @ 71 | 4s
+	cycle 100/100 fracturemnist3d head=0 lr=1.00e-06 m=0.99998 w_cons=0.500 [17/17] loss 0.4132 cls 0.8170 cons 0.00923 | 405 img/s
+CYCLE 100 val AUC teacher fracture3d=0.7314 | mean teacher 0.7314 student 0.7102 | best 0.7325 @ 71 | 4s
+
+TEST (%)  AUC / ACC, delta vs single-dataset ViT-B/16 (10-seed mean)
+dataset                         teacher_best(c71)               teacher_last(c100)               student_last(c100)          single
+fracturemnist3d    67.85 ( +1.75)   51.25 ( +4.37)   67.73 ( +1.63)   52.08 ( +5.20)   67.11 ( +1.01)   50.42 ( +3.54)   66.10   46.88
+CYCLIC DONE in 487s this job; results in /scratch/nugra/medmnistplus_runs/cyclic/ablation3d_fracturemnist3d_seed115149041

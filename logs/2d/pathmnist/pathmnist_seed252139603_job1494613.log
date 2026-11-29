@@ -1,0 +1,179 @@
+RUN dataset=pathmnist seed=252139603 dim=2d node=sg037 gpu=NVIDIA A100-SXM4-80GB
+weights tag: augreg2_in21k_ft_in1k
+	Run Details:
+		Dataset: pathmnist
+		Image size: 224
+		Training procedure: endToEnd
+		Architecture: vit_base_patch16_224
+		Seed: 252139603
+	Seed:
+	Start training ...
+	Create the model ...
+	Initialize the model for the given training procedure ...
+	Create the optimizer and the learning rate scheduler ...
+	Define the loss function ...
+	Initialize helper variables ...
+	Run the training for 100 epochs ...
+		Epoch 0 of 100:
+			 Train:
+			 Evaluate:
+			Train Loss: 0.09715855977012806
+			Val Loss: 0.040028858184814456
+			ACC: 0.9888044782087165
+			AUC: 0.9998134056287343
+			Current best Val Loss: 0.040028858184814456
+			Current best Epoch: 0
+			Elapsed time for epoch: 00:10:16.86
+		Epoch 1 of 100:
+			 Train:
+			 Evaluate:
+			Train Loss: 0.04347072626557483
+			Val Loss: 0.09570133826928214
+			ACC: 0.9705117952818872
+			AUC: 0.9993495538999174
+			Current best Val Loss: 0.040028858184814456
+			Current best Epoch: 0
+			Elapsed time for epoch: 00:10:01.93
+		Epoch 2 of 100:
+			 Train:
+			 Evaluate:
+			Train Loss: 0.031887117343956065
+			Val Loss: 0.07262028134427964
+			ACC: 0.9792083166733306
+			AUC: 0.9995119630476061
+			Current best Val Loss: 0.040028858184814456
+			Current best Epoch: 0
+			Elapsed time for epoch: 00:10:03.07
+		Epoch 3 of 100:
+			 Train:
+			 Evaluate:
+			Train Loss: 0.02727493642307041
+			Val Loss: 0.03762299793161219
+			ACC: 0.9901039584166333
+			AUC: 0.9998470233279831
+			Current best Val Loss: 0.03762299793161219
+			Current best Epoch: 3
+			Elapsed time for epoch: 00:10:07.22
+		Epoch 4 of 100:
+			 Train:
+			 Evaluate:
+			Train Loss: 0.024740432103254845
+			Val Loss: 0.029322601374587975
+			ACC: 0.9895041983206717
+			AUC: 0.99992795208771
+			Current best Val Loss: 0.029322601374587975
+			Current best Epoch: 4
+			Elapsed time for epoch: 00:10:02.15
+		Epoch 5 of 100:
+			 Train:
+			 Evaluate:
+			Train Loss: 0.022016359291447067
+			Val Loss: 0.0401009896537289
+			ACC: 0.987405037984806
+			AUC: 0.9998878142972694
+			Current best Val Loss: 0.029322601374587975
+			Current best Epoch: 4
+			Elapsed time for epoch: 00:10:03.41
+		Epoch 6 of 100:
+			 Train:
+			 Evaluate:
+			Train Loss: 0.020362723468112277
+			Val Loss: 0.028960259235464036
+			ACC: 0.990703718512595
+			AUC: 0.9998900970526337
+			Current best Val Loss: 0.028960259235464036
+			Current best Epoch: 6
+			Elapsed time for epoch: 00:10:03.91
+		Epoch 7 of 100:
+			 Train:
+			 Evaluate:
+			Train Loss: 0.016515495789312263
+			Val Loss: 0.10171725358814002
+			ACC: 0.9753098760495802
+			AUC: 0.9996539304900338
+			Current best Val Loss: 0.028960259235464036
+			Current best Epoch: 6
+			Elapsed time for epoch: 00:10:16.13
+		Epoch 8 of 100:
+			 Train:
+			 Evaluate:
+			Train Loss: 0.015070598333006549
+			Val Loss: 0.03532160186077817
+			ACC: 0.9901039584166333
+			AUC: 0.9998948024657722
+			Current best Val Loss: 0.028960259235464036
+			Current best Epoch: 6
+			Elapsed time for epoch: 00:10:05.20
+		Epoch 9 of 100:
+			 Train:
+			 Evaluate:
+			Train Loss: 0.015520973110445388
+			Val Loss: 0.02365547420849907
+			ACC: 0.9933026789284286
+			AUC: 0.9999385894594912
+			Current best Val Loss: 0.02365547420849907
+			Current best Epoch: 9
+			Elapsed time for epoch: 00:10:03.65
+		Epoch 10 of 100:
+			 Train:
+			 Evaluate:
+			Train Loss: 0.012364249972059524
+			Val Loss: 0.03768076406850014
+			ACC: 0.9897041183526589
+			AUC: 0.9998852888775969
+			Current best Val Loss: 0.02365547420849907
+			Current best Epoch: 9
+			Elapsed time for epoch: 00:10:02.99
+		Epoch 11 of 100:
+			 Train:
+			 Evaluate:
+			Train Loss: 0.01228358592216963
+			Val Loss: 0.057066566977300684
+			ACC: 0.98390643742503
+			AUC: 0.9996752567273673
+			Current best Val Loss: 0.02365547420849907
+			Current best Epoch: 9
+			Elapsed time for epoch: 00:10:12.89
+		Epoch 12 of 100:
+			 Train:
+			 Evaluate:
+			Train Loss: 0.013529091494015504
+			Val Loss: 0.048206482036039236
+			ACC: 0.9850059976009596
+			AUC: 0.999839288731526
+			Current best Val Loss: 0.02365547420849907
+			Current best Epoch: 9
+			Elapsed time for epoch: 00:10:02.92
+		Epoch 13 of 100:
+			 Train:
+			 Evaluate:
+			Train Loss: 0.011277737125267886
+			Val Loss: 0.029757804160180968
+			ACC: 0.9914034386245502
+			AUC: 0.9998286297257543
+			Current best Val Loss: 0.02365547420849907
+			Current best Epoch: 9
+			Elapsed time for epoch: 00:10:03.64
+		Epoch 14 of 100:
+			 Train:
+			 Evaluate:
+			Train Loss: 0.009412723022838094
+			Val Loss: 0.037864767480641603
+			ACC: 0.9901039584166333
+			AUC: 0.9999204622387509
+			Current best Val Loss: 0.02365547420849907
+			Current best Epoch: 9
+	Early stopping!
+	Save the trained model ...
+	Finished training.
+	Elapsed time for training: 02:31:39.87
+	Load the trained model ...
+/scratch/nugra/rethinking-model-prototyping-MedMNISTPlus/evaluate.py:64: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  checkpoint = torch.load(checkpoint_file, map_location='cpu')
+	Run the evaluation ...
+			ACC: 0.9544568245125348
+			AUC: 0.9968910539922781
+	Finished evaluation.
+	Elapsed time for evaluation: 00:00:20.07
+	Finished current run.
+	Elapsed time: 02:33:37.01

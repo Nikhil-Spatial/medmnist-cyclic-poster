@@ -1,0 +1,109 @@
+RUN dataset=chestmnist seed=42 dim=2d node=sg018 gpu=NVIDIA A100-SXM4-80GB
+weights tag: augreg2_in21k_ft_in1k
+	Run Details:
+		Dataset: chestmnist
+		Image size: 224
+		Training procedure: endToEnd
+		Architecture: vit_base_patch16_224
+		Seed: 42
+	Seed:
+	Start training ...
+	Create the model ...
+	Initialize the model for the given training procedure ...
+	Create the optimizer and the learning rate scheduler ...
+	Define the loss function ...
+	Initialize helper variables ...
+	Run the training for 100 epochs ...
+		Epoch 0 of 100:
+			 Train:
+			 Evaluate:
+			Train Loss: 0.16896906253421023
+			Val Loss: 0.15980616482821378
+			ACC: 0.9478754154304561
+			AUC: 0.7823743826388929
+			Current best Val Loss: 0.15980616482821378
+			Current best Epoch: 0
+			Elapsed time for epoch: 00:08:58.54
+		Epoch 1 of 100:
+			 Train:
+			 Evaluate:
+			Train Loss: 0.15545861246314782
+			Val Loss: 0.15813050690022382
+			ACC: 0.9479454496835726
+			AUC: 0.7979436199133753
+			Current best Val Loss: 0.15813050690022382
+			Current best Epoch: 1
+			Elapsed time for epoch: 00:08:55.40
+		Epoch 2 of 100:
+			 Train:
+			 Evaluate:
+			Train Loss: 0.14922291461223494
+			Val Loss: 0.15405467931519856
+			ACC: 0.9498109075165855
+			AUC: 0.80295631351649
+			Current best Val Loss: 0.15405467931519856
+			Current best Epoch: 2
+			Elapsed time for epoch: 00:08:53.68
+		Epoch 3 of 100:
+			 Train:
+			 Evaluate:
+			Train Loss: 0.1429680573352489
+			Val Loss: 0.15660418231378903
+			ACC: 0.948569391211338
+			AUC: 0.8018814392978231
+			Current best Val Loss: 0.15405467931519856
+			Current best Epoch: 2
+			Elapsed time for epoch: 00:08:54.21
+		Epoch 4 of 100:
+			 Train:
+			 Evaluate:
+			Train Loss: 0.1348960389122792
+			Val Loss: 0.1591578203846108
+			ACC: 0.9465511313715255
+			AUC: 0.8053603606533779
+			Current best Val Loss: 0.15405467931519856
+			Current best Epoch: 2
+			Elapsed time for epoch: 00:08:57.79
+		Epoch 5 of 100:
+			 Train:
+			 Evaluate:
+			Train Loss: 0.12373567624556503
+			Val Loss: 0.16438504511659796
+			ACC: 0.946786701132008
+			AUC: 0.7899711592046094
+			Current best Val Loss: 0.15405467931519856
+			Current best Epoch: 2
+			Elapsed time for epoch: 00:08:57.68
+		Epoch 6 of 100:
+			 Train:
+			 Evaluate:
+			Train Loss: 0.10810598431681848
+			Val Loss: 0.17462469535795125
+			ACC: 0.9466529993760585
+			AUC: 0.781042514723619
+			Current best Val Loss: 0.15405467931519856
+			Current best Epoch: 2
+			Elapsed time for epoch: 00:08:56.18
+		Epoch 7 of 100:
+			 Train:
+			 Evaluate:
+			Train Loss: 0.08797580743938709
+			Val Loss: 0.19756244461644779
+			ACC: 0.9418079024104518
+			AUC: 0.7642051556850838
+			Current best Val Loss: 0.15405467931519856
+			Current best Epoch: 2
+	Early stopping!
+	Save the trained model ...
+	Finished training.
+	Elapsed time for training: 01:11:29.61
+	Load the trained model ...
+/scratch/nugra/rethinking-model-prototyping-MedMNISTPlus/evaluate.py:64: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  checkpoint = torch.load(checkpoint_file, map_location='cpu')
+	Run the evaluation ...
+			ACC: 0.9481949423999083
+			AUC: 0.7975936002377406
+	Finished evaluation.
+	Elapsed time for evaluation: 00:00:49.40
+	Finished current run.
+	Elapsed time: 01:12:52.33

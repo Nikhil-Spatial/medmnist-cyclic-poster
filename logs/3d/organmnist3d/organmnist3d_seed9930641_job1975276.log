@@ -1,0 +1,28 @@
+RUN dataset=organmnist3d seed=9930641 dim=3d node=sg017 gpu=NVIDIA A100-SXM4-80GB
+weights tag: augreg2_in21k_ft_in1k
+	Run Details: dataset=organmnist3d size=28 patch=4 seed=9930641 task=multi-class classes=11
+		Epoch 0: train loss 2.5610 | val loss 2.0689 ACC 0.1863 AUC 0.8204 | best epoch 0 | 19.0s
+		Epoch 1: train loss 1.9382 | val loss 1.5917 ACC 0.3851 AUC 0.9212 | best epoch 1 | 12.7s
+		Epoch 2: train loss 1.5231 | val loss 1.1600 ACC 0.4658 AUC 0.9507 | best epoch 2 | 12.7s
+		Epoch 3: train loss 1.1803 | val loss 0.9032 ACC 0.6273 AUC 0.9624 | best epoch 3 | 12.6s
+		Epoch 4: train loss 1.0756 | val loss 1.0565 ACC 0.5466 AUC 0.9612 | best epoch 3 | 12.6s
+		Epoch 5: train loss 0.7070 | val loss 0.7468 ACC 0.7329 AUC 0.9811 | best epoch 5 | 12.6s
+		Epoch 6: train loss 0.5637 | val loss 0.6937 ACC 0.7205 AUC 0.9863 | best epoch 6 | 12.8s
+		Epoch 7: train loss 0.5347 | val loss 0.6577 ACC 0.7764 AUC 0.9865 | best epoch 7 | 12.9s
+		Epoch 8: train loss 0.4740 | val loss 0.6709 ACC 0.6957 AUC 0.9858 | best epoch 7 | 12.8s
+		Epoch 9: train loss 0.4220 | val loss 0.9029 ACC 0.7081 AUC 0.9849 | best epoch 7 | 12.7s
+		Epoch 10: train loss 0.3906 | val loss 0.5236 ACC 0.8385 AUC 0.9912 | best epoch 10 | 12.6s
+		Epoch 11: train loss 0.3058 | val loss 0.6611 ACC 0.7702 AUC 0.9909 | best epoch 10 | 12.7s
+		Epoch 12: train loss 0.2599 | val loss 0.6600 ACC 0.7764 AUC 0.9859 | best epoch 10 | 12.7s
+		Epoch 13: train loss 0.2240 | val loss 0.3715 ACC 0.8758 AUC 0.9939 | best epoch 13 | 12.6s
+		Epoch 14: train loss 0.1822 | val loss 0.4461 ACC 0.8820 AUC 0.9939 | best epoch 13 | 12.6s
+		Epoch 15: train loss 0.1136 | val loss 0.7714 ACC 0.8385 AUC 0.9906 | best epoch 13 | 12.6s
+		Epoch 16: train loss 0.1679 | val loss 0.7477 ACC 0.8012 AUC 0.9893 | best epoch 13 | 12.6s
+		Epoch 17: train loss 0.1066 | val loss 0.4662 ACC 0.8882 AUC 0.9944 | best epoch 13 | 12.6s
+		Epoch 18: train loss 0.0619 | val loss 0.5803 ACC 0.8509 AUC 0.9946 | best epoch 13 | 12.6s
+	Early stopping!
+	Run the evaluation ...
+			ACC: 0.8327868852459016
+			AUC: 0.984917734915287
+	Finished current run.
+	Elapsed time: 255.4s

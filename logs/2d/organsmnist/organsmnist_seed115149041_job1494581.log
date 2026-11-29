@@ -1,0 +1,89 @@
+RUN dataset=organsmnist seed=115149041 dim=2d node=sg017 gpu=NVIDIA A100-SXM4-80GB
+weights tag: augreg2_in21k_ft_in1k
+	Run Details:
+		Dataset: organsmnist
+		Image size: 224
+		Training procedure: endToEnd
+		Architecture: vit_base_patch16_224
+		Seed: 115149041
+	Seed:
+	Start training ...
+	Create the model ...
+	Initialize the model for the given training procedure ...
+	Create the optimizer and the learning rate scheduler ...
+	Define the loss function ...
+	Initialize helper variables ...
+	Run the training for 100 epochs ...
+		Epoch 0 of 100:
+			 Train:
+			 Evaluate:
+			Train Loss: 0.4525534165425038
+			Val Loss: 0.15264649614691733
+			ACC: 0.9278140293637847
+			AUC: 0.995739163543353
+			Current best Val Loss: 0.15264649614691733
+			Current best Epoch: 0
+			Elapsed time for epoch: 00:01:37.32
+		Epoch 1 of 100:
+			 Train:
+			 Evaluate:
+			Train Loss: 0.1755781666879807
+			Val Loss: 0.16778039559721947
+			ACC: 0.9347471451876019
+			AUC: 0.9958085796321197
+			Current best Val Loss: 0.15264649614691733
+			Current best Epoch: 0
+			Elapsed time for epoch: 00:01:37.54
+		Epoch 2 of 100:
+			 Train:
+			 Evaluate:
+			Train Loss: 0.12662487968358152
+			Val Loss: 0.18861435428261758
+			ACC: 0.933115823817292
+			AUC: 0.9953139748965142
+			Current best Val Loss: 0.15264649614691733
+			Current best Epoch: 0
+			Elapsed time for epoch: 00:01:37.61
+		Epoch 3 of 100:
+			 Train:
+			 Evaluate:
+			Train Loss: 0.11455405434303054
+			Val Loss: 0.23627568781375885
+			ACC: 0.916394779771615
+			AUC: 0.9951192083541837
+			Current best Val Loss: 0.15264649614691733
+			Current best Epoch: 0
+			Elapsed time for epoch: 00:01:37.16
+		Epoch 4 of 100:
+			 Train:
+			 Evaluate:
+			Train Loss: 0.09504543906590397
+			Val Loss: 0.17766293212771417
+			ACC: 0.9306688417618271
+			AUC: 0.9954273349945791
+			Current best Val Loss: 0.15264649614691733
+			Current best Epoch: 0
+			Elapsed time for epoch: 00:01:37.10
+		Epoch 5 of 100:
+			 Train:
+			 Evaluate:
+			Train Loss: 0.07716252081044907
+			Val Loss: 0.22910614609718322
+			ACC: 0.9265905383360522
+			AUC: 0.9945525515958527
+			Current best Val Loss: 0.15264649614691733
+			Current best Epoch: 0
+	Early stopping!
+	Save the trained model ...
+	Finished training.
+	Elapsed time for training: 00:09:46.70
+	Load the trained model ...
+/scratch/nugra/rethinking-model-prototyping-MedMNISTPlus/evaluate.py:64: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  checkpoint = torch.load(checkpoint_file, map_location='cpu')
+	Run the evaluation ...
+			ACC: 0.8417355840036252
+			AUC: 0.9858389387633598
+	Finished evaluation.
+	Elapsed time for evaluation: 00:00:20.85
+	Finished current run.
+	Elapsed time: 00:10:15.26

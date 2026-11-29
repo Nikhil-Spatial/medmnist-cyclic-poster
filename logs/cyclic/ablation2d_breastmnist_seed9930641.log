@@ -1,0 +1,210 @@
+JOB 2461853 node=sg237 gpu=NVIDIA A100-SXM4-80GB start=Thu Nov 26 13:53:22 MST 2026
+CYCLIC RUN exp=ablation2d_breastmnist seed=9930641 cycles=100 datasets=breastmnist
+	output=/scratch/nugra/medmnistplus_runs/cyclic/ablation2d_breastmnist_seed9930641
+	args={'data_path': '/scratch/nugra/medmnistplus_data', 'output_path': '/scratch/nugra/medmnistplus_runs/cyclic', 'dim': '2d', 'exp': 'ablation2d_breastmnist', 'datasets': ['breastmnist'], 'seed': 9930641, 'size': 224, 'size3d': 28, 'patch3d': 4, 'cycles': 100, 'warmup_cycles': 5, 'lr': 0.0001, 'warmup_lr': 1e-06, 'min_lr': 1e-06, 'weight_decay': 0.01, 'momentum_teacher': 0.9, 'projector_features': 1376, 'clip_grad': None, 'batch_size': 64, 'batch_size_eval': 256, 'workers': 8, 'device': 'cuda', 'amp': True, 'limit': 0, 'print_freq': 200, 'stop_after': 0, 'no_pretrained': False, 'smoke': False}
+	breastmnist     binary-class               classes  2 train/val/test 546/78/156
+	cycle 1/100 breastmnist head=0 lr=1.00e-06 m=0.90000 w_cons=0.000 [9/9] loss 0.6313 cls 0.6313 cons 0.26502 | 46 img/s
+CYCLE 1 val AUC teacher breast=0.3233 | mean teacher 0.3233 student 0.4327 | best 0.3233 @ 1 | 14s
+	cycle 2/100 breastmnist head=0 lr=2.58e-05 m=0.90002 w_cons=0.000 [9/9] loss 0.5291 cls 0.5291 cons 0.69662 | 507 img/s
+CYCLE 2 val AUC teacher breast=0.6800 | mean teacher 0.6800 student 0.9156 | best 0.6800 @ 2 | 3s
+	cycle 3/100 breastmnist head=0 lr=5.05e-05 m=0.90010 w_cons=0.000 [9/9] loss 0.4308 cls 0.4307 cons 0.75741 | 511 img/s
+CYCLE 3 val AUC teacher breast=0.8726 | mean teacher 0.8726 student 0.9783 | best 0.8726 @ 3 | 2s
+	cycle 4/100 breastmnist head=0 lr=7.52e-05 m=0.90022 w_cons=0.001 [9/9] loss 0.3144 cls 0.3142 cons 0.50608 | 524 img/s
+CYCLE 4 val AUC teacher breast=0.9173 | mean teacher 0.9173 student 0.9933 | best 0.9173 @ 4 | 2s
+	cycle 5/100 breastmnist head=0 lr=1.00e-04 m=0.90039 w_cons=0.002 [9/9] loss 0.2247 cls 0.2243 cons 0.42776 | 510 img/s
+CYCLE 5 val AUC teacher breast=0.9470 | mean teacher 0.9470 student 0.9958 | best 0.9470 @ 5 | 2s
+	cycle 6/100 breastmnist head=0 lr=1.00e-04 m=0.90062 w_cons=0.003 [9/9] loss 0.1936 cls 0.1928 cons 0.46497 | 525 img/s
+CYCLE 6 val AUC teacher breast=0.9691 | mean teacher 0.9691 student 0.9716 | best 0.9691 @ 6 | 2s
+	cycle 7/100 breastmnist head=0 lr=9.99e-05 m=0.90089 w_cons=0.004 [9/9] loss 0.1561 cls 0.1549 cons 0.42786 | 461 img/s
+CYCLE 7 val AUC teacher breast=0.9766 | mean teacher 0.9766 student 0.9532 | best 0.9766 @ 7 | 2s
+	cycle 8/100 breastmnist head=0 lr=9.98e-05 m=0.90120 w_cons=0.006 [9/9] loss 0.1486 cls 0.1475 cons 0.31438 | 523 img/s
+CYCLE 8 val AUC teacher breast=0.9799 | mean teacher 0.9799 student 0.9666 | best 0.9799 @ 8 | 2s
+	cycle 9/100 breastmnist head=0 lr=9.96e-05 m=0.90157 w_cons=0.008 [9/9] loss 0.1988 cls 0.1981 cons 0.28481 | 439 img/s
+CYCLE 9 val AUC teacher breast=0.9825 | mean teacher 0.9825 student 0.9449 | best 0.9825 @ 9 | 3s
+	cycle 10/100 breastmnist head=0 lr=9.93e-05 m=0.90199 w_cons=0.010 [9/9] loss 0.0981 cls 0.0966 cons 0.25332 | 500 img/s
+CYCLE 10 val AUC teacher breast=0.9833 | mean teacher 0.9833 student 0.9716 | best 0.9833 @ 10 | 3s
+	cycle 11/100 breastmnist head=0 lr=9.90e-05 m=0.90245 w_cons=0.012 [9/9] loss 0.0864 cls 0.0837 cons 0.30330 | 503 img/s
+CYCLE 11 val AUC teacher breast=0.9833 | mean teacher 0.9833 student 0.9766 | best 0.9833 @ 10 | 2s
+	cycle 12/100 breastmnist head=0 lr=9.87e-05 m=0.90296 w_cons=0.015 [9/9] loss 0.0968 cls 0.0941 cons 0.27492 | 392 img/s
+CYCLE 12 val AUC teacher breast=0.9808 | mean teacher 0.9808 student 0.9570 | best 0.9833 @ 10 | 2s
+	cycle 13/100 breastmnist head=0 lr=9.83e-05 m=0.90351 w_cons=0.018 [9/9] loss 0.0774 cls 0.0741 cons 0.26350 | 536 img/s
+CYCLE 13 val AUC teacher breast=0.9808 | mean teacher 0.9808 student 0.9774 | best 0.9833 @ 10 | 2s
+	cycle 14/100 breastmnist head=0 lr=9.78e-05 m=0.90411 w_cons=0.021 [9/9] loss 0.0575 cls 0.0538 cons 0.23193 | 531 img/s
+CYCLE 14 val AUC teacher breast=0.9820 | mean teacher 0.9820 student 0.9708 | best 0.9833 @ 10 | 2s
+	cycle 15/100 breastmnist head=0 lr=9.73e-05 m=0.90476 w_cons=0.024 [9/9] loss 0.1251 cls 0.1223 cons 0.24038 | 541 img/s
+CYCLE 15 val AUC teacher breast=0.9858 | mean teacher 0.9858 student 0.9866 | best 0.9858 @ 15 | 2s
+	cycle 16/100 breastmnist head=0 lr=9.68e-05 m=0.90545 w_cons=0.027 [9/9] loss 0.0718 cls 0.0690 cons 0.17259 | 494 img/s
+CYCLE 16 val AUC teacher breast=0.9866 | mean teacher 0.9866 student 0.9632 | best 0.9866 @ 16 | 2s
+	cycle 17/100 breastmnist head=0 lr=9.62e-05 m=0.90618 w_cons=0.031 [9/9] loss 0.0551 cls 0.0516 cons 0.16582 | 516 img/s
+CYCLE 17 val AUC teacher breast=0.9833 | mean teacher 0.9833 student 0.9549 | best 0.9866 @ 16 | 2s
+	cycle 18/100 breastmnist head=0 lr=9.55e-05 m=0.90696 w_cons=0.035 [9/9] loss 0.0670 cls 0.0635 cons 0.16374 | 519 img/s
+CYCLE 18 val AUC teacher breast=0.9833 | mean teacher 0.9833 student 0.9624 | best 0.9866 @ 16 | 2s
+	cycle 19/100 breastmnist head=0 lr=9.48e-05 m=0.90778 w_cons=0.039 [9/9] loss 0.0979 cls 0.0952 cons 0.16592 | 541 img/s
+CYCLE 19 val AUC teacher breast=0.9833 | mean teacher 0.9833 student 0.9666 | best 0.9866 @ 16 | 2s
+	cycle 20/100 breastmnist head=0 lr=9.40e-05 m=0.90865 w_cons=0.043 [9/9] loss 0.1317 cls 0.1307 cons 0.15455 | 523 img/s
+CYCLE 20 val AUC teacher breast=0.9833 | mean teacher 0.9833 student 0.9875 | best 0.9866 @ 16 | 2s
+	cycle 21/100 breastmnist head=0 lr=9.32e-05 m=0.90955 w_cons=0.048 [9/9] loss 0.0711 cls 0.0686 cons 0.12156 | 493 img/s
+CYCLE 21 val AUC teacher breast=0.9841 | mean teacher 0.9841 student 0.9850 | best 0.9866 @ 16 | 2s
+	cycle 22/100 breastmnist head=0 lr=9.24e-05 m=0.91049 w_cons=0.052 [9/9] loss 0.0275 cls 0.0224 cons 0.11956 | 500 img/s
+CYCLE 22 val AUC teacher breast=0.9858 | mean teacher 0.9858 student 0.9925 | best 0.9866 @ 16 | 2s
+	cycle 23/100 breastmnist head=0 lr=9.15e-05 m=0.91147 w_cons=0.057 [9/9] loss 0.0301 cls 0.0248 cons 0.11780 | 537 img/s
+CYCLE 23 val AUC teacher breast=0.9883 | mean teacher 0.9883 student 0.9783 | best 0.9883 @ 23 | 2s
+	cycle 24/100 breastmnist head=0 lr=9.05e-05 m=0.91249 w_cons=0.062 [9/9] loss 0.0299 cls 0.0248 cons 0.10696 | 505 img/s
+CYCLE 24 val AUC teacher breast=0.9883 | mean teacher 0.9883 student 0.9649 | best 0.9883 @ 23 | 2s
+	cycle 25/100 breastmnist head=0 lr=8.96e-05 m=0.91355 w_cons=0.068 [9/9] loss 0.0519 cls 0.0485 cons 0.09917 | 517 img/s
+CYCLE 25 val AUC teacher breast=0.9883 | mean teacher 0.9883 student 0.9866 | best 0.9883 @ 23 | 2s
+	cycle 26/100 breastmnist head=0 lr=8.85e-05 m=0.91464 w_cons=0.073 [9/9] loss 0.0287 cls 0.0237 cons 0.09127 | 516 img/s
+CYCLE 26 val AUC teacher breast=0.9891 | mean teacher 0.9891 student 0.9866 | best 0.9891 @ 26 | 2s
+	cycle 27/100 breastmnist head=0 lr=8.75e-05 m=0.91577 w_cons=0.079 [9/9] loss 0.0495 cls 0.0448 cons 0.10461 | 519 img/s
+CYCLE 27 val AUC teacher breast=0.9891 | mean teacher 0.9891 student 0.9891 | best 0.9891 @ 26 | 2s
+	cycle 28/100 breastmnist head=0 lr=8.64e-05 m=0.91693 w_cons=0.085 [9/9] loss 0.0384 cls 0.0325 cons 0.10150 | 515 img/s
+CYCLE 28 val AUC teacher breast=0.9908 | mean teacher 0.9908 student 0.9841 | best 0.9908 @ 28 | 2s
+	cycle 29/100 breastmnist head=0 lr=8.52e-05 m=0.91813 w_cons=0.091 [9/9] loss 0.0439 cls 0.0393 cons 0.08959 | 533 img/s
+CYCLE 29 val AUC teacher breast=0.9916 | mean teacher 0.9916 student 0.9866 | best 0.9916 @ 29 | 2s
+	cycle 30/100 breastmnist head=0 lr=8.40e-05 m=0.91935 w_cons=0.097 [9/9] loss 0.0216 cls 0.0161 cons 0.07261 | 514 img/s
+CYCLE 30 val AUC teacher breast=0.9916 | mean teacher 0.9916 student 0.9850 | best 0.9916 @ 29 | 2s
+	cycle 31/100 breastmnist head=0 lr=8.28e-05 m=0.92061 w_cons=0.103 [9/9] loss 0.0240 cls 0.0190 cons 0.06752 | 515 img/s
+CYCLE 31 val AUC teacher breast=0.9916 | mean teacher 0.9916 student 0.9858 | best 0.9916 @ 29 | 2s
+	cycle 32/100 breastmnist head=0 lr=8.15e-05 m=0.92190 w_cons=0.109 [9/9] loss 0.0142 cls 0.0081 cons 0.06332 | 451 img/s
+CYCLE 32 val AUC teacher breast=0.9900 | mean teacher 0.9900 student 0.9816 | best 0.9916 @ 29 | 2s
+	cycle 33/100 breastmnist head=0 lr=8.03e-05 m=0.92321 w_cons=0.116 [9/9] loss 0.0393 cls 0.0362 cons 0.06270 | 488 img/s
+CYCLE 33 val AUC teacher breast=0.9891 | mean teacher 0.9891 student 0.9666 | best 0.9916 @ 29 | 2s
+	cycle 34/100 breastmnist head=0 lr=7.89e-05 m=0.92455 w_cons=0.123 [9/9] loss 0.0273 cls 0.0223 cons 0.06264 | 529 img/s
+CYCLE 34 val AUC teacher breast=0.9883 | mean teacher 0.9883 student 0.9795 | best 0.9916 @ 29 | 2s
+	cycle 35/100 breastmnist head=0 lr=7.76e-05 m=0.92591 w_cons=0.130 [9/9] loss 0.0309 cls 0.0259 cons 0.06430 | 516 img/s
+CYCLE 35 val AUC teacher breast=0.9891 | mean teacher 0.9891 student 0.9950 | best 0.9916 @ 29 | 2s
+	cycle 36/100 breastmnist head=0 lr=7.62e-05 m=0.92730 w_cons=0.137 [9/9] loss 0.0243 cls 0.0191 cons 0.05746 | 537 img/s
+CYCLE 36 val AUC teacher breast=0.9900 | mean teacher 0.9900 student 0.9833 | best 0.9916 @ 29 | 2s
+	cycle 37/100 breastmnist head=0 lr=7.48e-05 m=0.92871 w_cons=0.144 [9/9] loss 0.0474 cls 0.0457 cons 0.05762 | 501 img/s
+CYCLE 37 val AUC teacher breast=0.9900 | mean teacher 0.9900 student 0.9737 | best 0.9916 @ 29 | 2s
+	cycle 38/100 breastmnist head=0 lr=7.33e-05 m=0.93014 w_cons=0.151 [9/9] loss 0.0245 cls 0.0181 cons 0.06026 | 498 img/s
+CYCLE 38 val AUC teacher breast=0.9908 | mean teacher 0.9908 student 0.9766 | best 0.9916 @ 29 | 2s
+	cycle 39/100 breastmnist head=0 lr=7.19e-05 m=0.93159 w_cons=0.158 [9/9] loss 0.0263 cls 0.0215 cons 0.05190 | 496 img/s
+CYCLE 39 val AUC teacher breast=0.9908 | mean teacher 0.9908 student 0.9758 | best 0.9916 @ 29 | 2s
+	cycle 40/100 breastmnist head=0 lr=7.04e-05 m=0.93306 w_cons=0.165 [9/9] loss 0.0169 cls 0.0105 cons 0.04930 | 493 img/s
+CYCLE 40 val AUC teacher breast=0.9900 | mean teacher 0.9900 student 0.9745 | best 0.9916 @ 29 | 2s
+	cycle 41/100 breastmnist head=0 lr=6.89e-05 m=0.93455 w_cons=0.173 [9/9] loss 0.0170 cls 0.0110 cons 0.04546 | 504 img/s
+CYCLE 41 val AUC teacher breast=0.9900 | mean teacher 0.9900 student 0.9783 | best 0.9916 @ 29 | 2s
+	cycle 42/100 breastmnist head=0 lr=6.73e-05 m=0.93605 w_cons=0.180 [9/9] loss 0.0187 cls 0.0132 cons 0.04366 | 510 img/s
+CYCLE 42 val AUC teacher breast=0.9900 | mean teacher 0.9900 student 0.9749 | best 0.9916 @ 29 | 2s
+	cycle 43/100 breastmnist head=0 lr=6.58e-05 m=0.93757 w_cons=0.188 [9/9] loss 0.0197 cls 0.0145 cons 0.04197 | 534 img/s
+CYCLE 43 val AUC teacher breast=0.9900 | mean teacher 0.9900 student 0.9900 | best 0.9916 @ 29 | 2s
+	cycle 44/100 breastmnist head=0 lr=6.42e-05 m=0.93909 w_cons=0.195 [9/9] loss 0.0217 cls 0.0163 cons 0.04411 | 514 img/s
+CYCLE 44 val AUC teacher breast=0.9891 | mean teacher 0.9891 student 0.9779 | best 0.9916 @ 29 | 2s
+	cycle 45/100 breastmnist head=0 lr=6.27e-05 m=0.94063 w_cons=0.203 [9/9] loss 0.0138 cls 0.0073 cons 0.03925 | 490 img/s
+CYCLE 45 val AUC teacher breast=0.9875 | mean teacher 0.9875 student 0.9724 | best 0.9916 @ 29 | 2s
+	cycle 46/100 breastmnist head=0 lr=6.11e-05 m=0.94218 w_cons=0.211 [9/9] loss 0.0130 cls 0.0058 cons 0.03986 | 421 img/s
+CYCLE 46 val AUC teacher breast=0.9875 | mean teacher 0.9875 student 0.9687 | best 0.9916 @ 29 | 2s
+	cycle 47/100 breastmnist head=0 lr=5.95e-05 m=0.94373 w_cons=0.219 [9/9] loss 0.0177 cls 0.0128 cons 0.03516 | 505 img/s
+CYCLE 47 val AUC teacher breast=0.9858 | mean teacher 0.9858 student 0.9741 | best 0.9916 @ 29 | 2s
+	cycle 48/100 breastmnist head=0 lr=5.78e-05 m=0.94529 w_cons=0.226 [9/9] loss 0.0179 cls 0.0126 cons 0.03577 | 440 img/s
+CYCLE 48 val AUC teacher breast=0.9858 | mean teacher 0.9858 student 0.9770 | best 0.9916 @ 29 | 2s
+	cycle 49/100 breastmnist head=0 lr=5.62e-05 m=0.94686 w_cons=0.234 [9/9] loss 0.0219 cls 0.0174 cons 0.03682 | 505 img/s
+CYCLE 49 val AUC teacher breast=0.9850 | mean teacher 0.9850 student 0.9620 | best 0.9916 @ 29 | 2s
+	cycle 50/100 breastmnist head=0 lr=5.46e-05 m=0.94843 w_cons=0.242 [9/9] loss 0.0181 cls 0.0120 cons 0.03705 | 479 img/s
+CYCLE 50 val AUC teacher breast=0.9841 | mean teacher 0.9841 student 0.9607 | best 0.9916 @ 29 | 2s
+	cycle 51/100 breastmnist head=0 lr=5.30e-05 m=0.95000 w_cons=0.250 [9/9] loss 0.0162 cls 0.0081 cons 0.04046 | 530 img/s
+CYCLE 51 val AUC teacher breast=0.9833 | mean teacher 0.9833 student 0.9720 | best 0.9916 @ 29 | 2s
+	cycle 52/100 breastmnist head=0 lr=5.13e-05 m=0.95157 w_cons=0.258 [9/9] loss 0.0150 cls 0.0083 cons 0.03423 | 435 img/s
+CYCLE 52 val AUC teacher breast=0.9825 | mean teacher 0.9825 student 0.9799 | best 0.9916 @ 29 | 2s
+	cycle 53/100 breastmnist head=0 lr=4.97e-05 m=0.95314 w_cons=0.266 [9/9] loss 0.0363 cls 0.0360 cons 0.03717 | 521 img/s
+CYCLE 53 val AUC teacher breast=0.9816 | mean teacher 0.9816 student 0.9804 | best 0.9916 @ 29 | 2s
+	cycle 54/100 breastmnist head=0 lr=4.80e-05 m=0.95471 w_cons=0.274 [9/9] loss 0.0309 cls 0.0296 cons 0.03420 | 500 img/s
+CYCLE 54 val AUC teacher breast=0.9825 | mean teacher 0.9825 student 0.9791 | best 0.9916 @ 29 | 2s
+	cycle 55/100 breastmnist head=0 lr=4.64e-05 m=0.95627 w_cons=0.281 [9/9] loss 0.0157 cls 0.0088 cons 0.03334 | 511 img/s
+CYCLE 55 val AUC teacher breast=0.9816 | mean teacher 0.9816 student 0.9808 | best 0.9916 @ 29 | 2s
+	cycle 56/100 breastmnist head=0 lr=4.48e-05 m=0.95782 w_cons=0.289 [9/9] loss 0.0171 cls 0.0131 cons 0.02698 | 467 img/s
+CYCLE 56 val AUC teacher breast=0.9816 | mean teacher 0.9816 student 0.9808 | best 0.9916 @ 29 | 2s
+	cycle 57/100 breastmnist head=0 lr=4.32e-05 m=0.95937 w_cons=0.297 [9/9] loss 0.0109 cls 0.0050 cons 0.02463 | 527 img/s
+CYCLE 57 val AUC teacher breast=0.9816 | mean teacher 0.9816 student 0.9825 | best 0.9916 @ 29 | 2s
+	cycle 58/100 breastmnist head=0 lr=4.15e-05 m=0.96091 w_cons=0.305 [9/9] loss 0.0109 cls 0.0049 cons 0.02446 | 537 img/s
+CYCLE 58 val AUC teacher breast=0.9816 | mean teacher 0.9816 student 0.9816 | best 0.9916 @ 29 | 2s
+	cycle 59/100 breastmnist head=0 lr=3.99e-05 m=0.96243 w_cons=0.312 [9/9] loss 0.0144 cls 0.0097 cons 0.02472 | 489 img/s
+CYCLE 59 val AUC teacher breast=0.9816 | mean teacher 0.9816 student 0.9774 | best 0.9916 @ 29 | 2s
+	cycle 60/100 breastmnist head=0 lr=3.83e-05 m=0.96395 w_cons=0.320 [9/9] loss 0.0104 cls 0.0037 cons 0.02468 | 512 img/s
+CYCLE 60 val AUC teacher breast=0.9816 | mean teacher 0.9816 student 0.9783 | best 0.9916 @ 29 | 2s
+	cycle 61/100 breastmnist head=0 lr=3.68e-05 m=0.96545 w_cons=0.327 [9/9] loss 0.0134 cls 0.0079 cons 0.02456 | 254 img/s
+CYCLE 61 val AUC teacher breast=0.9816 | mean teacher 0.9816 student 0.9779 | best 0.9916 @ 29 | 3s
+	cycle 62/100 breastmnist head=0 lr=3.52e-05 m=0.96694 w_cons=0.335 [9/9] loss 0.0103 cls 0.0040 cons 0.02287 | 488 img/s
+CYCLE 62 val AUC teacher breast=0.9816 | mean teacher 0.9816 student 0.9779 | best 0.9916 @ 29 | 2s
+	cycle 63/100 breastmnist head=0 lr=3.37e-05 m=0.96841 w_cons=0.342 [9/9] loss 0.0119 cls 0.0051 cons 0.02511 | 529 img/s
+CYCLE 63 val AUC teacher breast=0.9816 | mean teacher 0.9816 student 0.9774 | best 0.9916 @ 29 | 2s
+	cycle 64/100 breastmnist head=0 lr=3.21e-05 m=0.96986 w_cons=0.349 [9/9] loss 0.0118 cls 0.0057 cons 0.02305 | 514 img/s
+CYCLE 64 val AUC teacher breast=0.9808 | mean teacher 0.9808 student 0.9791 | best 0.9916 @ 29 | 2s
+	cycle 65/100 breastmnist head=0 lr=3.06e-05 m=0.97129 w_cons=0.356 [9/9] loss 0.0116 cls 0.0053 cons 0.02294 | 462 img/s
+CYCLE 65 val AUC teacher breast=0.9804 | mean teacher 0.9804 student 0.9791 | best 0.9916 @ 29 | 2s
+	cycle 66/100 breastmnist head=0 lr=2.91e-05 m=0.97270 w_cons=0.363 [9/9] loss 0.0109 cls 0.0040 cons 0.02299 | 519 img/s
+CYCLE 66 val AUC teacher breast=0.9799 | mean teacher 0.9799 student 0.9783 | best 0.9916 @ 29 | 2s
+	cycle 67/100 breastmnist head=0 lr=2.77e-05 m=0.97409 w_cons=0.370 [9/9] loss 0.0190 cls 0.0167 cons 0.02292 | 532 img/s
+CYCLE 67 val AUC teacher breast=0.9808 | mean teacher 0.9808 student 0.9774 | best 0.9916 @ 29 | 2s
+	cycle 68/100 breastmnist head=0 lr=2.62e-05 m=0.97545 w_cons=0.377 [9/9] loss 0.0110 cls 0.0039 cons 0.02274 | 517 img/s
+CYCLE 68 val AUC teacher breast=0.9808 | mean teacher 0.9808 student 0.9774 | best 0.9916 @ 29 | 2s
+	cycle 69/100 breastmnist head=0 lr=2.48e-05 m=0.97679 w_cons=0.384 [9/9] loss 0.0097 cls 0.0038 cons 0.01908 | 492 img/s
+CYCLE 69 val AUC teacher breast=0.9808 | mean teacher 0.9808 student 0.9787 | best 0.9916 @ 29 | 2s
+	cycle 70/100 breastmnist head=0 lr=2.34e-05 m=0.97810 w_cons=0.391 [9/9] loss 0.0105 cls 0.0041 cons 0.02031 | 255 img/s
+CYCLE 70 val AUC teacher breast=0.9816 | mean teacher 0.9816 student 0.9783 | best 0.9916 @ 29 | 3s
+	cycle 71/100 breastmnist head=0 lr=2.21e-05 m=0.97939 w_cons=0.397 [9/9] loss 0.0104 cls 0.0048 cons 0.01893 | 437 img/s
+CYCLE 71 val AUC teacher breast=0.9816 | mean teacher 0.9816 student 0.9783 | best 0.9916 @ 29 | 2s
+	cycle 72/100 breastmnist head=0 lr=2.07e-05 m=0.98065 w_cons=0.403 [9/9] loss 0.0159 cls 0.0134 cons 0.01971 | 504 img/s
+CYCLE 72 val AUC teacher breast=0.9816 | mean teacher 0.9816 student 0.9791 | best 0.9916 @ 29 | 2s
+	cycle 73/100 breastmnist head=0 lr=1.95e-05 m=0.98187 w_cons=0.409 [9/9] loss 0.0121 cls 0.0058 cons 0.02115 | 447 img/s
+CYCLE 73 val AUC teacher breast=0.9816 | mean teacher 0.9816 student 0.9779 | best 0.9916 @ 29 | 2s
+	cycle 74/100 breastmnist head=0 lr=1.82e-05 m=0.98307 w_cons=0.415 [9/9] loss 0.0110 cls 0.0047 cons 0.01991 | 421 img/s
+CYCLE 74 val AUC teacher breast=0.9816 | mean teacher 0.9816 student 0.9787 | best 0.9916 @ 29 | 2s
+	cycle 75/100 breastmnist head=0 lr=1.70e-05 m=0.98423 w_cons=0.421 [9/9] loss 0.0111 cls 0.0049 cons 0.01963 | 523 img/s
+CYCLE 75 val AUC teacher breast=0.9816 | mean teacher 0.9816 student 0.9783 | best 0.9916 @ 29 | 2s
+	cycle 76/100 breastmnist head=0 lr=1.58e-05 m=0.98536 w_cons=0.427 [9/9] loss 0.0124 cls 0.0063 cons 0.02050 | 480 img/s
+CYCLE 76 val AUC teacher breast=0.9816 | mean teacher 0.9816 student 0.9783 | best 0.9916 @ 29 | 2s
+	cycle 77/100 breastmnist head=0 lr=1.46e-05 m=0.98645 w_cons=0.432 [9/9] loss 0.0106 cls 0.0045 cons 0.01855 | 501 img/s
+CYCLE 77 val AUC teacher breast=0.9816 | mean teacher 0.9816 student 0.9795 | best 0.9916 @ 29 | 2s
+	cycle 78/100 breastmnist head=0 lr=1.35e-05 m=0.98751 w_cons=0.438 [9/9] loss 0.0113 cls 0.0044 cons 0.02009 | 504 img/s
+CYCLE 78 val AUC teacher breast=0.9816 | mean teacher 0.9816 student 0.9812 | best 0.9916 @ 29 | 2s
+	cycle 79/100 breastmnist head=0 lr=1.25e-05 m=0.98853 w_cons=0.443 [9/9] loss 0.0105 cls 0.0040 cons 0.01872 | 519 img/s
+CYCLE 79 val AUC teacher breast=0.9816 | mean teacher 0.9816 student 0.9799 | best 0.9916 @ 29 | 2s
+	cycle 80/100 breastmnist head=0 lr=1.14e-05 m=0.98951 w_cons=0.448 [9/9] loss 0.0108 cls 0.0042 cons 0.01901 | 511 img/s
+CYCLE 80 val AUC teacher breast=0.9816 | mean teacher 0.9816 student 0.9808 | best 0.9916 @ 29 | 2s
+	cycle 81/100 breastmnist head=0 lr=1.05e-05 m=0.99045 w_cons=0.452 [9/9] loss 0.0109 cls 0.0046 cons 0.01848 | 421 img/s
+CYCLE 81 val AUC teacher breast=0.9816 | mean teacher 0.9816 student 0.9808 | best 0.9916 @ 29 | 2s
+	cycle 82/100 breastmnist head=0 lr=9.51e-06 m=0.99135 w_cons=0.457 [9/9] loss 0.0114 cls 0.0047 cons 0.01930 | 485 img/s
+CYCLE 82 val AUC teacher breast=0.9816 | mean teacher 0.9816 student 0.9808 | best 0.9916 @ 29 | 2s
+	cycle 83/100 breastmnist head=0 lr=8.62e-06 m=0.99222 w_cons=0.461 [9/9] loss 0.0186 cls 0.0164 cons 0.02118 | 572 img/s
+CYCLE 83 val AUC teacher breast=0.9816 | mean teacher 0.9816 student 0.9841 | best 0.9916 @ 29 | 2s
+	cycle 84/100 breastmnist head=0 lr=7.77e-06 m=0.99304 w_cons=0.465 [9/9] loss 0.0116 cls 0.0059 cons 0.01816 | 476 img/s
+CYCLE 84 val AUC teacher breast=0.9816 | mean teacher 0.9816 student 0.9866 | best 0.9916 @ 29 | 2s
+	cycle 85/100 breastmnist head=0 lr=6.97e-06 m=0.99382 w_cons=0.469 [9/9] loss 0.0102 cls 0.0039 cons 0.01735 | 497 img/s
+CYCLE 85 val AUC teacher breast=0.9816 | mean teacher 0.9816 student 0.9866 | best 0.9916 @ 29 | 2s
+	cycle 86/100 breastmnist head=0 lr=6.21e-06 m=0.99455 w_cons=0.473 [9/9] loss 0.0107 cls 0.0044 cons 0.01775 | 445 img/s
+CYCLE 86 val AUC teacher breast=0.9816 | mean teacher 0.9816 student 0.9866 | best 0.9916 @ 29 | 2s
+	cycle 87/100 breastmnist head=0 lr=5.50e-06 m=0.99524 w_cons=0.476 [9/9] loss 0.0127 cls 0.0066 cons 0.01945 | 501 img/s
+CYCLE 87 val AUC teacher breast=0.9816 | mean teacher 0.9816 student 0.9866 | best 0.9916 @ 29 | 2s
+	cycle 88/100 breastmnist head=0 lr=4.85e-06 m=0.99589 w_cons=0.479 [9/9] loss 0.0106 cls 0.0041 cons 0.01763 | 512 img/s
+CYCLE 88 val AUC teacher breast=0.9816 | mean teacher 0.9816 student 0.9866 | best 0.9916 @ 29 | 2s
+	cycle 89/100 breastmnist head=0 lr=4.24e-06 m=0.99649 w_cons=0.482 [9/9] loss 0.0165 cls 0.0154 cons 0.01768 | 491 img/s
+CYCLE 89 val AUC teacher breast=0.9816 | mean teacher 0.9816 student 0.9866 | best 0.9916 @ 29 | 2s
+	cycle 90/100 breastmnist head=0 lr=3.68e-06 m=0.99704 w_cons=0.485 [9/9] loss 0.0110 cls 0.0042 cons 0.01808 | 504 img/s
+CYCLE 90 val AUC teacher breast=0.9816 | mean teacher 0.9816 student 0.9866 | best 0.9916 @ 29 | 2s
+	cycle 91/100 breastmnist head=0 lr=3.18e-06 m=0.99755 w_cons=0.488 [9/9] loss 0.0140 cls 0.0106 cons 0.01750 | 441 img/s
+CYCLE 91 val AUC teacher breast=0.9816 | mean teacher 0.9816 student 0.9866 | best 0.9916 @ 29 | 2s
+	cycle 92/100 breastmnist head=0 lr=2.72e-06 m=0.99801 w_cons=0.490 [9/9] loss 0.0110 cls 0.0048 cons 0.01753 | 514 img/s
+CYCLE 92 val AUC teacher breast=0.9816 | mean teacher 0.9816 student 0.9866 | best 0.9916 @ 29 | 2s
+	cycle 93/100 breastmnist head=0 lr=2.32e-06 m=0.99843 w_cons=0.492 [9/9] loss 0.0131 cls 0.0073 cons 0.01903 | 532 img/s
+CYCLE 93 val AUC teacher breast=0.9816 | mean teacher 0.9816 student 0.9866 | best 0.9916 @ 29 | 2s
+	cycle 94/100 breastmnist head=0 lr=1.97e-06 m=0.99880 w_cons=0.494 [9/9] loss 0.0110 cls 0.0052 cons 0.01688 | 525 img/s
+CYCLE 94 val AUC teacher breast=0.9816 | mean teacher 0.9816 student 0.9866 | best 0.9916 @ 29 | 2s
+	cycle 95/100 breastmnist head=0 lr=1.68e-06 m=0.99911 w_cons=0.496 [9/9] loss 0.0115 cls 0.0049 cons 0.01821 | 515 img/s
+CYCLE 95 val AUC teacher breast=0.9816 | mean teacher 0.9816 student 0.9866 | best 0.9916 @ 29 | 2s
+	cycle 96/100 breastmnist head=0 lr=1.43e-06 m=0.99938 w_cons=0.497 [9/9] loss 0.0110 cls 0.0042 cons 0.01794 | 507 img/s
+CYCLE 96 val AUC teacher breast=0.9816 | mean teacher 0.9816 student 0.9866 | best 0.9916 @ 29 | 2s
+	cycle 97/100 breastmnist head=0 lr=1.24e-06 m=0.99961 w_cons=0.498 [9/9] loss 0.0114 cls 0.0040 cons 0.01895 | 502 img/s
+CYCLE 97 val AUC teacher breast=0.9816 | mean teacher 0.9816 student 0.9866 | best 0.9916 @ 29 | 2s
+	cycle 98/100 breastmnist head=0 lr=1.11e-06 m=0.99978 w_cons=0.499 [9/9] loss 0.0100 cls 0.0039 cons 0.01605 | 509 img/s
+CYCLE 98 val AUC teacher breast=0.9825 | mean teacher 0.9825 student 0.9866 | best 0.9916 @ 29 | 2s
+	cycle 99/100 breastmnist head=0 lr=1.03e-06 m=0.99990 w_cons=0.500 [9/9] loss 0.0110 cls 0.0046 cons 0.01748 | 488 img/s
+CYCLE 99 val AUC teacher breast=0.9825 | mean teacher 0.9825 student 0.9866 | best 0.9916 @ 29 | 2s
+	cycle 100/100 breastmnist head=0 lr=1.00e-06 m=0.99998 w_cons=0.500 [9/9] loss 0.0107 cls 0.0042 cons 0.01734 | 518 img/s
+CYCLE 100 val AUC teacher breast=0.9816 | mean teacher 0.9816 student 0.9866 | best 0.9916 @ 29 | 2s
+
+TEST (%)  AUC / ACC, delta vs single-dataset ViT-B/16 (10-seed mean)
+dataset                         teacher_best(c29)               teacher_last(c100)               student_last(c100)          single
+breastmnist        94.20 ( +9.31)   94.23 (+10.45)   93.34 ( +8.45)   93.59 ( +9.81)   94.08 ( +9.19)   92.31 ( +8.53)   84.89   83.78
+CYCLIC DONE in 389s this job; results in /scratch/nugra/medmnistplus_runs/cyclic/ablation2d_breastmnist_seed9930641

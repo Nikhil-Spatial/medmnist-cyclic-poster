@@ -1,0 +1,210 @@
+JOB 2379367 node=sg030 gpu=NVIDIA A100-SXM4-80GB start=Wed Nov 25 09:45:18 MST 2026
+CYCLIC RUN exp=ablation3d_nodulemnist3d seed=115149041 cycles=100 datasets=nodulemnist3d
+	output=/scratch/nugra/medmnistplus_runs/cyclic/ablation3d_nodulemnist3d_seed115149041
+	args={'data_path': '/scratch/nugra/medmnistplus_data', 'output_path': '/scratch/nugra/medmnistplus_runs/cyclic', 'dim': '3d', 'exp': 'ablation3d_nodulemnist3d', 'datasets': ['nodulemnist3d'], 'seed': 115149041, 'size': 224, 'size3d': 28, 'patch3d': 4, 'cycles': 100, 'warmup_cycles': 5, 'lr': 0.0001, 'warmup_lr': 1e-06, 'min_lr': 1e-06, 'weight_decay': 0.01, 'momentum_teacher': 0.9, 'projector_features': 1376, 'clip_grad': None, 'batch_size': 64, 'batch_size_eval': 256, 'workers': 8, 'device': 'cuda', 'amp': True, 'limit': 0, 'print_freq': 200, 'stop_after': 0, 'no_pretrained': False, 'smoke': False}
+	nodulemnist3d   binary-class               classes  2 train/val/test 1158/165/310
+	cycle 1/100 nodulemnist3d head=0 lr=1.00e-06 m=0.90000 w_cons=0.000 [19/19] loss 0.5845 cls 0.5845 cons 0.35792 | 82 img/s
+CYCLE 1 val AUC teacher nodule3d=0.4756 | mean teacher 0.4756 student 0.6632 | best 0.4756 @ 1 | 16s
+	cycle 2/100 nodulemnist3d head=0 lr=2.58e-05 m=0.90002 w_cons=0.000 [19/19] loss 0.5518 cls 0.5518 cons 1.02178 | 413 img/s
+CYCLE 2 val AUC teacher nodule3d=0.6724 | mean teacher 0.6724 student 0.7670 | best 0.6724 @ 2 | 4s
+	cycle 3/100 nodulemnist3d head=0 lr=5.05e-05 m=0.90010 w_cons=0.000 [19/19] loss 0.5368 cls 0.5367 cons 0.75530 | 409 img/s
+CYCLE 3 val AUC teacher nodule3d=0.6990 | mean teacher 0.6990 student 0.7637 | best 0.6990 @ 3 | 4s
+	cycle 4/100 nodulemnist3d head=0 lr=7.52e-05 m=0.90022 w_cons=0.001 [19/19] loss 0.6019 cls 0.6019 cons 0.56646 | 406 img/s
+CYCLE 4 val AUC teacher nodule3d=0.7176 | mean teacher 0.7176 student 0.7409 | best 0.7176 @ 4 | 4s
+	cycle 5/100 nodulemnist3d head=0 lr=1.00e-04 m=0.90039 w_cons=0.002 [19/19] loss 0.5224 cls 0.5228 cons 0.34966 | 410 img/s
+CYCLE 5 val AUC teacher nodule3d=0.7425 | mean teacher 0.7425 student 0.8035 | best 0.7425 @ 5 | 4s
+	cycle 6/100 nodulemnist3d head=0 lr=1.00e-04 m=0.90062 w_cons=0.003 [19/19] loss 0.4687 cls 0.4693 cons 0.29737 | 408 img/s
+CYCLE 6 val AUC teacher nodule3d=0.7664 | mean teacher 0.7664 student 0.8169 | best 0.7664 @ 6 | 4s
+	cycle 7/100 nodulemnist3d head=0 lr=9.99e-05 m=0.90089 w_cons=0.004 [19/19] loss 0.4727 cls 0.4739 cons 0.19631 | 404 img/s
+CYCLE 7 val AUC teacher nodule3d=0.7783 | mean teacher 0.7783 student 0.8042 | best 0.7783 @ 7 | 4s
+	cycle 8/100 nodulemnist3d head=0 lr=9.98e-05 m=0.90120 w_cons=0.006 [19/19] loss 0.4463 cls 0.4481 cons 0.15403 | 404 img/s
+CYCLE 8 val AUC teacher nodule3d=0.7832 | mean teacher 0.7832 student 0.8263 | best 0.7832 @ 8 | 4s
+	cycle 9/100 nodulemnist3d head=0 lr=9.96e-05 m=0.90157 w_cons=0.008 [19/19] loss 0.4521 cls 0.4549 cons 0.09695 | 408 img/s
+CYCLE 9 val AUC teacher nodule3d=0.7942 | mean teacher 0.7942 student 0.8253 | best 0.7942 @ 9 | 4s
+	cycle 10/100 nodulemnist3d head=0 lr=9.93e-05 m=0.90199 w_cons=0.010 [19/19] loss 0.4350 cls 0.4386 cons 0.07655 | 404 img/s
+CYCLE 10 val AUC teacher nodule3d=0.8026 | mean teacher 0.8026 student 0.8271 | best 0.8026 @ 10 | 4s
+	cycle 11/100 nodulemnist3d head=0 lr=9.90e-05 m=0.90245 w_cons=0.012 [19/19] loss 0.4537 cls 0.4586 cons 0.05829 | 406 img/s
+CYCLE 11 val AUC teacher nodule3d=0.8101 | mean teacher 0.8101 student 0.8192 | best 0.8101 @ 11 | 4s
+	cycle 12/100 nodulemnist3d head=0 lr=9.87e-05 m=0.90296 w_cons=0.015 [19/19] loss 0.4565 cls 0.4622 cons 0.07804 | 409 img/s
+CYCLE 12 val AUC teacher nodule3d=0.8139 | mean teacher 0.8139 student 0.8148 | best 0.8139 @ 12 | 4s
+	cycle 13/100 nodulemnist3d head=0 lr=9.83e-05 m=0.90351 w_cons=0.018 [19/19] loss 0.4962 cls 0.5040 cons 0.06448 | 400 img/s
+CYCLE 13 val AUC teacher nodule3d=0.8217 | mean teacher 0.8217 student 0.8150 | best 0.8217 @ 13 | 4s
+	cycle 14/100 nodulemnist3d head=0 lr=9.78e-05 m=0.90411 w_cons=0.021 [19/19] loss 0.4367 cls 0.4437 cons 0.10260 | 400 img/s
+CYCLE 14 val AUC teacher nodule3d=0.8235 | mean teacher 0.8235 student 0.8123 | best 0.8235 @ 14 | 4s
+	cycle 15/100 nodulemnist3d head=0 lr=9.73e-05 m=0.90476 w_cons=0.024 [19/19] loss 0.4846 cls 0.4947 cons 0.07009 | 402 img/s
+CYCLE 15 val AUC teacher nodule3d=0.8235 | mean teacher 0.8235 student 0.7897 | best 0.8235 @ 14 | 4s
+	cycle 16/100 nodulemnist3d head=0 lr=9.68e-05 m=0.90545 w_cons=0.027 [19/19] loss 0.4098 cls 0.4197 cons 0.05634 | 398 img/s
+CYCLE 16 val AUC teacher nodule3d=0.8268 | mean teacher 0.8268 student 0.8161 | best 0.8268 @ 16 | 4s
+	cycle 17/100 nodulemnist3d head=0 lr=9.62e-05 m=0.90618 w_cons=0.031 [19/19] loss 0.4223 cls 0.4343 cons 0.04730 | 412 img/s
+CYCLE 17 val AUC teacher nodule3d=0.8262 | mean teacher 0.8262 student 0.8299 | best 0.8268 @ 16 | 4s
+	cycle 18/100 nodulemnist3d head=0 lr=9.55e-05 m=0.90696 w_cons=0.035 [19/19] loss 0.4293 cls 0.4436 cons 0.03337 | 421 img/s
+CYCLE 18 val AUC teacher nodule3d=0.8277 | mean teacher 0.8277 student 0.8441 | best 0.8277 @ 18 | 4s
+	cycle 19/100 nodulemnist3d head=0 lr=9.48e-05 m=0.90778 w_cons=0.039 [19/19] loss 0.3943 cls 0.4089 cons 0.03383 | 410 img/s
+CYCLE 19 val AUC teacher nodule3d=0.8298 | mean teacher 0.8298 student 0.8283 | best 0.8298 @ 19 | 4s
+	cycle 20/100 nodulemnist3d head=0 lr=9.40e-05 m=0.90865 w_cons=0.043 [19/19] loss 0.4110 cls 0.4282 cons 0.02957 | 416 img/s
+CYCLE 20 val AUC teacher nodule3d=0.8306 | mean teacher 0.8306 student 0.8319 | best 0.8306 @ 20 | 4s
+	cycle 21/100 nodulemnist3d head=0 lr=9.32e-05 m=0.90955 w_cons=0.048 [19/19] loss 0.4240 cls 0.4439 cons 0.02744 | 405 img/s
+CYCLE 21 val AUC teacher nodule3d=0.8315 | mean teacher 0.8315 student 0.8358 | best 0.8315 @ 21 | 4s
+	cycle 22/100 nodulemnist3d head=0 lr=9.24e-05 m=0.91049 w_cons=0.052 [19/19] loss 0.3859 cls 0.4058 cons 0.02663 | 407 img/s
+CYCLE 22 val AUC teacher nodule3d=0.8352 | mean teacher 0.8352 student 0.8454 | best 0.8352 @ 22 | 4s
+	cycle 23/100 nodulemnist3d head=0 lr=9.15e-05 m=0.91147 w_cons=0.057 [19/19] loss 0.3859 cls 0.4081 cons 0.02249 | 395 img/s
+CYCLE 23 val AUC teacher nodule3d=0.8364 | mean teacher 0.8364 student 0.8530 | best 0.8364 @ 23 | 4s
+	cycle 24/100 nodulemnist3d head=0 lr=9.05e-05 m=0.91249 w_cons=0.062 [19/19] loss 0.3802 cls 0.4042 cons 0.01965 | 408 img/s
+CYCLE 24 val AUC teacher nodule3d=0.8397 | mean teacher 0.8397 student 0.8569 | best 0.8397 @ 24 | 4s
+	cycle 25/100 nodulemnist3d head=0 lr=8.96e-05 m=0.91355 w_cons=0.068 [19/19] loss 0.3793 cls 0.4053 cons 0.02085 | 405 img/s
+CYCLE 25 val AUC teacher nodule3d=0.8411 | mean teacher 0.8411 student 0.8571 | best 0.8411 @ 25 | 4s
+	cycle 26/100 nodulemnist3d head=0 lr=8.85e-05 m=0.91464 w_cons=0.073 [19/19] loss 0.3504 cls 0.3765 cons 0.01978 | 397 img/s
+CYCLE 26 val AUC teacher nodule3d=0.8443 | mean teacher 0.8443 student 0.8671 | best 0.8443 @ 26 | 4s
+	cycle 27/100 nodulemnist3d head=0 lr=8.75e-05 m=0.91577 w_cons=0.079 [19/19] loss 0.3659 cls 0.3957 cons 0.01806 | 413 img/s
+CYCLE 27 val AUC teacher nodule3d=0.8471 | mean teacher 0.8471 student 0.8604 | best 0.8471 @ 27 | 4s
+	cycle 28/100 nodulemnist3d head=0 lr=8.64e-05 m=0.91693 w_cons=0.085 [19/19] loss 0.3670 cls 0.3995 cons 0.01603 | 416 img/s
+CYCLE 28 val AUC teacher nodule3d=0.8474 | mean teacher 0.8474 student 0.8455 | best 0.8474 @ 28 | 4s
+	cycle 29/100 nodulemnist3d head=0 lr=8.52e-05 m=0.91813 w_cons=0.091 [19/19] loss 0.3695 cls 0.4046 cons 0.01688 | 403 img/s
+CYCLE 29 val AUC teacher nodule3d=0.8503 | mean teacher 0.8503 student 0.8809 | best 0.8503 @ 29 | 4s
+	cycle 30/100 nodulemnist3d head=0 lr=8.40e-05 m=0.91935 w_cons=0.097 [19/19] loss 0.3420 cls 0.3771 cons 0.01485 | 407 img/s
+CYCLE 30 val AUC teacher nodule3d=0.8536 | mean teacher 0.8536 student 0.8646 | best 0.8536 @ 30 | 4s
+	cycle 31/100 nodulemnist3d head=0 lr=8.28e-05 m=0.92061 w_cons=0.103 [19/19] loss 0.3467 cls 0.3849 cons 0.01417 | 400 img/s
+CYCLE 31 val AUC teacher nodule3d=0.8548 | mean teacher 0.8548 student 0.8414 | best 0.8548 @ 31 | 4s
+	cycle 32/100 nodulemnist3d head=0 lr=8.15e-05 m=0.92190 w_cons=0.109 [19/19] loss 0.3616 cls 0.4040 cons 0.01652 | 402 img/s
+CYCLE 32 val AUC teacher nodule3d=0.8579 | mean teacher 0.8579 student 0.8831 | best 0.8579 @ 32 | 4s
+	cycle 33/100 nodulemnist3d head=0 lr=8.03e-05 m=0.92321 w_cons=0.116 [19/19] loss 0.3299 cls 0.3716 cons 0.01217 | 408 img/s
+CYCLE 33 val AUC teacher nodule3d=0.8627 | mean teacher 0.8627 student 0.8886 | best 0.8627 @ 33 | 4s
+	cycle 34/100 nodulemnist3d head=0 lr=7.89e-05 m=0.92455 w_cons=0.123 [19/19] loss 0.3357 cls 0.3805 cons 0.01612 | 385 img/s
+CYCLE 34 val AUC teacher nodule3d=0.8664 | mean teacher 0.8664 student 0.8810 | best 0.8664 @ 34 | 4s
+	cycle 35/100 nodulemnist3d head=0 lr=7.76e-05 m=0.92591 w_cons=0.130 [19/19] loss 0.3212 cls 0.3669 cons 0.01384 | 402 img/s
+CYCLE 35 val AUC teacher nodule3d=0.8672 | mean teacher 0.8672 student 0.8743 | best 0.8672 @ 35 | 4s
+	cycle 36/100 nodulemnist3d head=0 lr=7.62e-05 m=0.92730 w_cons=0.137 [19/19] loss 0.3063 cls 0.3527 cons 0.01314 | 397 img/s
+CYCLE 36 val AUC teacher nodule3d=0.8705 | mean teacher 0.8705 student 0.8700 | best 0.8705 @ 36 | 4s
+	cycle 37/100 nodulemnist3d head=0 lr=7.48e-05 m=0.92871 w_cons=0.144 [19/19] loss 0.3215 cls 0.3730 cons 0.01458 | 410 img/s
+CYCLE 37 val AUC teacher nodule3d=0.8714 | mean teacher 0.8714 student 0.8718 | best 0.8714 @ 37 | 4s
+	cycle 38/100 nodulemnist3d head=0 lr=7.33e-05 m=0.93014 w_cons=0.151 [19/19] loss 0.3043 cls 0.3560 cons 0.01310 | 401 img/s
+CYCLE 38 val AUC teacher nodule3d=0.8737 | mean teacher 0.8737 student 0.8802 | best 0.8737 @ 38 | 4s
+	cycle 39/100 nodulemnist3d head=0 lr=7.19e-05 m=0.93159 w_cons=0.158 [19/19] loss 0.2911 cls 0.3430 cons 0.01492 | 406 img/s
+CYCLE 39 val AUC teacher nodule3d=0.8749 | mean teacher 0.8749 student 0.8679 | best 0.8749 @ 39 | 4s
+	cycle 40/100 nodulemnist3d head=0 lr=7.04e-05 m=0.93306 w_cons=0.165 [19/19] loss 0.2947 cls 0.3500 cons 0.01517 | 403 img/s
+CYCLE 40 val AUC teacher nodule3d=0.8746 | mean teacher 0.8746 student 0.8519 | best 0.8749 @ 39 | 4s
+	cycle 41/100 nodulemnist3d head=0 lr=6.89e-05 m=0.93455 w_cons=0.173 [19/19] loss 0.2880 cls 0.3455 cons 0.01251 | 403 img/s
+CYCLE 41 val AUC teacher nodule3d=0.8777 | mean teacher 0.8777 student 0.8714 | best 0.8777 @ 41 | 4s
+	cycle 42/100 nodulemnist3d head=0 lr=6.73e-05 m=0.93605 w_cons=0.180 [19/19] loss 0.2688 cls 0.3250 cons 0.01326 | 369 img/s
+CYCLE 42 val AUC teacher nodule3d=0.8773 | mean teacher 0.8773 student 0.8486 | best 0.8777 @ 41 | 4s
+	cycle 43/100 nodulemnist3d head=0 lr=6.58e-05 m=0.93757 w_cons=0.188 [19/19] loss 0.2682 cls 0.3267 cons 0.01505 | 400 img/s
+CYCLE 43 val AUC teacher nodule3d=0.8770 | mean teacher 0.8770 student 0.8624 | best 0.8777 @ 41 | 4s
+	cycle 44/100 nodulemnist3d head=0 lr=6.42e-05 m=0.93909 w_cons=0.195 [19/19] loss 0.2656 cls 0.3267 cons 0.01404 | 407 img/s
+CYCLE 44 val AUC teacher nodule3d=0.8769 | mean teacher 0.8769 student 0.8491 | best 0.8777 @ 41 | 4s
+	cycle 45/100 nodulemnist3d head=0 lr=6.27e-05 m=0.94063 w_cons=0.203 [19/19] loss 0.2790 cls 0.3465 cons 0.01438 | 399 img/s
+CYCLE 45 val AUC teacher nodule3d=0.8779 | mean teacher 0.8779 student 0.8712 | best 0.8779 @ 45 | 4s
+	cycle 46/100 nodulemnist3d head=0 lr=6.11e-05 m=0.94218 w_cons=0.211 [19/19] loss 0.2705 cls 0.3395 cons 0.01222 | 404 img/s
+CYCLE 46 val AUC teacher nodule3d=0.8793 | mean teacher 0.8793 student 0.8819 | best 0.8793 @ 46 | 4s
+	cycle 47/100 nodulemnist3d head=0 lr=5.95e-05 m=0.94373 w_cons=0.219 [19/19] loss 0.2950 cls 0.3721 cons 0.01966 | 397 img/s
+CYCLE 47 val AUC teacher nodule3d=0.8782 | mean teacher 0.8782 student 0.8375 | best 0.8793 @ 46 | 4s
+	cycle 48/100 nodulemnist3d head=0 lr=5.78e-05 m=0.94529 w_cons=0.226 [19/19] loss 0.2536 cls 0.3234 cons 0.01505 | 405 img/s
+CYCLE 48 val AUC teacher nodule3d=0.8792 | mean teacher 0.8792 student 0.8765 | best 0.8793 @ 46 | 4s
+	cycle 49/100 nodulemnist3d head=0 lr=5.62e-05 m=0.94686 w_cons=0.234 [19/19] loss 0.2515 cls 0.3243 cons 0.01375 | 393 img/s
+CYCLE 49 val AUC teacher nodule3d=0.8796 | mean teacher 0.8796 student 0.8682 | best 0.8796 @ 49 | 4s
+	cycle 50/100 nodulemnist3d head=0 lr=5.46e-05 m=0.94843 w_cons=0.242 [19/19] loss 0.2471 cls 0.3216 cons 0.01388 | 407 img/s
+CYCLE 50 val AUC teacher nodule3d=0.8807 | mean teacher 0.8807 student 0.8639 | best 0.8807 @ 50 | 4s
+	cycle 51/100 nodulemnist3d head=0 lr=5.30e-05 m=0.95000 w_cons=0.250 [19/19] loss 0.2368 cls 0.3114 cons 0.01294 | 364 img/s
+CYCLE 51 val AUC teacher nodule3d=0.8812 | mean teacher 0.8812 student 0.8741 | best 0.8812 @ 51 | 5s
+	cycle 52/100 nodulemnist3d head=0 lr=5.13e-05 m=0.95157 w_cons=0.258 [19/19] loss 0.2640 cls 0.3505 cons 0.01530 | 417 img/s
+CYCLE 52 val AUC teacher nodule3d=0.8816 | mean teacher 0.8816 student 0.8615 | best 0.8816 @ 52 | 4s
+	cycle 53/100 nodulemnist3d head=0 lr=4.97e-05 m=0.95314 w_cons=0.266 [19/19] loss 0.2379 cls 0.3192 cons 0.01346 | 407 img/s
+CYCLE 53 val AUC teacher nodule3d=0.8833 | mean teacher 0.8833 student 0.8767 | best 0.8833 @ 53 | 4s
+	cycle 54/100 nodulemnist3d head=0 lr=4.80e-05 m=0.95471 w_cons=0.274 [19/19] loss 0.2232 cls 0.3020 cons 0.01386 | 414 img/s
+CYCLE 54 val AUC teacher nodule3d=0.8837 | mean teacher 0.8837 student 0.8906 | best 0.8837 @ 54 | 5s
+	cycle 55/100 nodulemnist3d head=0 lr=4.64e-05 m=0.95627 w_cons=0.281 [19/19] loss 0.2046 cls 0.2793 cons 0.01379 | 415 img/s
+CYCLE 55 val AUC teacher nodule3d=0.8827 | mean teacher 0.8827 student 0.8400 | best 0.8837 @ 54 | 4s
+	cycle 56/100 nodulemnist3d head=0 lr=4.48e-05 m=0.95782 w_cons=0.289 [19/19] loss 0.2053 cls 0.2825 cons 0.01537 | 408 img/s
+CYCLE 56 val AUC teacher nodule3d=0.8838 | mean teacher 0.8838 student 0.8582 | best 0.8838 @ 56 | 4s
+	cycle 57/100 nodulemnist3d head=0 lr=4.32e-05 m=0.95937 w_cons=0.297 [19/19] loss 0.2056 cls 0.2861 cons 0.01494 | 400 img/s
+CYCLE 57 val AUC teacher nodule3d=0.8831 | mean teacher 0.8831 student 0.8526 | best 0.8838 @ 56 | 4s
+	cycle 58/100 nodulemnist3d head=0 lr=4.15e-05 m=0.96091 w_cons=0.305 [19/19] loss 0.2072 cls 0.2917 cons 0.01409 | 409 img/s
+CYCLE 58 val AUC teacher nodule3d=0.8840 | mean teacher 0.8840 student 0.8739 | best 0.8840 @ 58 | 4s
+	cycle 59/100 nodulemnist3d head=0 lr=3.99e-05 m=0.96243 w_cons=0.312 [19/19] loss 0.2040 cls 0.2899 cons 0.01473 | 409 img/s
+CYCLE 59 val AUC teacher nodule3d=0.8847 | mean teacher 0.8847 student 0.8699 | best 0.8847 @ 59 | 4s
+	cycle 60/100 nodulemnist3d head=0 lr=3.83e-05 m=0.96395 w_cons=0.320 [19/19] loss 0.1856 cls 0.2670 cons 0.01252 | 420 img/s
+CYCLE 60 val AUC teacher nodule3d=0.8837 | mean teacher 0.8837 student 0.8544 | best 0.8847 @ 59 | 4s
+	cycle 61/100 nodulemnist3d head=0 lr=3.68e-05 m=0.96545 w_cons=0.327 [19/19] loss 0.2093 cls 0.3034 cons 0.01562 | 420 img/s
+CYCLE 61 val AUC teacher nodule3d=0.8846 | mean teacher 0.8846 student 0.8660 | best 0.8847 @ 59 | 4s
+	cycle 62/100 nodulemnist3d head=0 lr=3.52e-05 m=0.96694 w_cons=0.335 [19/19] loss 0.1977 cls 0.2893 cons 0.01547 | 412 img/s
+CYCLE 62 val AUC teacher nodule3d=0.8864 | mean teacher 0.8864 student 0.8552 | best 0.8864 @ 62 | 4s
+	cycle 63/100 nodulemnist3d head=0 lr=3.37e-05 m=0.96841 w_cons=0.342 [19/19] loss 0.1770 cls 0.2615 cons 0.01465 | 408 img/s
+CYCLE 63 val AUC teacher nodule3d=0.8870 | mean teacher 0.8870 student 0.8590 | best 0.8870 @ 63 | 4s
+	cycle 64/100 nodulemnist3d head=0 lr=3.21e-05 m=0.96986 w_cons=0.349 [19/19] loss 0.1774 cls 0.2638 cons 0.01638 | 411 img/s
+CYCLE 64 val AUC teacher nodule3d=0.8869 | mean teacher 0.8869 student 0.8578 | best 0.8870 @ 63 | 4s
+	cycle 65/100 nodulemnist3d head=0 lr=3.06e-05 m=0.97129 w_cons=0.356 [19/19] loss 0.1784 cls 0.2689 cons 0.01493 | 407 img/s
+CYCLE 65 val AUC teacher nodule3d=0.8867 | mean teacher 0.8867 student 0.8543 | best 0.8870 @ 63 | 4s
+	cycle 66/100 nodulemnist3d head=0 lr=2.91e-05 m=0.97270 w_cons=0.363 [19/19] loss 0.1701 cls 0.2591 cons 0.01417 | 405 img/s
+CYCLE 66 val AUC teacher nodule3d=0.8870 | mean teacher 0.8870 student 0.8461 | best 0.8870 @ 63 | 4s
+	cycle 67/100 nodulemnist3d head=0 lr=2.77e-05 m=0.97409 w_cons=0.370 [19/19] loss 0.1627 cls 0.2492 cons 0.01561 | 409 img/s
+CYCLE 67 val AUC teacher nodule3d=0.8861 | mean teacher 0.8861 student 0.8644 | best 0.8870 @ 63 | 4s
+	cycle 68/100 nodulemnist3d head=0 lr=2.62e-05 m=0.97545 w_cons=0.377 [19/19] loss 0.1525 cls 0.2355 cons 0.01538 | 398 img/s
+CYCLE 68 val AUC teacher nodule3d=0.8853 | mean teacher 0.8853 student 0.8636 | best 0.8870 @ 63 | 4s
+	cycle 69/100 nodulemnist3d head=0 lr=2.48e-05 m=0.97679 w_cons=0.384 [19/19] loss 0.1461 cls 0.2276 cons 0.01534 | 406 img/s
+CYCLE 69 val AUC teacher nodule3d=0.8834 | mean teacher 0.8834 student 0.8654 | best 0.8870 @ 63 | 4s
+	cycle 70/100 nodulemnist3d head=0 lr=2.34e-05 m=0.97810 w_cons=0.391 [19/19] loss 0.1635 cls 0.2577 cons 0.01652 | 409 img/s
+CYCLE 70 val AUC teacher nodule3d=0.8828 | mean teacher 0.8828 student 0.8591 | best 0.8870 @ 63 | 4s
+	cycle 71/100 nodulemnist3d head=0 lr=2.21e-05 m=0.97939 w_cons=0.397 [19/19] loss 0.1568 cls 0.2497 cons 0.01562 | 407 img/s
+CYCLE 71 val AUC teacher nodule3d=0.8828 | mean teacher 0.8828 student 0.8721 | best 0.8870 @ 63 | 4s
+	cycle 72/100 nodulemnist3d head=0 lr=2.07e-05 m=0.98065 w_cons=0.403 [19/19] loss 0.1433 cls 0.2307 cons 0.01409 | 397 img/s
+CYCLE 72 val AUC teacher nodule3d=0.8826 | mean teacher 0.8826 student 0.8722 | best 0.8870 @ 63 | 4s
+	cycle 73/100 nodulemnist3d head=0 lr=1.95e-05 m=0.98187 w_cons=0.409 [19/19] loss 0.1352 cls 0.2183 cons 0.01515 | 400 img/s
+CYCLE 73 val AUC teacher nodule3d=0.8816 | mean teacher 0.8816 student 0.8673 | best 0.8870 @ 63 | 4s
+	cycle 74/100 nodulemnist3d head=0 lr=1.82e-05 m=0.98307 w_cons=0.415 [19/19] loss 0.1338 cls 0.2183 cons 0.01476 | 412 img/s
+CYCLE 74 val AUC teacher nodule3d=0.8820 | mean teacher 0.8820 student 0.8642 | best 0.8870 @ 63 | 4s
+	cycle 75/100 nodulemnist3d head=0 lr=1.70e-05 m=0.98423 w_cons=0.421 [19/19] loss 0.1227 cls 0.2013 cons 0.01459 | 408 img/s
+CYCLE 75 val AUC teacher nodule3d=0.8813 | mean teacher 0.8813 student 0.8796 | best 0.8870 @ 63 | 4s
+	cycle 76/100 nodulemnist3d head=0 lr=1.58e-05 m=0.98536 w_cons=0.427 [19/19] loss 0.1183 cls 0.1959 cons 0.01405 | 391 img/s
+CYCLE 76 val AUC teacher nodule3d=0.8809 | mean teacher 0.8809 student 0.8748 | best 0.8870 @ 63 | 4s
+	cycle 77/100 nodulemnist3d head=0 lr=1.46e-05 m=0.98645 w_cons=0.432 [19/19] loss 0.1296 cls 0.2173 cons 0.01447 | 420 img/s
+CYCLE 77 val AUC teacher nodule3d=0.8808 | mean teacher 0.8808 student 0.8904 | best 0.8870 @ 63 | 4s
+	cycle 78/100 nodulemnist3d head=0 lr=1.35e-05 m=0.98751 w_cons=0.438 [19/19] loss 0.1092 cls 0.1829 cons 0.01428 | 409 img/s
+CYCLE 78 val AUC teacher nodule3d=0.8807 | mean teacher 0.8807 student 0.8869 | best 0.8870 @ 63 | 4s
+	cycle 79/100 nodulemnist3d head=0 lr=1.25e-05 m=0.98853 w_cons=0.443 [19/19] loss 0.1155 cls 0.1946 cons 0.01582 | 417 img/s
+CYCLE 79 val AUC teacher nodule3d=0.8807 | mean teacher 0.8807 student 0.8871 | best 0.8870 @ 63 | 4s
+	cycle 80/100 nodulemnist3d head=0 lr=1.14e-05 m=0.98951 w_cons=0.448 [19/19] loss 0.1101 cls 0.1868 cons 0.01539 | 404 img/s
+CYCLE 80 val AUC teacher nodule3d=0.8802 | mean teacher 0.8802 student 0.8852 | best 0.8870 @ 63 | 4s
+	cycle 81/100 nodulemnist3d head=0 lr=1.05e-05 m=0.99045 w_cons=0.452 [19/19] loss 0.1161 cls 0.1992 cons 0.01546 | 400 img/s
+CYCLE 81 val AUC teacher nodule3d=0.8802 | mean teacher 0.8802 student 0.8854 | best 0.8870 @ 63 | 4s
+	cycle 82/100 nodulemnist3d head=0 lr=9.51e-06 m=0.99135 w_cons=0.457 [19/19] loss 0.1031 cls 0.1776 cons 0.01456 | 414 img/s
+CYCLE 82 val AUC teacher nodule3d=0.8798 | mean teacher 0.8798 student 0.8889 | best 0.8870 @ 63 | 4s
+	cycle 83/100 nodulemnist3d head=0 lr=8.62e-06 m=0.99222 w_cons=0.461 [19/19] loss 0.0970 cls 0.1664 cons 0.01590 | 396 img/s
+CYCLE 83 val AUC teacher nodule3d=0.8797 | mean teacher 0.8797 student 0.8869 | best 0.8870 @ 63 | 4s
+	cycle 84/100 nodulemnist3d head=0 lr=7.77e-06 m=0.99304 w_cons=0.465 [19/19] loss 0.1060 cls 0.1845 cons 0.01573 | 406 img/s
+CYCLE 84 val AUC teacher nodule3d=0.8801 | mean teacher 0.8801 student 0.8809 | best 0.8870 @ 63 | 4s
+	cycle 85/100 nodulemnist3d head=0 lr=6.97e-06 m=0.99382 w_cons=0.469 [19/19] loss 0.1079 cls 0.1890 cons 0.01604 | 392 img/s
+CYCLE 85 val AUC teacher nodule3d=0.8801 | mean teacher 0.8801 student 0.8901 | best 0.8870 @ 63 | 4s
+	cycle 86/100 nodulemnist3d head=0 lr=6.21e-06 m=0.99455 w_cons=0.473 [19/19] loss 0.1075 cls 0.1897 cons 0.01569 | 404 img/s
+CYCLE 86 val AUC teacher nodule3d=0.8802 | mean teacher 0.8802 student 0.8931 | best 0.8870 @ 63 | 4s
+	cycle 87/100 nodulemnist3d head=0 lr=5.50e-06 m=0.99524 w_cons=0.476 [19/19] loss 0.0903 cls 0.1586 cons 0.01519 | 407 img/s
+CYCLE 87 val AUC teacher nodule3d=0.8796 | mean teacher 0.8796 student 0.8959 | best 0.8870 @ 63 | 4s
+	cycle 88/100 nodulemnist3d head=0 lr=4.85e-06 m=0.99589 w_cons=0.479 [19/19] loss 0.1022 cls 0.1824 cons 0.01514 | 405 img/s
+CYCLE 88 val AUC teacher nodule3d=0.8792 | mean teacher 0.8792 student 0.8919 | best 0.8870 @ 63 | 4s
+	cycle 89/100 nodulemnist3d head=0 lr=4.24e-06 m=0.99649 w_cons=0.482 [19/19] loss 0.0960 cls 0.1709 cons 0.01556 | 411 img/s
+CYCLE 89 val AUC teacher nodule3d=0.8790 | mean teacher 0.8790 student 0.8928 | best 0.8870 @ 63 | 4s
+	cycle 90/100 nodulemnist3d head=0 lr=3.68e-06 m=0.99704 w_cons=0.485 [19/19] loss 0.0991 cls 0.1781 cons 0.01530 | 398 img/s
+CYCLE 90 val AUC teacher nodule3d=0.8791 | mean teacher 0.8791 student 0.8922 | best 0.8870 @ 63 | 4s
+	cycle 91/100 nodulemnist3d head=0 lr=3.18e-06 m=0.99755 w_cons=0.488 [19/19] loss 0.0935 cls 0.1680 cons 0.01536 | 411 img/s
+CYCLE 91 val AUC teacher nodule3d=0.8790 | mean teacher 0.8790 student 0.8899 | best 0.8870 @ 63 | 4s
+	cycle 92/100 nodulemnist3d head=0 lr=2.72e-06 m=0.99801 w_cons=0.490 [19/19] loss 0.0855 cls 0.1528 cons 0.01538 | 401 img/s
+CYCLE 92 val AUC teacher nodule3d=0.8794 | mean teacher 0.8794 student 0.8907 | best 0.8870 @ 63 | 4s
+	cycle 93/100 nodulemnist3d head=0 lr=2.32e-06 m=0.99843 w_cons=0.492 [19/19] loss 0.0878 cls 0.1579 cons 0.01541 | 407 img/s
+CYCLE 93 val AUC teacher nodule3d=0.8795 | mean teacher 0.8795 student 0.8905 | best 0.8870 @ 63 | 4s
+	cycle 94/100 nodulemnist3d head=0 lr=1.97e-06 m=0.99880 w_cons=0.494 [19/19] loss 0.0989 cls 0.1796 cons 0.01633 | 404 img/s
+CYCLE 94 val AUC teacher nodule3d=0.8795 | mean teacher 0.8795 student 0.8923 | best 0.8870 @ 63 | 4s
+	cycle 95/100 nodulemnist3d head=0 lr=1.68e-06 m=0.99911 w_cons=0.496 [19/19] loss 0.0860 cls 0.1544 cons 0.01631 | 423 img/s
+CYCLE 95 val AUC teacher nodule3d=0.8799 | mean teacher 0.8799 student 0.8919 | best 0.8870 @ 63 | 4s
+	cycle 96/100 nodulemnist3d head=0 lr=1.43e-06 m=0.99938 w_cons=0.497 [19/19] loss 0.0901 cls 0.1634 cons 0.01583 | 397 img/s
+CYCLE 96 val AUC teacher nodule3d=0.8796 | mean teacher 0.8796 student 0.8917 | best 0.8870 @ 63 | 4s
+	cycle 97/100 nodulemnist3d head=0 lr=1.24e-06 m=0.99961 w_cons=0.498 [19/19] loss 0.0848 cls 0.1534 cons 0.01559 | 411 img/s
+CYCLE 97 val AUC teacher nodule3d=0.8790 | mean teacher 0.8790 student 0.8918 | best 0.8870 @ 63 | 4s
+	cycle 98/100 nodulemnist3d head=0 lr=1.11e-06 m=0.99978 w_cons=0.499 [19/19] loss 0.0874 cls 0.1586 cons 0.01585 | 417 img/s
+CYCLE 98 val AUC teacher nodule3d=0.8792 | mean teacher 0.8792 student 0.8902 | best 0.8870 @ 63 | 4s
+	cycle 99/100 nodulemnist3d head=0 lr=1.03e-06 m=0.99990 w_cons=0.500 [19/19] loss 0.0895 cls 0.1627 cons 0.01614 | 406 img/s
+CYCLE 99 val AUC teacher nodule3d=0.8791 | mean teacher 0.8791 student 0.8906 | best 0.8870 @ 63 | 4s
+	cycle 100/100 nodulemnist3d head=0 lr=1.00e-06 m=0.99998 w_cons=0.500 [19/19] loss 0.0869 cls 0.1573 cons 0.01641 | 405 img/s
+CYCLE 100 val AUC teacher nodule3d=0.8791 | mean teacher 0.8791 student 0.8901 | best 0.8870 @ 63 | 4s
+
+TEST (%)  AUC / ACC, delta vs single-dataset ViT-B/16 (10-seed mean)
+dataset                         teacher_best(c63)               teacher_last(c100)               student_last(c100)          single
+nodulemnist3d      88.02 ( +6.13)   86.77 ( +4.87)   87.74 ( +5.85)   85.81 ( +3.91)   83.31 ( +1.42)   85.16 ( +3.26)   81.89   81.90
+CYCLIC DONE in 536s this job; results in /scratch/nugra/medmnistplus_runs/cyclic/ablation3d_nodulemnist3d_seed115149041

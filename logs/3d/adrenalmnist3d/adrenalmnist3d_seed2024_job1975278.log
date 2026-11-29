@@ -1,0 +1,16 @@
+RUN dataset=adrenalmnist3d seed=2024 dim=3d node=sg040 gpu=NVIDIA A100-SXM4-80GB
+weights tag: augreg2_in21k_ft_in1k
+	Run Details: dataset=adrenalmnist3d size=28 patch=4 seed=2024 task=binary-class classes=2
+		Epoch 0: train loss 1.0945 | val loss 0.5027 ACC 0.7755 AUC 0.8457 | best epoch 0 | 14.8s
+		Epoch 1: train loss 0.5081 | val loss 0.4266 ACC 0.8469 AUC 0.8092 | best epoch 1 | 14.5s
+		Epoch 2: train loss 0.4281 | val loss 0.5640 ACC 0.7041 AUC 0.8026 | best epoch 1 | 14.5s
+		Epoch 3: train loss 0.4456 | val loss 0.4449 ACC 0.7653 AUC 0.7931 | best epoch 1 | 14.4s
+		Epoch 4: train loss 0.3984 | val loss 0.4467 ACC 0.8061 AUC 0.8044 | best epoch 1 | 14.5s
+		Epoch 5: train loss 0.3920 | val loss 0.4305 ACC 0.8469 AUC 0.8272 | best epoch 1 | 14.6s
+		Epoch 6: train loss 0.3912 | val loss 0.4359 ACC 0.7857 AUC 0.8158 | best epoch 1 | 14.4s
+	Early stopping!
+	Run the evaluation ...
+			ACC: 0.8120805369127517
+			AUC: 0.8008986772989052
+	Finished current run.
+	Elapsed time: 104.9s

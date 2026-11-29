@@ -1,0 +1,109 @@
+RUN dataset=dermamnist seed=2024 dim=2d node=sg011 gpu=NVIDIA A100-SXM4-80GB
+weights tag: augreg2_in21k_ft_in1k
+	Run Details:
+		Dataset: dermamnist
+		Image size: 224
+		Training procedure: endToEnd
+		Architecture: vit_base_patch16_224
+		Seed: 2024
+	Seed:
+	Start training ...
+	Create the model ...
+	Initialize the model for the given training procedure ...
+	Create the optimizer and the learning rate scheduler ...
+	Define the loss function ...
+	Initialize helper variables ...
+	Run the training for 100 epochs ...
+		Epoch 0 of 100:
+			 Train:
+			 Evaluate:
+			Train Loss: 0.8004140696742318
+			Val Loss: 0.5484646856784821
+			ACC: 0.7926221335992024
+			AUC: 0.9579852065694999
+			Current best Val Loss: 0.5484646856784821
+			Current best Epoch: 0
+			Elapsed time for epoch: 00:00:50.06
+		Epoch 1 of 100:
+			 Train:
+			 Evaluate:
+			Train Loss: 0.5055565032092008
+			Val Loss: 0.6921952813863754
+			ACC: 0.7577268195413759
+			AUC: 0.9562966084391356
+			Current best Val Loss: 0.5484646856784821
+			Current best Epoch: 0
+			Elapsed time for epoch: 00:00:49.51
+		Epoch 2 of 100:
+			 Train:
+			 Evaluate:
+			Train Loss: 0.36385416212407024
+			Val Loss: 0.4446350783109665
+			ACC: 0.8414755732801595
+			AUC: 0.9697363191819044
+			Current best Val Loss: 0.4446350783109665
+			Current best Epoch: 2
+			Elapsed time for epoch: 00:00:49.17
+		Epoch 3 of 100:
+			 Train:
+			 Evaluate:
+			Train Loss: 0.24346277754415166
+			Val Loss: 0.4676789939403534
+			ACC: 0.8374875373878365
+			AUC: 0.9702794639668679
+			Current best Val Loss: 0.4446350783109665
+			Current best Epoch: 2
+			Elapsed time for epoch: 00:00:49.78
+		Epoch 4 of 100:
+			 Train:
+			 Evaluate:
+			Train Loss: 0.1393515685065226
+			Val Loss: 0.5901245698332787
+			ACC: 0.8344965104685942
+			AUC: 0.9620212709271865
+			Current best Val Loss: 0.4446350783109665
+			Current best Epoch: 2
+			Elapsed time for epoch: 00:00:49.44
+		Epoch 5 of 100:
+			 Train:
+			 Evaluate:
+			Train Loss: 0.11514226482673125
+			Val Loss: 0.49705522507429123
+			ACC: 0.847457627118644
+			AUC: 0.9712872304812682
+			Current best Val Loss: 0.4446350783109665
+			Current best Epoch: 2
+			Elapsed time for epoch: 00:00:50.18
+		Epoch 6 of 100:
+			 Train:
+			 Evaluate:
+			Train Loss: 0.077391813327135
+			Val Loss: 0.6504198312759399
+			ACC: 0.8215353938185443
+			AUC: 0.9606386445721783
+			Current best Val Loss: 0.4446350783109665
+			Current best Epoch: 2
+			Elapsed time for epoch: 00:00:49.35
+		Epoch 7 of 100:
+			 Train:
+			 Evaluate:
+			Train Loss: 0.06368654965719378
+			Val Loss: 0.7691053003072739
+			ACC: 0.8215353938185443
+			AUC: 0.9560011452852507
+			Current best Val Loss: 0.4446350783109665
+			Current best Epoch: 2
+	Early stopping!
+	Save the trained model ...
+	Finished training.
+	Elapsed time for training: 00:06:39.36
+	Load the trained model ...
+/scratch/nugra/rethinking-model-prototyping-MedMNISTPlus/evaluate.py:64: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  checkpoint = torch.load(checkpoint_file, map_location='cpu')
+	Run the evaluation ...
+			ACC: 0.8289276807980049
+			AUC: 0.9627391567870199
+	Finished evaluation.
+	Elapsed time for evaluation: 00:00:06.16
+	Finished current run.
+	Elapsed time: 00:06:57.82

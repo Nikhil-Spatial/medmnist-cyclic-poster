@@ -1,0 +1,23 @@
+RUN dataset=vesselmnist3d seed=3407 dim=3d node=sg239 gpu=NVIDIA A100-SXM4-80GB
+weights tag: augreg2_in21k_ft_in1k
+	Run Details: dataset=vesselmnist3d size=28 patch=4 seed=3407 task=binary-class classes=2
+		Epoch 0: train loss 0.6226 | val loss 0.3586 ACC 0.8848 AUC 0.3381 | best epoch 0 | 17.1s
+		Epoch 1: train loss 0.3662 | val loss 0.3572 ACC 0.8848 AUC 0.7469 | best epoch 1 | 16.7s
+		Epoch 2: train loss 0.3568 | val loss 0.3578 ACC 0.8848 AUC 0.7278 | best epoch 1 | 16.6s
+		Epoch 3: train loss 0.3392 | val loss 0.3283 ACC 0.8848 AUC 0.7294 | best epoch 3 | 16.7s
+		Epoch 4: train loss 0.3267 | val loss 0.3304 ACC 0.8848 AUC 0.6304 | best epoch 3 | 16.6s
+		Epoch 5: train loss 0.3287 | val loss 0.3287 ACC 0.8848 AUC 0.7364 | best epoch 3 | 16.7s
+		Epoch 6: train loss 0.3087 | val loss 0.3205 ACC 0.8848 AUC 0.7302 | best epoch 6 | 16.6s
+		Epoch 7: train loss 0.3215 | val loss 0.3316 ACC 0.8848 AUC 0.7561 | best epoch 6 | 16.6s
+		Epoch 8: train loss 0.3202 | val loss 0.3185 ACC 0.8848 AUC 0.7552 | best epoch 8 | 16.6s
+		Epoch 9: train loss 0.2711 | val loss 0.3237 ACC 0.8848 AUC 0.7687 | best epoch 8 | 16.6s
+		Epoch 10: train loss 0.2614 | val loss 0.3529 ACC 0.8272 AUC 0.7851 | best epoch 8 | 16.7s
+		Epoch 11: train loss 0.2590 | val loss 0.3391 ACC 0.8168 AUC 0.7824 | best epoch 8 | 16.6s
+		Epoch 12: train loss 0.2035 | val loss 0.3639 ACC 0.8115 AUC 0.7329 | best epoch 8 | 16.6s
+		Epoch 13: train loss 0.1847 | val loss 0.3299 ACC 0.8691 AUC 0.7601 | best epoch 8 | 16.6s
+	Early stopping!
+	Run the evaluation ...
+			ACC: 0.887434554973822
+			AUC: 0.7618851615558757
+	Finished current run.
+	Elapsed time: 238.3s

@@ -1,0 +1,910 @@
+JOB 2461863 node=sg237 gpu=NVIDIA A100-SXM4-80GB start=Thu Nov 26 14:07:35 MST 2026
+CYCLIC RUN exp=ablation2d_octmnist seed=115149041 cycles=100 datasets=octmnist
+	output=/scratch/nugra/medmnistplus_runs/cyclic/ablation2d_octmnist_seed115149041
+	args={'data_path': '/scratch/nugra/medmnistplus_data', 'output_path': '/scratch/nugra/medmnistplus_runs/cyclic', 'dim': '2d', 'exp': 'ablation2d_octmnist', 'datasets': ['octmnist'], 'seed': 115149041, 'size': 224, 'size3d': 28, 'patch3d': 4, 'cycles': 100, 'warmup_cycles': 5, 'lr': 0.0001, 'warmup_lr': 1e-06, 'min_lr': 1e-06, 'weight_decay': 0.01, 'momentum_teacher': 0.9, 'projector_features': 1376, 'clip_grad': None, 'batch_size': 64, 'batch_size_eval': 256, 'workers': 8, 'device': 'cuda', 'amp': True, 'limit': 0, 'print_freq': 200, 'stop_after': 0, 'no_pretrained': False, 'smoke': False}
+	octmnist        multi-class                classes  4 train/val/test 97477/10832/1000
+	cycle 1/100 octmnist head=0 lr=1.00e-06 m=0.90000 w_cons=0.000 [200/1524] loss 0.5239 cls 0.5239 cons 0.93186 | 171 img/s
+	cycle 1/100 octmnist head=0 lr=1.00e-06 m=0.90000 w_cons=0.000 [400/1524] loss 0.3687 cls 0.3687 cons 1.47292 | 276 img/s
+	cycle 1/100 octmnist head=0 lr=1.00e-06 m=0.90000 w_cons=0.000 [600/1524] loss 0.3006 cls 0.3006 cons 1.74788 | 348 img/s
+	cycle 1/100 octmnist head=0 lr=1.00e-06 m=0.90000 w_cons=0.000 [800/1524] loss 0.2593 cls 0.2593 cons 1.90461 | 399 img/s
+	cycle 1/100 octmnist head=0 lr=1.00e-06 m=0.90000 w_cons=0.000 [1000/1524] loss 0.2318 cls 0.2318 cons 2.00621 | 438 img/s
+	cycle 1/100 octmnist head=0 lr=1.00e-06 m=0.90000 w_cons=0.000 [1200/1524] loss 0.2129 cls 0.2129 cons 2.07768 | 468 img/s
+	cycle 1/100 octmnist head=0 lr=1.00e-06 m=0.90000 w_cons=0.000 [1400/1524] loss 0.1994 cls 0.1994 cons 2.13408 | 492 img/s
+	cycle 1/100 octmnist head=0 lr=1.00e-06 m=0.90000 w_cons=0.000 [1524/1524] loss 0.1924 cls 0.1924 cons 2.16043 | 504 img/s
+CYCLE 1 val AUC teacher oct=0.7481 | mean teacher 0.7481 student 0.9945 | best 0.7481 @ 1 | 201s
+	cycle 2/100 octmnist head=0 lr=2.58e-05 m=0.90002 w_cons=0.000 [200/1524] loss 0.1707 cls 0.1706 cons 1.22472 | 708 img/s
+	cycle 2/100 octmnist head=0 lr=2.58e-05 m=0.90002 w_cons=0.000 [400/1524] loss 0.1443 cls 0.1441 cons 1.10124 | 712 img/s
+	cycle 2/100 octmnist head=0 lr=2.58e-05 m=0.90002 w_cons=0.000 [600/1524] loss 0.1343 cls 0.1342 cons 1.06012 | 713 img/s
+	cycle 2/100 octmnist head=0 lr=2.58e-05 m=0.90002 w_cons=0.000 [800/1524] loss 0.1282 cls 0.1281 cons 1.03196 | 714 img/s
+	cycle 2/100 octmnist head=0 lr=2.58e-05 m=0.90002 w_cons=0.000 [1000/1524] loss 0.1228 cls 0.1227 cons 1.01057 | 714 img/s
+	cycle 2/100 octmnist head=0 lr=2.58e-05 m=0.90002 w_cons=0.000 [1200/1524] loss 0.1200 cls 0.1199 cons 1.00133 | 714 img/s
+	cycle 2/100 octmnist head=0 lr=2.58e-05 m=0.90002 w_cons=0.000 [1400/1524] loss 0.1172 cls 0.1171 cons 0.99719 | 714 img/s
+	cycle 2/100 octmnist head=0 lr=2.58e-05 m=0.90002 w_cons=0.000 [1524/1524] loss 0.1152 cls 0.1151 cons 0.99689 | 714 img/s
+CYCLE 2 val AUC teacher oct=0.9154 | mean teacher 0.9154 student 0.9967 | best 0.9154 @ 2 | 144s
+	cycle 3/100 octmnist head=0 lr=5.05e-05 m=0.90010 w_cons=0.000 [200/1524] loss 0.1368 cls 0.1365 cons 0.89538 | 716 img/s
+	cycle 3/100 octmnist head=0 lr=5.05e-05 m=0.90010 w_cons=0.000 [400/1524] loss 0.1235 cls 0.1232 cons 0.87465 | 721 img/s
+	cycle 3/100 octmnist head=0 lr=5.05e-05 m=0.90010 w_cons=0.000 [600/1524] loss 0.1223 cls 0.1219 cons 0.85971 | 723 img/s
+	cycle 3/100 octmnist head=0 lr=5.05e-05 m=0.90010 w_cons=0.000 [800/1524] loss 0.1187 cls 0.1184 cons 0.85293 | 724 img/s
+	cycle 3/100 octmnist head=0 lr=5.05e-05 m=0.90010 w_cons=0.000 [1000/1524] loss 0.1152 cls 0.1148 cons 0.84342 | 725 img/s
+	cycle 3/100 octmnist head=0 lr=5.05e-05 m=0.90010 w_cons=0.000 [1200/1524] loss 0.1135 cls 0.1131 cons 0.84069 | 725 img/s
+	cycle 3/100 octmnist head=0 lr=5.05e-05 m=0.90010 w_cons=0.000 [1400/1524] loss 0.1132 cls 0.1129 cons 0.83416 | 725 img/s
+	cycle 3/100 octmnist head=0 lr=5.05e-05 m=0.90010 w_cons=0.000 [1524/1524] loss 0.1120 cls 0.1116 cons 0.83319 | 725 img/s
+CYCLE 3 val AUC teacher oct=0.9775 | mean teacher 0.9775 student 0.9954 | best 0.9775 @ 3 | 142s
+	cycle 4/100 octmnist head=0 lr=7.52e-05 m=0.90022 w_cons=0.001 [200/1524] loss 0.1168 cls 0.1162 cons 0.71628 | 710 img/s
+	cycle 4/100 octmnist head=0 lr=7.52e-05 m=0.90022 w_cons=0.001 [400/1524] loss 0.1167 cls 0.1160 cons 0.71248 | 714 img/s
+	cycle 4/100 octmnist head=0 lr=7.52e-05 m=0.90022 w_cons=0.001 [600/1524] loss 0.1200 cls 0.1193 cons 0.70383 | 716 img/s
+	cycle 4/100 octmnist head=0 lr=7.52e-05 m=0.90022 w_cons=0.001 [800/1524] loss 0.1211 cls 0.1204 cons 0.69725 | 716 img/s
+	cycle 4/100 octmnist head=0 lr=7.52e-05 m=0.90022 w_cons=0.001 [1000/1524] loss 0.1201 cls 0.1195 cons 0.69540 | 716 img/s
+	cycle 4/100 octmnist head=0 lr=7.52e-05 m=0.90022 w_cons=0.001 [1200/1524] loss 0.1202 cls 0.1196 cons 0.69276 | 716 img/s
+	cycle 4/100 octmnist head=0 lr=7.52e-05 m=0.90022 w_cons=0.001 [1400/1524] loss 0.1197 cls 0.1191 cons 0.69191 | 717 img/s
+	cycle 4/100 octmnist head=0 lr=7.52e-05 m=0.90022 w_cons=0.001 [1524/1524] loss 0.1189 cls 0.1183 cons 0.69059 | 717 img/s
+CYCLE 4 val AUC teacher oct=0.9915 | mean teacher 0.9915 student 0.9962 | best 0.9915 @ 4 | 143s
+	cycle 5/100 octmnist head=0 lr=1.00e-04 m=0.90039 w_cons=0.002 [200/1524] loss 0.1168 cls 0.1161 cons 0.46223 | 710 img/s
+	cycle 5/100 octmnist head=0 lr=1.00e-04 m=0.90039 w_cons=0.002 [400/1524] loss 0.1221 cls 0.1215 cons 0.45257 | 714 img/s
+	cycle 5/100 octmnist head=0 lr=1.00e-04 m=0.90039 w_cons=0.002 [600/1524] loss 0.1242 cls 0.1235 cons 0.44996 | 715 img/s
+	cycle 5/100 octmnist head=0 lr=1.00e-04 m=0.90039 w_cons=0.002 [800/1524] loss 0.1247 cls 0.1241 cons 0.44892 | 715 img/s
+	cycle 5/100 octmnist head=0 lr=1.00e-04 m=0.90039 w_cons=0.002 [1000/1524] loss 0.1242 cls 0.1236 cons 0.44644 | 716 img/s
+	cycle 5/100 octmnist head=0 lr=1.00e-04 m=0.90039 w_cons=0.002 [1200/1524] loss 0.1242 cls 0.1236 cons 0.44696 | 716 img/s
+	cycle 5/100 octmnist head=0 lr=1.00e-04 m=0.90039 w_cons=0.002 [1400/1524] loss 0.1248 cls 0.1242 cons 0.44521 | 717 img/s
+	cycle 5/100 octmnist head=0 lr=1.00e-04 m=0.90039 w_cons=0.002 [1524/1524] loss 0.1248 cls 0.1242 cons 0.44457 | 717 img/s
+CYCLE 5 val AUC teacher oct=0.9943 | mean teacher 0.9943 student 0.9910 | best 0.9943 @ 5 | 144s
+	cycle 6/100 octmnist head=0 lr=1.00e-04 m=0.90062 w_cons=0.003 [200/1524] loss 0.1579 cls 0.1575 cons 0.28782 | 712 img/s
+	cycle 6/100 octmnist head=0 lr=1.00e-04 m=0.90062 w_cons=0.003 [400/1524] loss 0.1404 cls 0.1399 cons 0.28250 | 715 img/s
+	cycle 6/100 octmnist head=0 lr=1.00e-04 m=0.90062 w_cons=0.003 [600/1524] loss 0.1331 cls 0.1327 cons 0.28072 | 717 img/s
+	cycle 6/100 octmnist head=0 lr=1.00e-04 m=0.90062 w_cons=0.003 [800/1524] loss 0.1294 cls 0.1290 cons 0.27646 | 718 img/s
+	cycle 6/100 octmnist head=0 lr=1.00e-04 m=0.90062 w_cons=0.003 [1000/1524] loss 0.1261 cls 0.1257 cons 0.27425 | 720 img/s
+	cycle 6/100 octmnist head=0 lr=1.00e-04 m=0.90062 w_cons=0.003 [1200/1524] loss 0.1238 cls 0.1233 cons 0.27104 | 720 img/s
+	cycle 6/100 octmnist head=0 lr=1.00e-04 m=0.90062 w_cons=0.003 [1400/1524] loss 0.1219 cls 0.1214 cons 0.26930 | 720 img/s
+	cycle 6/100 octmnist head=0 lr=1.00e-04 m=0.90062 w_cons=0.003 [1524/1524] loss 0.1219 cls 0.1214 cons 0.26739 | 719 img/s
+CYCLE 6 val AUC teacher oct=0.9954 | mean teacher 0.9954 student 0.9945 | best 0.9954 @ 6 | 143s
+	cycle 7/100 octmnist head=0 lr=9.99e-05 m=0.90089 w_cons=0.004 [200/1524] loss 0.1140 cls 0.1138 cons 0.15824 | 707 img/s
+	cycle 7/100 octmnist head=0 lr=9.99e-05 m=0.90089 w_cons=0.004 [400/1524] loss 0.1099 cls 0.1097 cons 0.15558 | 712 img/s
+	cycle 7/100 octmnist head=0 lr=9.99e-05 m=0.90089 w_cons=0.004 [600/1524] loss 0.1093 cls 0.1091 cons 0.15440 | 714 img/s
+	cycle 7/100 octmnist head=0 lr=9.99e-05 m=0.90089 w_cons=0.004 [800/1524] loss 0.1095 cls 0.1093 cons 0.15407 | 715 img/s
+	cycle 7/100 octmnist head=0 lr=9.99e-05 m=0.90089 w_cons=0.004 [1000/1524] loss 0.1111 cls 0.1109 cons 0.15429 | 716 img/s
+	cycle 7/100 octmnist head=0 lr=9.99e-05 m=0.90089 w_cons=0.004 [1200/1524] loss 0.1100 cls 0.1098 cons 0.15588 | 717 img/s
+	cycle 7/100 octmnist head=0 lr=9.99e-05 m=0.90089 w_cons=0.004 [1400/1524] loss 0.1106 cls 0.1104 cons 0.15598 | 717 img/s
+	cycle 7/100 octmnist head=0 lr=9.99e-05 m=0.90089 w_cons=0.004 [1524/1524] loss 0.1106 cls 0.1104 cons 0.15601 | 717 img/s
+CYCLE 7 val AUC teacher oct=0.9958 | mean teacher 0.9958 student 0.9940 | best 0.9958 @ 7 | 143s
+	cycle 8/100 octmnist head=0 lr=9.98e-05 m=0.90120 w_cons=0.006 [200/1524] loss 0.1099 cls 0.1098 cons 0.12046 | 710 img/s
+	cycle 8/100 octmnist head=0 lr=9.98e-05 m=0.90120 w_cons=0.006 [400/1524] loss 0.1099 cls 0.1098 cons 0.11754 | 714 img/s
+	cycle 8/100 octmnist head=0 lr=9.98e-05 m=0.90120 w_cons=0.006 [600/1524] loss 0.1093 cls 0.1093 cons 0.11617 | 715 img/s
+	cycle 8/100 octmnist head=0 lr=9.98e-05 m=0.90120 w_cons=0.006 [800/1524] loss 0.1083 cls 0.1082 cons 0.11716 | 716 img/s
+	cycle 8/100 octmnist head=0 lr=9.98e-05 m=0.90120 w_cons=0.006 [1000/1524] loss 0.1078 cls 0.1077 cons 0.11728 | 716 img/s
+	cycle 8/100 octmnist head=0 lr=9.98e-05 m=0.90120 w_cons=0.006 [1200/1524] loss 0.1058 cls 0.1057 cons 0.11766 | 717 img/s
+	cycle 8/100 octmnist head=0 lr=9.98e-05 m=0.90120 w_cons=0.006 [1400/1524] loss 0.1058 cls 0.1058 cons 0.11770 | 717 img/s
+	cycle 8/100 octmnist head=0 lr=9.98e-05 m=0.90120 w_cons=0.006 [1524/1524] loss 0.1059 cls 0.1059 cons 0.11720 | 717 img/s
+CYCLE 8 val AUC teacher oct=0.9960 | mean teacher 0.9960 student 0.9956 | best 0.9960 @ 8 | 143s
+	cycle 9/100 octmnist head=0 lr=9.96e-05 m=0.90157 w_cons=0.008 [200/1524] loss 0.1069 cls 0.1070 cons 0.09568 | 711 img/s
+	cycle 9/100 octmnist head=0 lr=9.96e-05 m=0.90157 w_cons=0.008 [400/1524] loss 0.1047 cls 0.1048 cons 0.09417 | 716 img/s
+	cycle 9/100 octmnist head=0 lr=9.96e-05 m=0.90157 w_cons=0.008 [600/1524] loss 0.1028 cls 0.1028 cons 0.09549 | 718 img/s
+	cycle 9/100 octmnist head=0 lr=9.96e-05 m=0.90157 w_cons=0.008 [800/1524] loss 0.1032 cls 0.1033 cons 0.09534 | 718 img/s
+	cycle 9/100 octmnist head=0 lr=9.96e-05 m=0.90157 w_cons=0.008 [1000/1524] loss 0.1018 cls 0.1018 cons 0.09604 | 717 img/s
+	cycle 9/100 octmnist head=0 lr=9.96e-05 m=0.90157 w_cons=0.008 [1200/1524] loss 0.1023 cls 0.1024 cons 0.09510 | 717 img/s
+	cycle 9/100 octmnist head=0 lr=9.96e-05 m=0.90157 w_cons=0.008 [1400/1524] loss 0.1019 cls 0.1020 cons 0.09448 | 717 img/s
+	cycle 9/100 octmnist head=0 lr=9.96e-05 m=0.90157 w_cons=0.008 [1524/1524] loss 0.1018 cls 0.1019 cons 0.09397 | 717 img/s
+CYCLE 9 val AUC teacher oct=0.9962 | mean teacher 0.9962 student 0.9947 | best 0.9962 @ 9 | 143s
+	cycle 10/100 octmnist head=0 lr=9.93e-05 m=0.90199 w_cons=0.010 [200/1524] loss 0.1036 cls 0.1039 cons 0.07306 | 715 img/s
+	cycle 10/100 octmnist head=0 lr=9.93e-05 m=0.90199 w_cons=0.010 [400/1524] loss 0.0989 cls 0.0992 cons 0.07740 | 717 img/s
+	cycle 10/100 octmnist head=0 lr=9.93e-05 m=0.90199 w_cons=0.010 [600/1524] loss 0.0982 cls 0.0984 cons 0.07576 | 718 img/s
+	cycle 10/100 octmnist head=0 lr=9.93e-05 m=0.90199 w_cons=0.010 [800/1524] loss 0.0960 cls 0.0962 cons 0.07625 | 718 img/s
+	cycle 10/100 octmnist head=0 lr=9.93e-05 m=0.90199 w_cons=0.010 [1000/1524] loss 0.0960 cls 0.0962 cons 0.07601 | 718 img/s
+	cycle 10/100 octmnist head=0 lr=9.93e-05 m=0.90199 w_cons=0.010 [1200/1524] loss 0.0960 cls 0.0962 cons 0.07506 | 719 img/s
+	cycle 10/100 octmnist head=0 lr=9.93e-05 m=0.90199 w_cons=0.010 [1400/1524] loss 0.0975 cls 0.0977 cons 0.07430 | 719 img/s
+	cycle 10/100 octmnist head=0 lr=9.93e-05 m=0.90199 w_cons=0.010 [1524/1524] loss 0.0971 cls 0.0973 cons 0.07465 | 720 img/s
+CYCLE 10 val AUC teacher oct=0.9963 | mean teacher 0.9963 student 0.9951 | best 0.9963 @ 10 | 143s
+	cycle 11/100 octmnist head=0 lr=9.90e-05 m=0.90245 w_cons=0.012 [200/1524] loss 0.0861 cls 0.0863 cons 0.06674 | 707 img/s
+	cycle 11/100 octmnist head=0 lr=9.90e-05 m=0.90245 w_cons=0.012 [400/1524] loss 0.0876 cls 0.0879 cons 0.06347 | 714 img/s
+	cycle 11/100 octmnist head=0 lr=9.90e-05 m=0.90245 w_cons=0.012 [600/1524] loss 0.0919 cls 0.0923 cons 0.06197 | 715 img/s
+	cycle 11/100 octmnist head=0 lr=9.90e-05 m=0.90245 w_cons=0.012 [800/1524] loss 0.0922 cls 0.0926 cons 0.06046 | 714 img/s
+	cycle 11/100 octmnist head=0 lr=9.90e-05 m=0.90245 w_cons=0.012 [1000/1524] loss 0.0927 cls 0.0931 cons 0.05976 | 714 img/s
+	cycle 11/100 octmnist head=0 lr=9.90e-05 m=0.90245 w_cons=0.012 [1200/1524] loss 0.0932 cls 0.0936 cons 0.05933 | 716 img/s
+	cycle 11/100 octmnist head=0 lr=9.90e-05 m=0.90245 w_cons=0.012 [1400/1524] loss 0.0933 cls 0.0937 cons 0.05929 | 717 img/s
+	cycle 11/100 octmnist head=0 lr=9.90e-05 m=0.90245 w_cons=0.012 [1524/1524] loss 0.0930 cls 0.0934 cons 0.05948 | 717 img/s
+CYCLE 11 val AUC teacher oct=0.9964 | mean teacher 0.9964 student 0.9956 | best 0.9964 @ 11 | 143s
+	cycle 12/100 octmnist head=0 lr=9.87e-05 m=0.90296 w_cons=0.015 [200/1524] loss 0.0864 cls 0.0870 cons 0.05222 | 712 img/s
+	cycle 12/100 octmnist head=0 lr=9.87e-05 m=0.90296 w_cons=0.015 [400/1524] loss 0.0835 cls 0.0839 cons 0.05246 | 716 img/s
+	cycle 12/100 octmnist head=0 lr=9.87e-05 m=0.90296 w_cons=0.015 [600/1524] loss 0.0856 cls 0.0862 cons 0.05140 | 719 img/s
+	cycle 12/100 octmnist head=0 lr=9.87e-05 m=0.90296 w_cons=0.015 [800/1524] loss 0.0869 cls 0.0875 cons 0.05098 | 721 img/s
+	cycle 12/100 octmnist head=0 lr=9.87e-05 m=0.90296 w_cons=0.015 [1000/1524] loss 0.0894 cls 0.0900 cons 0.05039 | 722 img/s
+	cycle 12/100 octmnist head=0 lr=9.87e-05 m=0.90296 w_cons=0.015 [1200/1524] loss 0.0895 cls 0.0901 cons 0.05013 | 723 img/s
+	cycle 12/100 octmnist head=0 lr=9.87e-05 m=0.90296 w_cons=0.015 [1400/1524] loss 0.0891 cls 0.0897 cons 0.04946 | 723 img/s
+	cycle 12/100 octmnist head=0 lr=9.87e-05 m=0.90296 w_cons=0.015 [1524/1524] loss 0.0891 cls 0.0897 cons 0.04950 | 723 img/s
+CYCLE 12 val AUC teacher oct=0.9965 | mean teacher 0.9965 student 0.9963 | best 0.9965 @ 12 | 142s
+	cycle 13/100 octmnist head=0 lr=9.83e-05 m=0.90351 w_cons=0.018 [200/1524] loss 0.0913 cls 0.0922 cons 0.04115 | 716 img/s
+	cycle 13/100 octmnist head=0 lr=9.83e-05 m=0.90351 w_cons=0.018 [400/1524] loss 0.0859 cls 0.0867 cons 0.04217 | 722 img/s
+	cycle 13/100 octmnist head=0 lr=9.83e-05 m=0.90351 w_cons=0.018 [600/1524] loss 0.0841 cls 0.0848 cons 0.04186 | 723 img/s
+	cycle 13/100 octmnist head=0 lr=9.83e-05 m=0.90351 w_cons=0.018 [800/1524] loss 0.0853 cls 0.0861 cons 0.04164 | 724 img/s
+	cycle 13/100 octmnist head=0 lr=9.83e-05 m=0.90351 w_cons=0.018 [1000/1524] loss 0.0869 cls 0.0877 cons 0.04096 | 723 img/s
+	cycle 13/100 octmnist head=0 lr=9.83e-05 m=0.90351 w_cons=0.018 [1200/1524] loss 0.0860 cls 0.0868 cons 0.04113 | 723 img/s
+	cycle 13/100 octmnist head=0 lr=9.83e-05 m=0.90351 w_cons=0.018 [1400/1524] loss 0.0864 cls 0.0872 cons 0.04061 | 723 img/s
+	cycle 13/100 octmnist head=0 lr=9.83e-05 m=0.90351 w_cons=0.018 [1524/1524] loss 0.0860 cls 0.0868 cons 0.04055 | 722 img/s
+CYCLE 13 val AUC teacher oct=0.9966 | mean teacher 0.9966 student 0.9962 | best 0.9966 @ 13 | 143s
+	cycle 14/100 octmnist head=0 lr=9.78e-05 m=0.90411 w_cons=0.021 [200/1524] loss 0.0872 cls 0.0884 cons 0.03330 | 713 img/s
+	cycle 14/100 octmnist head=0 lr=9.78e-05 m=0.90411 w_cons=0.021 [400/1524] loss 0.0828 cls 0.0839 cons 0.03384 | 716 img/s
+	cycle 14/100 octmnist head=0 lr=9.78e-05 m=0.90411 w_cons=0.021 [600/1524] loss 0.0831 cls 0.0842 cons 0.03403 | 718 img/s
+	cycle 14/100 octmnist head=0 lr=9.78e-05 m=0.90411 w_cons=0.021 [800/1524] loss 0.0837 cls 0.0847 cons 0.03470 | 719 img/s
+	cycle 14/100 octmnist head=0 lr=9.78e-05 m=0.90411 w_cons=0.021 [1000/1524] loss 0.0842 cls 0.0853 cons 0.03424 | 719 img/s
+	cycle 14/100 octmnist head=0 lr=9.78e-05 m=0.90411 w_cons=0.021 [1200/1524] loss 0.0841 cls 0.0851 cons 0.03510 | 719 img/s
+	cycle 14/100 octmnist head=0 lr=9.78e-05 m=0.90411 w_cons=0.021 [1400/1524] loss 0.0838 cls 0.0848 cons 0.03538 | 720 img/s
+	cycle 14/100 octmnist head=0 lr=9.78e-05 m=0.90411 w_cons=0.021 [1524/1524] loss 0.0836 cls 0.0847 cons 0.03579 | 720 img/s
+CYCLE 14 val AUC teacher oct=0.9968 | mean teacher 0.9968 student 0.9953 | best 0.9968 @ 14 | 143s
+	cycle 15/100 octmnist head=0 lr=9.73e-05 m=0.90476 w_cons=0.024 [200/1524] loss 0.0797 cls 0.0808 cons 0.03316 | 705 img/s
+	cycle 15/100 octmnist head=0 lr=9.73e-05 m=0.90476 w_cons=0.024 [400/1524] loss 0.0757 cls 0.0768 cons 0.03287 | 709 img/s
+	cycle 15/100 octmnist head=0 lr=9.73e-05 m=0.90476 w_cons=0.024 [600/1524] loss 0.0764 cls 0.0774 cons 0.03200 | 711 img/s
+	cycle 15/100 octmnist head=0 lr=9.73e-05 m=0.90476 w_cons=0.024 [800/1524] loss 0.0787 cls 0.0799 cons 0.03131 | 712 img/s
+	cycle 15/100 octmnist head=0 lr=9.73e-05 m=0.90476 w_cons=0.024 [1000/1524] loss 0.0783 cls 0.0795 cons 0.03075 | 715 img/s
+	cycle 15/100 octmnist head=0 lr=9.73e-05 m=0.90476 w_cons=0.024 [1200/1524] loss 0.0779 cls 0.0791 cons 0.03100 | 717 img/s
+	cycle 15/100 octmnist head=0 lr=9.73e-05 m=0.90476 w_cons=0.024 [1400/1524] loss 0.0783 cls 0.0794 cons 0.03104 | 718 img/s
+	cycle 15/100 octmnist head=0 lr=9.73e-05 m=0.90476 w_cons=0.024 [1524/1524] loss 0.0786 cls 0.0798 cons 0.03085 | 718 img/s
+CYCLE 15 val AUC teacher oct=0.9970 | mean teacher 0.9970 student 0.9967 | best 0.9970 @ 15 | 143s
+	cycle 16/100 octmnist head=0 lr=9.68e-05 m=0.90545 w_cons=0.027 [200/1524] loss 0.0753 cls 0.0766 cons 0.02962 | 715 img/s
+	cycle 16/100 octmnist head=0 lr=9.68e-05 m=0.90545 w_cons=0.027 [400/1524] loss 0.0764 cls 0.0777 cons 0.02829 | 721 img/s
+	cycle 16/100 octmnist head=0 lr=9.68e-05 m=0.90545 w_cons=0.027 [600/1524] loss 0.0766 cls 0.0780 cons 0.02761 | 723 img/s
+	cycle 16/100 octmnist head=0 lr=9.68e-05 m=0.90545 w_cons=0.027 [800/1524] loss 0.0772 cls 0.0786 cons 0.02692 | 724 img/s
+	cycle 16/100 octmnist head=0 lr=9.68e-05 m=0.90545 w_cons=0.027 [1000/1524] loss 0.0764 cls 0.0778 cons 0.02686 | 725 img/s
+	cycle 16/100 octmnist head=0 lr=9.68e-05 m=0.90545 w_cons=0.027 [1200/1524] loss 0.0754 cls 0.0767 cons 0.02687 | 725 img/s
+	cycle 16/100 octmnist head=0 lr=9.68e-05 m=0.90545 w_cons=0.027 [1400/1524] loss 0.0757 cls 0.0771 cons 0.02638 | 725 img/s
+	cycle 16/100 octmnist head=0 lr=9.68e-05 m=0.90545 w_cons=0.027 [1524/1524] loss 0.0759 cls 0.0772 cons 0.02626 | 724 img/s
+CYCLE 16 val AUC teacher oct=0.9970 | mean teacher 0.9970 student 0.9956 | best 0.9970 @ 16 | 142s
+	cycle 17/100 octmnist head=0 lr=9.62e-05 m=0.90618 w_cons=0.031 [200/1524] loss 0.0722 cls 0.0736 cons 0.02794 | 714 img/s
+	cycle 17/100 octmnist head=0 lr=9.62e-05 m=0.90618 w_cons=0.031 [400/1524] loss 0.0730 cls 0.0745 cons 0.02604 | 718 img/s
+	cycle 17/100 octmnist head=0 lr=9.62e-05 m=0.90618 w_cons=0.031 [600/1524] loss 0.0748 cls 0.0764 cons 0.02455 | 719 img/s
+	cycle 17/100 octmnist head=0 lr=9.62e-05 m=0.90618 w_cons=0.031 [800/1524] loss 0.0731 cls 0.0746 cons 0.02407 | 720 img/s
+	cycle 17/100 octmnist head=0 lr=9.62e-05 m=0.90618 w_cons=0.031 [1000/1524] loss 0.0739 cls 0.0755 cons 0.02349 | 720 img/s
+	cycle 17/100 octmnist head=0 lr=9.62e-05 m=0.90618 w_cons=0.031 [1200/1524] loss 0.0739 cls 0.0755 cons 0.02317 | 718 img/s
+	cycle 17/100 octmnist head=0 lr=9.62e-05 m=0.90618 w_cons=0.031 [1400/1524] loss 0.0745 cls 0.0761 cons 0.02267 | 686 img/s
+	cycle 17/100 octmnist head=0 lr=9.62e-05 m=0.90618 w_cons=0.031 [1524/1524] loss 0.0740 cls 0.0756 cons 0.02265 | 689 img/s
+CYCLE 17 val AUC teacher oct=0.9971 | mean teacher 0.9971 student 0.9970 | best 0.9971 @ 17 | 149s
+	cycle 18/100 octmnist head=0 lr=9.55e-05 m=0.90696 w_cons=0.035 [200/1524] loss 0.0702 cls 0.0720 cons 0.01935 | 711 img/s
+	cycle 18/100 octmnist head=0 lr=9.55e-05 m=0.90696 w_cons=0.035 [400/1524] loss 0.0692 cls 0.0710 cons 0.02008 | 715 img/s
+	cycle 18/100 octmnist head=0 lr=9.55e-05 m=0.90696 w_cons=0.035 [600/1524] loss 0.0696 cls 0.0714 cons 0.02089 | 716 img/s
+	cycle 18/100 octmnist head=0 lr=9.55e-05 m=0.90696 w_cons=0.035 [800/1524] loss 0.0695 cls 0.0712 cons 0.02047 | 717 img/s
+	cycle 18/100 octmnist head=0 lr=9.55e-05 m=0.90696 w_cons=0.035 [1000/1524] loss 0.0702 cls 0.0720 cons 0.02018 | 717 img/s
+	cycle 18/100 octmnist head=0 lr=9.55e-05 m=0.90696 w_cons=0.035 [1200/1524] loss 0.0708 cls 0.0726 cons 0.01983 | 717 img/s
+	cycle 18/100 octmnist head=0 lr=9.55e-05 m=0.90696 w_cons=0.035 [1400/1524] loss 0.0712 cls 0.0730 cons 0.01987 | 717 img/s
+	cycle 18/100 octmnist head=0 lr=9.55e-05 m=0.90696 w_cons=0.035 [1524/1524] loss 0.0716 cls 0.0734 cons 0.01986 | 717 img/s
+CYCLE 18 val AUC teacher oct=0.9972 | mean teacher 0.9972 student 0.9966 | best 0.9972 @ 18 | 143s
+	cycle 19/100 octmnist head=0 lr=9.48e-05 m=0.90778 w_cons=0.039 [200/1524] loss 0.0712 cls 0.0733 cons 0.01935 | 713 img/s
+	cycle 19/100 octmnist head=0 lr=9.48e-05 m=0.90778 w_cons=0.039 [400/1524] loss 0.0707 cls 0.0728 cons 0.01932 | 708 img/s
+	cycle 19/100 octmnist head=0 lr=9.48e-05 m=0.90778 w_cons=0.039 [600/1524] loss 0.0685 cls 0.0705 cons 0.01909 | 712 img/s
+	cycle 19/100 octmnist head=0 lr=9.48e-05 m=0.90778 w_cons=0.039 [800/1524] loss 0.0694 cls 0.0714 cons 0.01889 | 715 img/s
+	cycle 19/100 octmnist head=0 lr=9.48e-05 m=0.90778 w_cons=0.039 [1000/1524] loss 0.0694 cls 0.0714 cons 0.01888 | 716 img/s
+	cycle 19/100 octmnist head=0 lr=9.48e-05 m=0.90778 w_cons=0.039 [1200/1524] loss 0.0689 cls 0.0710 cons 0.01876 | 718 img/s
+	cycle 19/100 octmnist head=0 lr=9.48e-05 m=0.90778 w_cons=0.039 [1400/1524] loss 0.0684 cls 0.0704 cons 0.01858 | 718 img/s
+	cycle 19/100 octmnist head=0 lr=9.48e-05 m=0.90778 w_cons=0.039 [1524/1524] loss 0.0692 cls 0.0712 cons 0.01854 | 719 img/s
+CYCLE 19 val AUC teacher oct=0.9972 | mean teacher 0.9972 student 0.9968 | best 0.9972 @ 19 | 143s
+	cycle 20/100 octmnist head=0 lr=9.40e-05 m=0.90865 w_cons=0.043 [200/1524] loss 0.0619 cls 0.0639 cons 0.01811 | 713 img/s
+	cycle 20/100 octmnist head=0 lr=9.40e-05 m=0.90865 w_cons=0.043 [400/1524] loss 0.0656 cls 0.0677 cons 0.01837 | 717 img/s
+	cycle 20/100 octmnist head=0 lr=9.40e-05 m=0.90865 w_cons=0.043 [600/1524] loss 0.0660 cls 0.0681 cons 0.01784 | 719 img/s
+	cycle 20/100 octmnist head=0 lr=9.40e-05 m=0.90865 w_cons=0.043 [800/1524] loss 0.0662 cls 0.0684 cons 0.01740 | 720 img/s
+	cycle 20/100 octmnist head=0 lr=9.40e-05 m=0.90865 w_cons=0.043 [1000/1524] loss 0.0674 cls 0.0696 cons 0.01746 | 720 img/s
+	cycle 20/100 octmnist head=0 lr=9.40e-05 m=0.90865 w_cons=0.043 [1200/1524] loss 0.0669 cls 0.0691 cons 0.01745 | 721 img/s
+	cycle 20/100 octmnist head=0 lr=9.40e-05 m=0.90865 w_cons=0.043 [1400/1524] loss 0.0672 cls 0.0694 cons 0.01752 | 721 img/s
+	cycle 20/100 octmnist head=0 lr=9.40e-05 m=0.90865 w_cons=0.043 [1524/1524] loss 0.0670 cls 0.0693 cons 0.01750 | 721 img/s
+CYCLE 20 val AUC teacher oct=0.9974 | mean teacher 0.9974 student 0.9964 | best 0.9974 @ 20 | 143s
+	cycle 21/100 octmnist head=0 lr=9.32e-05 m=0.90955 w_cons=0.048 [200/1524] loss 0.0604 cls 0.0627 cons 0.01624 | 713 img/s
+	cycle 21/100 octmnist head=0 lr=9.32e-05 m=0.90955 w_cons=0.048 [400/1524] loss 0.0645 cls 0.0669 cons 0.01639 | 717 img/s
+	cycle 21/100 octmnist head=0 lr=9.32e-05 m=0.90955 w_cons=0.048 [600/1524] loss 0.0647 cls 0.0671 cons 0.01623 | 719 img/s
+	cycle 21/100 octmnist head=0 lr=9.32e-05 m=0.90955 w_cons=0.048 [800/1524] loss 0.0643 cls 0.0667 cons 0.01687 | 720 img/s
+	cycle 21/100 octmnist head=0 lr=9.32e-05 m=0.90955 w_cons=0.048 [1000/1524] loss 0.0637 cls 0.0661 cons 0.01672 | 721 img/s
+	cycle 21/100 octmnist head=0 lr=9.32e-05 m=0.90955 w_cons=0.048 [1200/1524] loss 0.0644 cls 0.0668 cons 0.01651 | 721 img/s
+	cycle 21/100 octmnist head=0 lr=9.32e-05 m=0.90955 w_cons=0.048 [1400/1524] loss 0.0647 cls 0.0671 cons 0.01647 | 722 img/s
+	cycle 21/100 octmnist head=0 lr=9.32e-05 m=0.90955 w_cons=0.048 [1524/1524] loss 0.0645 cls 0.0669 cons 0.01641 | 722 img/s
+CYCLE 21 val AUC teacher oct=0.9975 | mean teacher 0.9975 student 0.9969 | best 0.9975 @ 21 | 142s
+	cycle 22/100 octmnist head=0 lr=9.24e-05 m=0.91049 w_cons=0.052 [200/1524] loss 0.0561 cls 0.0584 cons 0.01566 | 715 img/s
+	cycle 22/100 octmnist head=0 lr=9.24e-05 m=0.91049 w_cons=0.052 [400/1524] loss 0.0589 cls 0.0613 cons 0.01582 | 719 img/s
+	cycle 22/100 octmnist head=0 lr=9.24e-05 m=0.91049 w_cons=0.052 [600/1524] loss 0.0592 cls 0.0616 cons 0.01563 | 721 img/s
+	cycle 22/100 octmnist head=0 lr=9.24e-05 m=0.91049 w_cons=0.052 [800/1524] loss 0.0599 cls 0.0624 cons 0.01554 | 722 img/s
+	cycle 22/100 octmnist head=0 lr=9.24e-05 m=0.91049 w_cons=0.052 [1000/1524] loss 0.0607 cls 0.0632 cons 0.01563 | 722 img/s
+	cycle 22/100 octmnist head=0 lr=9.24e-05 m=0.91049 w_cons=0.052 [1200/1524] loss 0.0612 cls 0.0638 cons 0.01559 | 723 img/s
+	cycle 22/100 octmnist head=0 lr=9.24e-05 m=0.91049 w_cons=0.052 [1400/1524] loss 0.0608 cls 0.0633 cons 0.01547 | 724 img/s
+	cycle 22/100 octmnist head=0 lr=9.24e-05 m=0.91049 w_cons=0.052 [1524/1524] loss 0.0618 cls 0.0643 cons 0.01544 | 724 img/s
+CYCLE 22 val AUC teacher oct=0.9976 | mean teacher 0.9976 student 0.9965 | best 0.9976 @ 22 | 142s
+	cycle 23/100 octmnist head=0 lr=9.15e-05 m=0.91147 w_cons=0.057 [200/1524] loss 0.0557 cls 0.0581 cons 0.01546 | 717 img/s
+	cycle 23/100 octmnist head=0 lr=9.15e-05 m=0.91147 w_cons=0.057 [400/1524] loss 0.0548 cls 0.0573 cons 0.01467 | 723 img/s
+	cycle 23/100 octmnist head=0 lr=9.15e-05 m=0.91147 w_cons=0.057 [600/1524] loss 0.0557 cls 0.0582 cons 0.01454 | 724 img/s
+	cycle 23/100 octmnist head=0 lr=9.15e-05 m=0.91147 w_cons=0.057 [800/1524] loss 0.0582 cls 0.0608 cons 0.01450 | 725 img/s
+	cycle 23/100 octmnist head=0 lr=9.15e-05 m=0.91147 w_cons=0.057 [1000/1524] loss 0.0590 cls 0.0617 cons 0.01434 | 726 img/s
+	cycle 23/100 octmnist head=0 lr=9.15e-05 m=0.91147 w_cons=0.057 [1200/1524] loss 0.0579 cls 0.0606 cons 0.01424 | 726 img/s
+	cycle 23/100 octmnist head=0 lr=9.15e-05 m=0.91147 w_cons=0.057 [1400/1524] loss 0.0585 cls 0.0612 cons 0.01443 | 726 img/s
+	cycle 23/100 octmnist head=0 lr=9.15e-05 m=0.91147 w_cons=0.057 [1524/1524] loss 0.0589 cls 0.0616 cons 0.01433 | 726 img/s
+CYCLE 23 val AUC teacher oct=0.9977 | mean teacher 0.9977 student 0.9972 | best 0.9977 @ 23 | 141s
+	cycle 24/100 octmnist head=0 lr=9.05e-05 m=0.91249 w_cons=0.062 [200/1524] loss 0.0541 cls 0.0568 cons 0.01377 | 714 img/s
+	cycle 24/100 octmnist head=0 lr=9.05e-05 m=0.91249 w_cons=0.062 [400/1524] loss 0.0565 cls 0.0594 cons 0.01390 | 718 img/s
+	cycle 24/100 octmnist head=0 lr=9.05e-05 m=0.91249 w_cons=0.062 [600/1524] loss 0.0574 cls 0.0603 cons 0.01393 | 720 img/s
+	cycle 24/100 octmnist head=0 lr=9.05e-05 m=0.91249 w_cons=0.062 [800/1524] loss 0.0565 cls 0.0593 cons 0.01412 | 720 img/s
+	cycle 24/100 octmnist head=0 lr=9.05e-05 m=0.91249 w_cons=0.062 [1000/1524] loss 0.0562 cls 0.0590 cons 0.01415 | 720 img/s
+	cycle 24/100 octmnist head=0 lr=9.05e-05 m=0.91249 w_cons=0.062 [1200/1524] loss 0.0572 cls 0.0601 cons 0.01425 | 721 img/s
+	cycle 24/100 octmnist head=0 lr=9.05e-05 m=0.91249 w_cons=0.062 [1400/1524] loss 0.0577 cls 0.0606 cons 0.01419 | 722 img/s
+	cycle 24/100 octmnist head=0 lr=9.05e-05 m=0.91249 w_cons=0.062 [1524/1524] loss 0.0579 cls 0.0608 cons 0.01416 | 722 img/s
+CYCLE 24 val AUC teacher oct=0.9977 | mean teacher 0.9977 student 0.9972 | best 0.9977 @ 24 | 143s
+	cycle 25/100 octmnist head=0 lr=8.96e-05 m=0.91355 w_cons=0.068 [200/1524] loss 0.0506 cls 0.0534 cons 0.01254 | 717 img/s
+	cycle 25/100 octmnist head=0 lr=8.96e-05 m=0.91355 w_cons=0.068 [400/1524] loss 0.0517 cls 0.0545 cons 0.01314 | 722 img/s
+	cycle 25/100 octmnist head=0 lr=8.96e-05 m=0.91355 w_cons=0.068 [600/1524] loss 0.0517 cls 0.0545 cons 0.01317 | 723 img/s
+	cycle 25/100 octmnist head=0 lr=8.96e-05 m=0.91355 w_cons=0.068 [800/1524] loss 0.0537 cls 0.0566 cons 0.01343 | 724 img/s
+	cycle 25/100 octmnist head=0 lr=8.96e-05 m=0.91355 w_cons=0.068 [1000/1524] loss 0.0539 cls 0.0569 cons 0.01348 | 725 img/s
+	cycle 25/100 octmnist head=0 lr=8.96e-05 m=0.91355 w_cons=0.068 [1200/1524] loss 0.0548 cls 0.0578 cons 0.01350 | 725 img/s
+	cycle 25/100 octmnist head=0 lr=8.96e-05 m=0.91355 w_cons=0.068 [1400/1524] loss 0.0549 cls 0.0580 cons 0.01348 | 725 img/s
+	cycle 25/100 octmnist head=0 lr=8.96e-05 m=0.91355 w_cons=0.068 [1524/1524] loss 0.0555 cls 0.0586 cons 0.01351 | 725 img/s
+CYCLE 25 val AUC teacher oct=0.9978 | mean teacher 0.9978 student 0.9970 | best 0.9978 @ 25 | 142s
+	cycle 26/100 octmnist head=0 lr=8.85e-05 m=0.91464 w_cons=0.073 [200/1524] loss 0.0554 cls 0.0588 cons 0.01255 | 712 img/s
+	cycle 26/100 octmnist head=0 lr=8.85e-05 m=0.91464 w_cons=0.073 [400/1524] loss 0.0541 cls 0.0574 cons 0.01282 | 716 img/s
+	cycle 26/100 octmnist head=0 lr=8.85e-05 m=0.91464 w_cons=0.073 [600/1524] loss 0.0544 cls 0.0577 cons 0.01295 | 718 img/s
+	cycle 26/100 octmnist head=0 lr=8.85e-05 m=0.91464 w_cons=0.073 [800/1524] loss 0.0540 cls 0.0572 cons 0.01301 | 719 img/s
+	cycle 26/100 octmnist head=0 lr=8.85e-05 m=0.91464 w_cons=0.073 [1000/1524] loss 0.0550 cls 0.0584 cons 0.01302 | 719 img/s
+	cycle 26/100 octmnist head=0 lr=8.85e-05 m=0.91464 w_cons=0.073 [1200/1524] loss 0.0545 cls 0.0578 cons 0.01300 | 720 img/s
+	cycle 26/100 octmnist head=0 lr=8.85e-05 m=0.91464 w_cons=0.073 [1400/1524] loss 0.0539 cls 0.0572 cons 0.01312 | 720 img/s
+	cycle 26/100 octmnist head=0 lr=8.85e-05 m=0.91464 w_cons=0.073 [1524/1524] loss 0.0536 cls 0.0568 cons 0.01310 | 720 img/s
+CYCLE 26 val AUC teacher oct=0.9979 | mean teacher 0.9979 student 0.9968 | best 0.9979 @ 26 | 143s
+	cycle 27/100 octmnist head=0 lr=8.75e-05 m=0.91577 w_cons=0.079 [200/1524] loss 0.0542 cls 0.0577 cons 0.01330 | 713 img/s
+	cycle 27/100 octmnist head=0 lr=8.75e-05 m=0.91577 w_cons=0.079 [400/1524] loss 0.0533 cls 0.0567 cons 0.01326 | 719 img/s
+	cycle 27/100 octmnist head=0 lr=8.75e-05 m=0.91577 w_cons=0.079 [600/1524] loss 0.0531 cls 0.0565 cons 0.01306 | 721 img/s
+	cycle 27/100 octmnist head=0 lr=8.75e-05 m=0.91577 w_cons=0.079 [800/1524] loss 0.0531 cls 0.0565 cons 0.01303 | 722 img/s
+	cycle 27/100 octmnist head=0 lr=8.75e-05 m=0.91577 w_cons=0.079 [1000/1524] loss 0.0540 cls 0.0575 cons 0.01309 | 723 img/s
+	cycle 27/100 octmnist head=0 lr=8.75e-05 m=0.91577 w_cons=0.079 [1200/1524] loss 0.0538 cls 0.0573 cons 0.01298 | 723 img/s
+	cycle 27/100 octmnist head=0 lr=8.75e-05 m=0.91577 w_cons=0.079 [1400/1524] loss 0.0534 cls 0.0568 cons 0.01302 | 723 img/s
+	cycle 27/100 octmnist head=0 lr=8.75e-05 m=0.91577 w_cons=0.079 [1524/1524] loss 0.0534 cls 0.0568 cons 0.01301 | 723 img/s
+CYCLE 27 val AUC teacher oct=0.9979 | mean teacher 0.9979 student 0.9964 | best 0.9979 @ 27 | 142s
+	cycle 28/100 octmnist head=0 lr=8.64e-05 m=0.91693 w_cons=0.085 [200/1524] loss 0.0539 cls 0.0576 cons 0.01343 | 713 img/s
+	cycle 28/100 octmnist head=0 lr=8.64e-05 m=0.91693 w_cons=0.085 [400/1524] loss 0.0517 cls 0.0553 cons 0.01260 | 717 img/s
+	cycle 28/100 octmnist head=0 lr=8.64e-05 m=0.91693 w_cons=0.085 [600/1524] loss 0.0499 cls 0.0534 cons 0.01207 | 720 img/s
+	cycle 28/100 octmnist head=0 lr=8.64e-05 m=0.91693 w_cons=0.085 [800/1524] loss 0.0488 cls 0.0522 cons 0.01194 | 721 img/s
+	cycle 28/100 octmnist head=0 lr=8.64e-05 m=0.91693 w_cons=0.085 [1000/1524] loss 0.0496 cls 0.0531 cons 0.01194 | 722 img/s
+	cycle 28/100 octmnist head=0 lr=8.64e-05 m=0.91693 w_cons=0.085 [1200/1524] loss 0.0502 cls 0.0537 cons 0.01184 | 722 img/s
+	cycle 28/100 octmnist head=0 lr=8.64e-05 m=0.91693 w_cons=0.085 [1400/1524] loss 0.0506 cls 0.0542 cons 0.01175 | 723 img/s
+	cycle 28/100 octmnist head=0 lr=8.64e-05 m=0.91693 w_cons=0.085 [1524/1524] loss 0.0507 cls 0.0543 cons 0.01180 | 723 img/s
+CYCLE 28 val AUC teacher oct=0.9980 | mean teacher 0.9980 student 0.9972 | best 0.9980 @ 28 | 142s
+	cycle 29/100 octmnist head=0 lr=8.52e-05 m=0.91813 w_cons=0.091 [200/1524] loss 0.0463 cls 0.0498 cons 0.01158 | 710 img/s
+	cycle 29/100 octmnist head=0 lr=8.52e-05 m=0.91813 w_cons=0.091 [400/1524] loss 0.0497 cls 0.0534 cons 0.01194 | 714 img/s
+	cycle 29/100 octmnist head=0 lr=8.52e-05 m=0.91813 w_cons=0.091 [600/1524] loss 0.0485 cls 0.0521 cons 0.01170 | 716 img/s
+	cycle 29/100 octmnist head=0 lr=8.52e-05 m=0.91813 w_cons=0.091 [800/1524] loss 0.0467 cls 0.0502 cons 0.01156 | 717 img/s
+	cycle 29/100 octmnist head=0 lr=8.52e-05 m=0.91813 w_cons=0.091 [1000/1524] loss 0.0471 cls 0.0506 cons 0.01163 | 717 img/s
+	cycle 29/100 octmnist head=0 lr=8.52e-05 m=0.91813 w_cons=0.091 [1200/1524] loss 0.0474 cls 0.0510 cons 0.01158 | 718 img/s
+	cycle 29/100 octmnist head=0 lr=8.52e-05 m=0.91813 w_cons=0.091 [1400/1524] loss 0.0480 cls 0.0516 cons 0.01168 | 718 img/s
+	cycle 29/100 octmnist head=0 lr=8.52e-05 m=0.91813 w_cons=0.091 [1524/1524] loss 0.0484 cls 0.0520 cons 0.01163 | 718 img/s
+CYCLE 29 val AUC teacher oct=0.9980 | mean teacher 0.9980 student 0.9974 | best 0.9980 @ 29 | 143s
+	cycle 30/100 octmnist head=0 lr=8.40e-05 m=0.91935 w_cons=0.097 [200/1524] loss 0.0420 cls 0.0453 cons 0.01042 | 712 img/s
+	cycle 30/100 octmnist head=0 lr=8.40e-05 m=0.91935 w_cons=0.097 [400/1524] loss 0.0430 cls 0.0464 cons 0.01116 | 716 img/s
+	cycle 30/100 octmnist head=0 lr=8.40e-05 m=0.91935 w_cons=0.097 [600/1524] loss 0.0451 cls 0.0487 cons 0.01131 | 717 img/s
+	cycle 30/100 octmnist head=0 lr=8.40e-05 m=0.91935 w_cons=0.097 [800/1524] loss 0.0461 cls 0.0498 cons 0.01133 | 718 img/s
+	cycle 30/100 octmnist head=0 lr=8.40e-05 m=0.91935 w_cons=0.097 [1000/1524] loss 0.0474 cls 0.0512 cons 0.01147 | 719 img/s
+	cycle 30/100 octmnist head=0 lr=8.40e-05 m=0.91935 w_cons=0.097 [1200/1524] loss 0.0470 cls 0.0508 cons 0.01136 | 719 img/s
+	cycle 30/100 octmnist head=0 lr=8.40e-05 m=0.91935 w_cons=0.097 [1400/1524] loss 0.0471 cls 0.0509 cons 0.01144 | 719 img/s
+	cycle 30/100 octmnist head=0 lr=8.40e-05 m=0.91935 w_cons=0.097 [1524/1524] loss 0.0468 cls 0.0506 cons 0.01142 | 719 img/s
+CYCLE 30 val AUC teacher oct=0.9980 | mean teacher 0.9980 student 0.9974 | best 0.9980 @ 30 | 143s
+	cycle 31/100 octmnist head=0 lr=8.28e-05 m=0.92061 w_cons=0.103 [200/1524] loss 0.0420 cls 0.0454 cons 0.01158 | 714 img/s
+	cycle 31/100 octmnist head=0 lr=8.28e-05 m=0.92061 w_cons=0.103 [400/1524] loss 0.0433 cls 0.0470 cons 0.01116 | 719 img/s
+	cycle 31/100 octmnist head=0 lr=8.28e-05 m=0.92061 w_cons=0.103 [600/1524] loss 0.0433 cls 0.0470 cons 0.01096 | 721 img/s
+	cycle 31/100 octmnist head=0 lr=8.28e-05 m=0.92061 w_cons=0.103 [800/1524] loss 0.0447 cls 0.0486 cons 0.01100 | 722 img/s
+	cycle 31/100 octmnist head=0 lr=8.28e-05 m=0.92061 w_cons=0.103 [1000/1524] loss 0.0458 cls 0.0498 cons 0.01111 | 723 img/s
+	cycle 31/100 octmnist head=0 lr=8.28e-05 m=0.92061 w_cons=0.103 [1200/1524] loss 0.0460 cls 0.0500 cons 0.01119 | 723 img/s
+	cycle 31/100 octmnist head=0 lr=8.28e-05 m=0.92061 w_cons=0.103 [1400/1524] loss 0.0460 cls 0.0500 cons 0.01119 | 723 img/s
+	cycle 31/100 octmnist head=0 lr=8.28e-05 m=0.92061 w_cons=0.103 [1524/1524] loss 0.0456 cls 0.0495 cons 0.01116 | 723 img/s
+CYCLE 31 val AUC teacher oct=0.9981 | mean teacher 0.9981 student 0.9969 | best 0.9981 @ 31 | 142s
+	cycle 32/100 octmnist head=0 lr=8.15e-05 m=0.92190 w_cons=0.109 [200/1524] loss 0.0450 cls 0.0492 cons 0.01069 | 715 img/s
+	cycle 32/100 octmnist head=0 lr=8.15e-05 m=0.92190 w_cons=0.109 [400/1524] loss 0.0448 cls 0.0490 cons 0.01040 | 720 img/s
+	cycle 32/100 octmnist head=0 lr=8.15e-05 m=0.92190 w_cons=0.109 [600/1524] loss 0.0450 cls 0.0493 cons 0.01062 | 722 img/s
+	cycle 32/100 octmnist head=0 lr=8.15e-05 m=0.92190 w_cons=0.109 [800/1524] loss 0.0455 cls 0.0497 cons 0.01088 | 722 img/s
+	cycle 32/100 octmnist head=0 lr=8.15e-05 m=0.92190 w_cons=0.109 [1000/1524] loss 0.0443 cls 0.0484 cons 0.01072 | 721 img/s
+	cycle 32/100 octmnist head=0 lr=8.15e-05 m=0.92190 w_cons=0.109 [1200/1524] loss 0.0443 cls 0.0484 cons 0.01075 | 721 img/s
+	cycle 32/100 octmnist head=0 lr=8.15e-05 m=0.92190 w_cons=0.109 [1400/1524] loss 0.0442 cls 0.0483 cons 0.01074 | 721 img/s
+	cycle 32/100 octmnist head=0 lr=8.15e-05 m=0.92190 w_cons=0.109 [1524/1524] loss 0.0441 cls 0.0482 cons 0.01077 | 720 img/s
+CYCLE 32 val AUC teacher oct=0.9981 | mean teacher 0.9981 student 0.9974 | best 0.9981 @ 32 | 143s
+	cycle 33/100 octmnist head=0 lr=8.03e-05 m=0.92321 w_cons=0.116 [200/1524] loss 0.0422 cls 0.0463 cons 0.01101 | 713 img/s
+	cycle 33/100 octmnist head=0 lr=8.03e-05 m=0.92321 w_cons=0.116 [400/1524] loss 0.0424 cls 0.0465 cons 0.01074 | 717 img/s
+	cycle 33/100 octmnist head=0 lr=8.03e-05 m=0.92321 w_cons=0.116 [600/1524] loss 0.0437 cls 0.0481 cons 0.01082 | 718 img/s
+	cycle 33/100 octmnist head=0 lr=8.03e-05 m=0.92321 w_cons=0.116 [800/1524] loss 0.0430 cls 0.0473 cons 0.01071 | 719 img/s
+	cycle 33/100 octmnist head=0 lr=8.03e-05 m=0.92321 w_cons=0.116 [1000/1524] loss 0.0432 cls 0.0475 cons 0.01063 | 719 img/s
+	cycle 33/100 octmnist head=0 lr=8.03e-05 m=0.92321 w_cons=0.116 [1200/1524] loss 0.0435 cls 0.0478 cons 0.01053 | 720 img/s
+	cycle 33/100 octmnist head=0 lr=8.03e-05 m=0.92321 w_cons=0.116 [1400/1524] loss 0.0423 cls 0.0465 cons 0.01043 | 720 img/s
+	cycle 33/100 octmnist head=0 lr=8.03e-05 m=0.92321 w_cons=0.116 [1524/1524] loss 0.0425 cls 0.0467 cons 0.01042 | 720 img/s
+CYCLE 33 val AUC teacher oct=0.9981 | mean teacher 0.9981 student 0.9979 | best 0.9981 @ 33 | 143s
+	cycle 34/100 octmnist head=0 lr=7.89e-05 m=0.92455 w_cons=0.123 [200/1524] loss 0.0435 cls 0.0481 cons 0.01063 | 712 img/s
+	cycle 34/100 octmnist head=0 lr=7.89e-05 m=0.92455 w_cons=0.123 [400/1524] loss 0.0401 cls 0.0443 cons 0.01039 | 717 img/s
+	cycle 34/100 octmnist head=0 lr=7.89e-05 m=0.92455 w_cons=0.123 [600/1524] loss 0.0419 cls 0.0464 cons 0.01029 | 718 img/s
+	cycle 34/100 octmnist head=0 lr=7.89e-05 m=0.92455 w_cons=0.123 [800/1524] loss 0.0415 cls 0.0459 cons 0.01013 | 719 img/s
+	cycle 34/100 octmnist head=0 lr=7.89e-05 m=0.92455 w_cons=0.123 [1000/1524] loss 0.0410 cls 0.0453 cons 0.01009 | 719 img/s
+	cycle 34/100 octmnist head=0 lr=7.89e-05 m=0.92455 w_cons=0.123 [1200/1524] loss 0.0406 cls 0.0449 cons 0.01007 | 720 img/s
+	cycle 34/100 octmnist head=0 lr=7.89e-05 m=0.92455 w_cons=0.123 [1400/1524] loss 0.0404 cls 0.0446 cons 0.01006 | 720 img/s
+	cycle 34/100 octmnist head=0 lr=7.89e-05 m=0.92455 w_cons=0.123 [1524/1524] loss 0.0408 cls 0.0451 cons 0.01007 | 720 img/s
+CYCLE 34 val AUC teacher oct=0.9981 | mean teacher 0.9981 student 0.9976 | best 0.9981 @ 34 | 143s
+	cycle 35/100 octmnist head=0 lr=7.76e-05 m=0.92591 w_cons=0.130 [200/1524] loss 0.0377 cls 0.0419 cons 0.00982 | 713 img/s
+	cycle 35/100 octmnist head=0 lr=7.76e-05 m=0.92591 w_cons=0.130 [400/1524] loss 0.0383 cls 0.0426 cons 0.01010 | 717 img/s
+	cycle 35/100 octmnist head=0 lr=7.76e-05 m=0.92591 w_cons=0.130 [600/1524] loss 0.0377 cls 0.0418 cons 0.00995 | 718 img/s
+	cycle 35/100 octmnist head=0 lr=7.76e-05 m=0.92591 w_cons=0.130 [800/1524] loss 0.0387 cls 0.0430 cons 0.01002 | 719 img/s
+	cycle 35/100 octmnist head=0 lr=7.76e-05 m=0.92591 w_cons=0.130 [1000/1524] loss 0.0387 cls 0.0430 cons 0.00999 | 719 img/s
+	cycle 35/100 octmnist head=0 lr=7.76e-05 m=0.92591 w_cons=0.130 [1200/1524] loss 0.0379 cls 0.0420 cons 0.00985 | 720 img/s
+	cycle 35/100 octmnist head=0 lr=7.76e-05 m=0.92591 w_cons=0.130 [1400/1524] loss 0.0382 cls 0.0425 cons 0.00983 | 720 img/s
+	cycle 35/100 octmnist head=0 lr=7.76e-05 m=0.92591 w_cons=0.130 [1524/1524] loss 0.0388 cls 0.0431 cons 0.00987 | 720 img/s
+CYCLE 35 val AUC teacher oct=0.9982 | mean teacher 0.9982 student 0.9975 | best 0.9982 @ 35 | 143s
+	cycle 36/100 octmnist head=0 lr=7.62e-05 m=0.92730 w_cons=0.137 [200/1524] loss 0.0369 cls 0.0412 cons 0.00977 | 712 img/s
+	cycle 36/100 octmnist head=0 lr=7.62e-05 m=0.92730 w_cons=0.137 [400/1524] loss 0.0357 cls 0.0398 cons 0.00958 | 716 img/s
+	cycle 36/100 octmnist head=0 lr=7.62e-05 m=0.92730 w_cons=0.137 [600/1524] loss 0.0349 cls 0.0389 cons 0.00947 | 717 img/s
+	cycle 36/100 octmnist head=0 lr=7.62e-05 m=0.92730 w_cons=0.137 [800/1524] loss 0.0365 cls 0.0408 cons 0.00962 | 717 img/s
+	cycle 36/100 octmnist head=0 lr=7.62e-05 m=0.92730 w_cons=0.137 [1000/1524] loss 0.0369 cls 0.0411 cons 0.00972 | 718 img/s
+	cycle 36/100 octmnist head=0 lr=7.62e-05 m=0.92730 w_cons=0.137 [1200/1524] loss 0.0376 cls 0.0420 cons 0.00971 | 718 img/s
+	cycle 36/100 octmnist head=0 lr=7.62e-05 m=0.92730 w_cons=0.137 [1400/1524] loss 0.0378 cls 0.0422 cons 0.00963 | 718 img/s
+	cycle 36/100 octmnist head=0 lr=7.62e-05 m=0.92730 w_cons=0.137 [1524/1524] loss 0.0378 cls 0.0422 cons 0.00963 | 718 img/s
+CYCLE 36 val AUC teacher oct=0.9982 | mean teacher 0.9982 student 0.9972 | best 0.9982 @ 36 | 144s
+	cycle 37/100 octmnist head=0 lr=7.48e-05 m=0.92871 w_cons=0.144 [200/1524] loss 0.0383 cls 0.0431 cons 0.00998 | 712 img/s
+	cycle 37/100 octmnist head=0 lr=7.48e-05 m=0.92871 w_cons=0.144 [400/1524] loss 0.0356 cls 0.0400 cons 0.00949 | 716 img/s
+	cycle 37/100 octmnist head=0 lr=7.48e-05 m=0.92871 w_cons=0.144 [600/1524] loss 0.0361 cls 0.0406 cons 0.00940 | 717 img/s
+	cycle 37/100 octmnist head=0 lr=7.48e-05 m=0.92871 w_cons=0.144 [800/1524] loss 0.0365 cls 0.0410 cons 0.00952 | 718 img/s
+	cycle 37/100 octmnist head=0 lr=7.48e-05 m=0.92871 w_cons=0.144 [1000/1524] loss 0.0361 cls 0.0406 cons 0.00944 | 718 img/s
+	cycle 37/100 octmnist head=0 lr=7.48e-05 m=0.92871 w_cons=0.144 [1200/1524] loss 0.0361 cls 0.0405 cons 0.00945 | 719 img/s
+	cycle 37/100 octmnist head=0 lr=7.48e-05 m=0.92871 w_cons=0.144 [1400/1524] loss 0.0361 cls 0.0406 cons 0.00939 | 719 img/s
+	cycle 37/100 octmnist head=0 lr=7.48e-05 m=0.92871 w_cons=0.144 [1524/1524] loss 0.0362 cls 0.0407 cons 0.00938 | 719 img/s
+CYCLE 37 val AUC teacher oct=0.9982 | mean teacher 0.9982 student 0.9972 | best 0.9982 @ 37 | 143s
+	cycle 38/100 octmnist head=0 lr=7.33e-05 m=0.93014 w_cons=0.151 [200/1524] loss 0.0396 cls 0.0449 cons 0.00937 | 715 img/s
+	cycle 38/100 octmnist head=0 lr=7.33e-05 m=0.93014 w_cons=0.151 [400/1524] loss 0.0369 cls 0.0418 cons 0.00921 | 719 img/s
+	cycle 38/100 octmnist head=0 lr=7.33e-05 m=0.93014 w_cons=0.151 [600/1524] loss 0.0354 cls 0.0401 cons 0.00906 | 720 img/s
+	cycle 38/100 octmnist head=0 lr=7.33e-05 m=0.93014 w_cons=0.151 [800/1524] loss 0.0360 cls 0.0408 cons 0.00917 | 721 img/s
+	cycle 38/100 octmnist head=0 lr=7.33e-05 m=0.93014 w_cons=0.151 [1000/1524] loss 0.0352 cls 0.0398 cons 0.00905 | 722 img/s
+	cycle 38/100 octmnist head=0 lr=7.33e-05 m=0.93014 w_cons=0.151 [1200/1524] loss 0.0346 cls 0.0391 cons 0.00900 | 722 img/s
+	cycle 38/100 octmnist head=0 lr=7.33e-05 m=0.93014 w_cons=0.151 [1400/1524] loss 0.0351 cls 0.0397 cons 0.00910 | 722 img/s
+	cycle 38/100 octmnist head=0 lr=7.33e-05 m=0.93014 w_cons=0.151 [1524/1524] loss 0.0352 cls 0.0398 cons 0.00911 | 722 img/s
+CYCLE 38 val AUC teacher oct=0.9982 | mean teacher 0.9982 student 0.9974 | best 0.9982 @ 38 | 142s
+	cycle 39/100 octmnist head=0 lr=7.19e-05 m=0.93159 w_cons=0.158 [200/1524] loss 0.0337 cls 0.0384 cons 0.00854 | 712 img/s
+	cycle 39/100 octmnist head=0 lr=7.19e-05 m=0.93159 w_cons=0.158 [400/1524] loss 0.0332 cls 0.0377 cons 0.00895 | 717 img/s
+	cycle 39/100 octmnist head=0 lr=7.19e-05 m=0.93159 w_cons=0.158 [600/1524] loss 0.0335 cls 0.0381 cons 0.00910 | 718 img/s
+	cycle 39/100 octmnist head=0 lr=7.19e-05 m=0.93159 w_cons=0.158 [800/1524] loss 0.0328 cls 0.0373 cons 0.00895 | 719 img/s
+	cycle 39/100 octmnist head=0 lr=7.19e-05 m=0.93159 w_cons=0.158 [1000/1524] loss 0.0325 cls 0.0369 cons 0.00901 | 719 img/s
+	cycle 39/100 octmnist head=0 lr=7.19e-05 m=0.93159 w_cons=0.158 [1200/1524] loss 0.0325 cls 0.0369 cons 0.00890 | 720 img/s
+	cycle 39/100 octmnist head=0 lr=7.19e-05 m=0.93159 w_cons=0.158 [1400/1524] loss 0.0326 cls 0.0371 cons 0.00885 | 720 img/s
+	cycle 39/100 octmnist head=0 lr=7.19e-05 m=0.93159 w_cons=0.158 [1524/1524] loss 0.0327 cls 0.0371 cons 0.00883 | 720 img/s
+CYCLE 39 val AUC teacher oct=0.9982 | mean teacher 0.9982 student 0.9970 | best 0.9982 @ 39 | 143s
+	cycle 40/100 octmnist head=0 lr=7.04e-05 m=0.93306 w_cons=0.165 [200/1524] loss 0.0269 cls 0.0306 cons 0.00819 | 713 img/s
+	cycle 40/100 octmnist head=0 lr=7.04e-05 m=0.93306 w_cons=0.165 [400/1524] loss 0.0292 cls 0.0334 cons 0.00823 | 717 img/s
+	cycle 40/100 octmnist head=0 lr=7.04e-05 m=0.93306 w_cons=0.165 [600/1524] loss 0.0298 cls 0.0341 cons 0.00832 | 718 img/s
+	cycle 40/100 octmnist head=0 lr=7.04e-05 m=0.93306 w_cons=0.165 [800/1524] loss 0.0294 cls 0.0336 cons 0.00839 | 719 img/s
+	cycle 40/100 octmnist head=0 lr=7.04e-05 m=0.93306 w_cons=0.165 [1000/1524] loss 0.0308 cls 0.0352 cons 0.00854 | 719 img/s
+	cycle 40/100 octmnist head=0 lr=7.04e-05 m=0.93306 w_cons=0.165 [1200/1524] loss 0.0311 cls 0.0355 cons 0.00857 | 720 img/s
+	cycle 40/100 octmnist head=0 lr=7.04e-05 m=0.93306 w_cons=0.165 [1400/1524] loss 0.0309 cls 0.0353 cons 0.00857 | 720 img/s
+	cycle 40/100 octmnist head=0 lr=7.04e-05 m=0.93306 w_cons=0.165 [1524/1524] loss 0.0316 cls 0.0362 cons 0.00863 | 720 img/s
+CYCLE 40 val AUC teacher oct=0.9982 | mean teacher 0.9982 student 0.9974 | best 0.9982 @ 40 | 143s
+	cycle 41/100 octmnist head=0 lr=6.89e-05 m=0.93455 w_cons=0.173 [200/1524] loss 0.0300 cls 0.0345 cons 0.00851 | 711 img/s
+	cycle 41/100 octmnist head=0 lr=6.89e-05 m=0.93455 w_cons=0.173 [400/1524] loss 0.0282 cls 0.0324 cons 0.00836 | 717 img/s
+	cycle 41/100 octmnist head=0 lr=6.89e-05 m=0.93455 w_cons=0.173 [600/1524] loss 0.0307 cls 0.0353 cons 0.00849 | 719 img/s
+	cycle 41/100 octmnist head=0 lr=6.89e-05 m=0.93455 w_cons=0.173 [800/1524] loss 0.0313 cls 0.0360 cons 0.00854 | 720 img/s
+	cycle 41/100 octmnist head=0 lr=6.89e-05 m=0.93455 w_cons=0.173 [1000/1524] loss 0.0313 cls 0.0360 cons 0.00847 | 720 img/s
+	cycle 41/100 octmnist head=0 lr=6.89e-05 m=0.93455 w_cons=0.173 [1200/1524] loss 0.0316 cls 0.0364 cons 0.00846 | 721 img/s
+	cycle 41/100 octmnist head=0 lr=6.89e-05 m=0.93455 w_cons=0.173 [1400/1524] loss 0.0314 cls 0.0362 cons 0.00844 | 721 img/s
+	cycle 41/100 octmnist head=0 lr=6.89e-05 m=0.93455 w_cons=0.173 [1524/1524] loss 0.0315 cls 0.0363 cons 0.00846 | 721 img/s
+CYCLE 41 val AUC teacher oct=0.9983 | mean teacher 0.9983 student 0.9972 | best 0.9983 @ 41 | 143s
+	cycle 42/100 octmnist head=0 lr=6.73e-05 m=0.93605 w_cons=0.180 [200/1524] loss 0.0298 cls 0.0346 cons 0.00818 | 714 img/s
+	cycle 42/100 octmnist head=0 lr=6.73e-05 m=0.93605 w_cons=0.180 [400/1524] loss 0.0303 cls 0.0351 cons 0.00829 | 718 img/s
+	cycle 42/100 octmnist head=0 lr=6.73e-05 m=0.93605 w_cons=0.180 [600/1524] loss 0.0303 cls 0.0352 cons 0.00818 | 719 img/s
+	cycle 42/100 octmnist head=0 lr=6.73e-05 m=0.93605 w_cons=0.180 [800/1524] loss 0.0305 cls 0.0354 cons 0.00824 | 720 img/s
+	cycle 42/100 octmnist head=0 lr=6.73e-05 m=0.93605 w_cons=0.180 [1000/1524] loss 0.0302 cls 0.0350 cons 0.00814 | 720 img/s
+	cycle 42/100 octmnist head=0 lr=6.73e-05 m=0.93605 w_cons=0.180 [1200/1524] loss 0.0298 cls 0.0346 cons 0.00802 | 720 img/s
+	cycle 42/100 octmnist head=0 lr=6.73e-05 m=0.93605 w_cons=0.180 [1400/1524] loss 0.0297 cls 0.0345 cons 0.00802 | 720 img/s
+	cycle 42/100 octmnist head=0 lr=6.73e-05 m=0.93605 w_cons=0.180 [1524/1524] loss 0.0294 cls 0.0341 cons 0.00799 | 720 img/s
+CYCLE 42 val AUC teacher oct=0.9983 | mean teacher 0.9983 student 0.9969 | best 0.9983 @ 42 | 144s
+	cycle 43/100 octmnist head=0 lr=6.58e-05 m=0.93757 w_cons=0.188 [200/1524] loss 0.0291 cls 0.0341 cons 0.00771 | 713 img/s
+	cycle 43/100 octmnist head=0 lr=6.58e-05 m=0.93757 w_cons=0.188 [400/1524] loss 0.0286 cls 0.0335 cons 0.00788 | 717 img/s
+	cycle 43/100 octmnist head=0 lr=6.58e-05 m=0.93757 w_cons=0.188 [600/1524] loss 0.0288 cls 0.0336 cons 0.00791 | 718 img/s
+	cycle 43/100 octmnist head=0 lr=6.58e-05 m=0.93757 w_cons=0.188 [800/1524] loss 0.0292 cls 0.0341 cons 0.00790 | 719 img/s
+	cycle 43/100 octmnist head=0 lr=6.58e-05 m=0.93757 w_cons=0.188 [1000/1524] loss 0.0292 cls 0.0341 cons 0.00795 | 719 img/s
+	cycle 43/100 octmnist head=0 lr=6.58e-05 m=0.93757 w_cons=0.188 [1200/1524] loss 0.0287 cls 0.0335 cons 0.00784 | 720 img/s
+	cycle 43/100 octmnist head=0 lr=6.58e-05 m=0.93757 w_cons=0.188 [1400/1524] loss 0.0285 cls 0.0333 cons 0.00788 | 720 img/s
+	cycle 43/100 octmnist head=0 lr=6.58e-05 m=0.93757 w_cons=0.188 [1524/1524] loss 0.0291 cls 0.0340 cons 0.00791 | 720 img/s
+CYCLE 43 val AUC teacher oct=0.9983 | mean teacher 0.9983 student 0.9971 | best 0.9983 @ 43 | 143s
+	cycle 44/100 octmnist head=0 lr=6.42e-05 m=0.93909 w_cons=0.195 [200/1524] loss 0.0270 cls 0.0317 cons 0.00784 | 712 img/s
+	cycle 44/100 octmnist head=0 lr=6.42e-05 m=0.93909 w_cons=0.195 [400/1524] loss 0.0272 cls 0.0320 cons 0.00766 | 716 img/s
+	cycle 44/100 octmnist head=0 lr=6.42e-05 m=0.93909 w_cons=0.195 [600/1524] loss 0.0278 cls 0.0327 cons 0.00770 | 719 img/s
+	cycle 44/100 octmnist head=0 lr=6.42e-05 m=0.93909 w_cons=0.195 [800/1524] loss 0.0280 cls 0.0329 cons 0.00771 | 719 img/s
+	cycle 44/100 octmnist head=0 lr=6.42e-05 m=0.93909 w_cons=0.195 [1000/1524] loss 0.0271 cls 0.0318 cons 0.00760 | 718 img/s
+	cycle 44/100 octmnist head=0 lr=6.42e-05 m=0.93909 w_cons=0.195 [1200/1524] loss 0.0269 cls 0.0316 cons 0.00750 | 718 img/s
+	cycle 44/100 octmnist head=0 lr=6.42e-05 m=0.93909 w_cons=0.195 [1400/1524] loss 0.0268 cls 0.0316 cons 0.00745 | 717 img/s
+	cycle 44/100 octmnist head=0 lr=6.42e-05 m=0.93909 w_cons=0.195 [1524/1524] loss 0.0271 cls 0.0318 cons 0.00746 | 717 img/s
+CYCLE 44 val AUC teacher oct=0.9983 | mean teacher 0.9983 student 0.9972 | best 0.9983 @ 44 | 143s
+	cycle 45/100 octmnist head=0 lr=6.27e-05 m=0.94063 w_cons=0.203 [200/1524] loss 0.0244 cls 0.0288 cons 0.00714 | 706 img/s
+	cycle 45/100 octmnist head=0 lr=6.27e-05 m=0.94063 w_cons=0.203 [400/1524] loss 0.0264 cls 0.0312 cons 0.00731 | 711 img/s
+	cycle 45/100 octmnist head=0 lr=6.27e-05 m=0.94063 w_cons=0.203 [600/1524] loss 0.0267 cls 0.0316 cons 0.00745 | 712 img/s
+	cycle 45/100 octmnist head=0 lr=6.27e-05 m=0.94063 w_cons=0.203 [800/1524] loss 0.0259 cls 0.0307 cons 0.00741 | 713 img/s
+	cycle 45/100 octmnist head=0 lr=6.27e-05 m=0.94063 w_cons=0.203 [1000/1524] loss 0.0258 cls 0.0305 cons 0.00744 | 714 img/s
+	cycle 45/100 octmnist head=0 lr=6.27e-05 m=0.94063 w_cons=0.203 [1200/1524] loss 0.0262 cls 0.0310 cons 0.00750 | 714 img/s
+	cycle 45/100 octmnist head=0 lr=6.27e-05 m=0.94063 w_cons=0.203 [1400/1524] loss 0.0261 cls 0.0309 cons 0.00747 | 714 img/s
+	cycle 45/100 octmnist head=0 lr=6.27e-05 m=0.94063 w_cons=0.203 [1524/1524] loss 0.0263 cls 0.0311 cons 0.00744 | 715 img/s
+CYCLE 45 val AUC teacher oct=0.9983 | mean teacher 0.9983 student 0.9976 | best 0.9983 @ 45 | 144s
+	cycle 46/100 octmnist head=0 lr=6.11e-05 m=0.94218 w_cons=0.211 [200/1524] loss 0.0249 cls 0.0296 cons 0.00719 | 712 img/s
+	cycle 46/100 octmnist head=0 lr=6.11e-05 m=0.94218 w_cons=0.211 [400/1524] loss 0.0260 cls 0.0310 cons 0.00737 | 717 img/s
+	cycle 46/100 octmnist head=0 lr=6.11e-05 m=0.94218 w_cons=0.211 [600/1524] loss 0.0256 cls 0.0304 cons 0.00742 | 718 img/s
+	cycle 46/100 octmnist head=0 lr=6.11e-05 m=0.94218 w_cons=0.211 [800/1524] loss 0.0255 cls 0.0303 cons 0.00735 | 719 img/s
+	cycle 46/100 octmnist head=0 lr=6.11e-05 m=0.94218 w_cons=0.211 [1000/1524] loss 0.0255 cls 0.0304 cons 0.00728 | 719 img/s
+	cycle 46/100 octmnist head=0 lr=6.11e-05 m=0.94218 w_cons=0.211 [1200/1524] loss 0.0250 cls 0.0297 cons 0.00723 | 720 img/s
+	cycle 46/100 octmnist head=0 lr=6.11e-05 m=0.94218 w_cons=0.211 [1400/1524] loss 0.0253 cls 0.0301 cons 0.00728 | 720 img/s
+	cycle 46/100 octmnist head=0 lr=6.11e-05 m=0.94218 w_cons=0.211 [1524/1524] loss 0.0255 cls 0.0304 cons 0.00727 | 720 img/s
+CYCLE 46 val AUC teacher oct=0.9983 | mean teacher 0.9983 student 0.9976 | best 0.9983 @ 46 | 143s
+	cycle 47/100 octmnist head=0 lr=5.95e-05 m=0.94373 w_cons=0.219 [200/1524] loss 0.0203 cls 0.0240 cons 0.00691 | 710 img/s
+	cycle 47/100 octmnist head=0 lr=5.95e-05 m=0.94373 w_cons=0.219 [400/1524] loss 0.0210 cls 0.0249 cons 0.00693 | 714 img/s
+	cycle 47/100 octmnist head=0 lr=5.95e-05 m=0.94373 w_cons=0.219 [600/1524] loss 0.0217 cls 0.0259 cons 0.00700 | 716 img/s
+	cycle 47/100 octmnist head=0 lr=5.95e-05 m=0.94373 w_cons=0.219 [800/1524] loss 0.0223 cls 0.0265 cons 0.00708 | 716 img/s
+	cycle 47/100 octmnist head=0 lr=5.95e-05 m=0.94373 w_cons=0.219 [1000/1524] loss 0.0227 cls 0.0271 cons 0.00706 | 717 img/s
+	cycle 47/100 octmnist head=0 lr=5.95e-05 m=0.94373 w_cons=0.219 [1200/1524] loss 0.0232 cls 0.0277 cons 0.00708 | 717 img/s
+	cycle 47/100 octmnist head=0 lr=5.95e-05 m=0.94373 w_cons=0.219 [1400/1524] loss 0.0235 cls 0.0280 cons 0.00711 | 718 img/s
+	cycle 47/100 octmnist head=0 lr=5.95e-05 m=0.94373 w_cons=0.219 [1524/1524] loss 0.0238 cls 0.0285 cons 0.00714 | 718 img/s
+CYCLE 47 val AUC teacher oct=0.9983 | mean teacher 0.9983 student 0.9975 | best 0.9983 @ 47 | 143s
+	cycle 48/100 octmnist head=0 lr=5.78e-05 m=0.94529 w_cons=0.226 [200/1524] loss 0.0218 cls 0.0262 cons 0.00693 | 710 img/s
+	cycle 48/100 octmnist head=0 lr=5.78e-05 m=0.94529 w_cons=0.226 [400/1524] loss 0.0222 cls 0.0267 cons 0.00698 | 714 img/s
+	cycle 48/100 octmnist head=0 lr=5.78e-05 m=0.94529 w_cons=0.226 [600/1524] loss 0.0216 cls 0.0260 cons 0.00677 | 715 img/s
+	cycle 48/100 octmnist head=0 lr=5.78e-05 m=0.94529 w_cons=0.226 [800/1524] loss 0.0223 cls 0.0268 cons 0.00675 | 715 img/s
+	cycle 48/100 octmnist head=0 lr=5.78e-05 m=0.94529 w_cons=0.226 [1000/1524] loss 0.0225 cls 0.0270 cons 0.00677 | 716 img/s
+	cycle 48/100 octmnist head=0 lr=5.78e-05 m=0.94529 w_cons=0.226 [1200/1524] loss 0.0228 cls 0.0274 cons 0.00675 | 717 img/s
+	cycle 48/100 octmnist head=0 lr=5.78e-05 m=0.94529 w_cons=0.226 [1400/1524] loss 0.0230 cls 0.0278 cons 0.00670 | 717 img/s
+	cycle 48/100 octmnist head=0 lr=5.78e-05 m=0.94529 w_cons=0.226 [1524/1524] loss 0.0231 cls 0.0279 cons 0.00677 | 717 img/s
+CYCLE 48 val AUC teacher oct=0.9983 | mean teacher 0.9983 student 0.9973 | best 0.9983 @ 48 | 143s
+	cycle 49/100 octmnist head=0 lr=5.62e-05 m=0.94686 w_cons=0.234 [200/1524] loss 0.0202 cls 0.0243 cons 0.00666 | 707 img/s
+	cycle 49/100 octmnist head=0 lr=5.62e-05 m=0.94686 w_cons=0.234 [400/1524] loss 0.0213 cls 0.0257 cons 0.00682 | 713 img/s
+	cycle 49/100 octmnist head=0 lr=5.62e-05 m=0.94686 w_cons=0.234 [600/1524] loss 0.0213 cls 0.0257 cons 0.00682 | 714 img/s
+	cycle 49/100 octmnist head=0 lr=5.62e-05 m=0.94686 w_cons=0.234 [800/1524] loss 0.0213 cls 0.0258 cons 0.00668 | 715 img/s
+	cycle 49/100 octmnist head=0 lr=5.62e-05 m=0.94686 w_cons=0.234 [1000/1524] loss 0.0212 cls 0.0257 cons 0.00662 | 715 img/s
+	cycle 49/100 octmnist head=0 lr=5.62e-05 m=0.94686 w_cons=0.234 [1200/1524] loss 0.0213 cls 0.0258 cons 0.00656 | 715 img/s
+	cycle 49/100 octmnist head=0 lr=5.62e-05 m=0.94686 w_cons=0.234 [1400/1524] loss 0.0214 cls 0.0260 cons 0.00654 | 715 img/s
+	cycle 49/100 octmnist head=0 lr=5.62e-05 m=0.94686 w_cons=0.234 [1524/1524] loss 0.0216 cls 0.0262 cons 0.00653 | 714 img/s
+CYCLE 49 val AUC teacher oct=0.9983 | mean teacher 0.9983 student 0.9971 | best 0.9983 @ 49 | 144s
+	cycle 50/100 octmnist head=0 lr=5.46e-05 m=0.94843 w_cons=0.242 [200/1524] loss 0.0194 cls 0.0236 cons 0.00619 | 707 img/s
+	cycle 50/100 octmnist head=0 lr=5.46e-05 m=0.94843 w_cons=0.242 [400/1524] loss 0.0208 cls 0.0254 cons 0.00631 | 712 img/s
+	cycle 50/100 octmnist head=0 lr=5.46e-05 m=0.94843 w_cons=0.242 [600/1524] loss 0.0212 cls 0.0259 cons 0.00643 | 715 img/s
+	cycle 50/100 octmnist head=0 lr=5.46e-05 m=0.94843 w_cons=0.242 [800/1524] loss 0.0210 cls 0.0257 cons 0.00634 | 716 img/s
+	cycle 50/100 octmnist head=0 lr=5.46e-05 m=0.94843 w_cons=0.242 [1000/1524] loss 0.0206 cls 0.0252 cons 0.00634 | 717 img/s
+	cycle 50/100 octmnist head=0 lr=5.46e-05 m=0.94843 w_cons=0.242 [1200/1524] loss 0.0210 cls 0.0256 cons 0.00645 | 718 img/s
+	cycle 50/100 octmnist head=0 lr=5.46e-05 m=0.94843 w_cons=0.242 [1400/1524] loss 0.0204 cls 0.0249 cons 0.00641 | 719 img/s
+	cycle 50/100 octmnist head=0 lr=5.46e-05 m=0.94843 w_cons=0.242 [1524/1524] loss 0.0204 cls 0.0249 cons 0.00642 | 720 img/s
+CYCLE 50 val AUC teacher oct=0.9983 | mean teacher 0.9983 student 0.9974 | best 0.9983 @ 50 | 143s
+	cycle 51/100 octmnist head=0 lr=5.30e-05 m=0.95000 w_cons=0.250 [200/1524] loss 0.0183 cls 0.0223 cons 0.00636 | 714 img/s
+	cycle 51/100 octmnist head=0 lr=5.30e-05 m=0.95000 w_cons=0.250 [400/1524] loss 0.0192 cls 0.0235 cons 0.00652 | 720 img/s
+	cycle 51/100 octmnist head=0 lr=5.30e-05 m=0.95000 w_cons=0.250 [600/1524] loss 0.0193 cls 0.0236 cons 0.00643 | 721 img/s
+	cycle 51/100 octmnist head=0 lr=5.30e-05 m=0.95000 w_cons=0.250 [800/1524] loss 0.0194 cls 0.0237 cons 0.00642 | 722 img/s
+	cycle 51/100 octmnist head=0 lr=5.30e-05 m=0.95000 w_cons=0.250 [1000/1524] loss 0.0199 cls 0.0244 cons 0.00643 | 723 img/s
+	cycle 51/100 octmnist head=0 lr=5.30e-05 m=0.95000 w_cons=0.250 [1200/1524] loss 0.0197 cls 0.0242 cons 0.00639 | 723 img/s
+	cycle 51/100 octmnist head=0 lr=5.30e-05 m=0.95000 w_cons=0.250 [1400/1524] loss 0.0201 cls 0.0246 cons 0.00635 | 723 img/s
+	cycle 51/100 octmnist head=0 lr=5.30e-05 m=0.95000 w_cons=0.250 [1524/1524] loss 0.0203 cls 0.0249 cons 0.00633 | 723 img/s
+CYCLE 51 val AUC teacher oct=0.9983 | mean teacher 0.9983 student 0.9970 | best 0.9983 @ 51 | 142s
+	cycle 52/100 octmnist head=0 lr=5.13e-05 m=0.95157 w_cons=0.258 [200/1524] loss 0.0206 cls 0.0255 cons 0.00665 | 710 img/s
+	cycle 52/100 octmnist head=0 lr=5.13e-05 m=0.95157 w_cons=0.258 [400/1524] loss 0.0190 cls 0.0234 cons 0.00636 | 714 img/s
+	cycle 52/100 octmnist head=0 lr=5.13e-05 m=0.95157 w_cons=0.258 [600/1524] loss 0.0184 cls 0.0227 cons 0.00615 | 715 img/s
+	cycle 52/100 octmnist head=0 lr=5.13e-05 m=0.95157 w_cons=0.258 [800/1524] loss 0.0183 cls 0.0225 cons 0.00612 | 716 img/s
+	cycle 52/100 octmnist head=0 lr=5.13e-05 m=0.95157 w_cons=0.258 [1000/1524] loss 0.0191 cls 0.0236 cons 0.00620 | 717 img/s
+	cycle 52/100 octmnist head=0 lr=5.13e-05 m=0.95157 w_cons=0.258 [1200/1524] loss 0.0188 cls 0.0233 cons 0.00609 | 717 img/s
+	cycle 52/100 octmnist head=0 lr=5.13e-05 m=0.95157 w_cons=0.258 [1400/1524] loss 0.0189 cls 0.0234 cons 0.00606 | 717 img/s
+	cycle 52/100 octmnist head=0 lr=5.13e-05 m=0.95157 w_cons=0.258 [1524/1524] loss 0.0190 cls 0.0235 cons 0.00610 | 717 img/s
+CYCLE 52 val AUC teacher oct=0.9984 | mean teacher 0.9984 student 0.9967 | best 0.9984 @ 52 | 143s
+	cycle 53/100 octmnist head=0 lr=4.97e-05 m=0.95314 w_cons=0.266 [200/1524] loss 0.0200 cls 0.0251 cons 0.00595 | 711 img/s
+	cycle 53/100 octmnist head=0 lr=4.97e-05 m=0.95314 w_cons=0.266 [400/1524] loss 0.0168 cls 0.0209 cons 0.00558 | 717 img/s
+	cycle 53/100 octmnist head=0 lr=4.97e-05 m=0.95314 w_cons=0.266 [600/1524] loss 0.0174 cls 0.0216 cons 0.00567 | 718 img/s
+	cycle 53/100 octmnist head=0 lr=4.97e-05 m=0.95314 w_cons=0.266 [800/1524] loss 0.0179 cls 0.0223 cons 0.00586 | 718 img/s
+	cycle 53/100 octmnist head=0 lr=4.97e-05 m=0.95314 w_cons=0.266 [1000/1524] loss 0.0172 cls 0.0213 cons 0.00577 | 718 img/s
+	cycle 53/100 octmnist head=0 lr=4.97e-05 m=0.95314 w_cons=0.266 [1200/1524] loss 0.0173 cls 0.0215 cons 0.00573 | 719 img/s
+	cycle 53/100 octmnist head=0 lr=4.97e-05 m=0.95314 w_cons=0.266 [1400/1524] loss 0.0179 cls 0.0222 cons 0.00585 | 719 img/s
+	cycle 53/100 octmnist head=0 lr=4.97e-05 m=0.95314 w_cons=0.266 [1524/1524] loss 0.0178 cls 0.0221 cons 0.00588 | 720 img/s
+CYCLE 53 val AUC teacher oct=0.9984 | mean teacher 0.9984 student 0.9979 | best 0.9984 @ 53 | 143s
+	cycle 54/100 octmnist head=0 lr=4.80e-05 m=0.95471 w_cons=0.274 [200/1524] loss 0.0150 cls 0.0185 cons 0.00563 | 710 img/s
+	cycle 54/100 octmnist head=0 lr=4.80e-05 m=0.95471 w_cons=0.274 [400/1524] loss 0.0147 cls 0.0181 cons 0.00549 | 715 img/s
+	cycle 54/100 octmnist head=0 lr=4.80e-05 m=0.95471 w_cons=0.274 [600/1524] loss 0.0165 cls 0.0205 cons 0.00581 | 717 img/s
+	cycle 54/100 octmnist head=0 lr=4.80e-05 m=0.95471 w_cons=0.274 [800/1524] loss 0.0163 cls 0.0203 cons 0.00575 | 719 img/s
+	cycle 54/100 octmnist head=0 lr=4.80e-05 m=0.95471 w_cons=0.274 [1000/1524] loss 0.0167 cls 0.0208 cons 0.00576 | 720 img/s
+	cycle 54/100 octmnist head=0 lr=4.80e-05 m=0.95471 w_cons=0.274 [1200/1524] loss 0.0172 cls 0.0215 cons 0.00581 | 721 img/s
+	cycle 54/100 octmnist head=0 lr=4.80e-05 m=0.95471 w_cons=0.274 [1400/1524] loss 0.0172 cls 0.0215 cons 0.00578 | 721 img/s
+	cycle 54/100 octmnist head=0 lr=4.80e-05 m=0.95471 w_cons=0.274 [1524/1524] loss 0.0172 cls 0.0215 cons 0.00575 | 721 img/s
+CYCLE 54 val AUC teacher oct=0.9984 | mean teacher 0.9984 student 0.9974 | best 0.9984 @ 54 | 142s
+	cycle 55/100 octmnist head=0 lr=4.64e-05 m=0.95627 w_cons=0.281 [200/1524] loss 0.0178 cls 0.0225 cons 0.00575 | 710 img/s
+	cycle 55/100 octmnist head=0 lr=4.64e-05 m=0.95627 w_cons=0.281 [400/1524] loss 0.0172 cls 0.0217 cons 0.00585 | 714 img/s
+	cycle 55/100 octmnist head=0 lr=4.64e-05 m=0.95627 w_cons=0.281 [600/1524] loss 0.0160 cls 0.0200 cons 0.00568 | 716 img/s
+	cycle 55/100 octmnist head=0 lr=4.64e-05 m=0.95627 w_cons=0.281 [800/1524] loss 0.0165 cls 0.0208 cons 0.00559 | 717 img/s
+	cycle 55/100 octmnist head=0 lr=4.64e-05 m=0.95627 w_cons=0.281 [1000/1524] loss 0.0165 cls 0.0208 cons 0.00555 | 718 img/s
+	cycle 55/100 octmnist head=0 lr=4.64e-05 m=0.95627 w_cons=0.281 [1200/1524] loss 0.0166 cls 0.0209 cons 0.00557 | 718 img/s
+	cycle 55/100 octmnist head=0 lr=4.64e-05 m=0.95627 w_cons=0.281 [1400/1524] loss 0.0165 cls 0.0208 cons 0.00556 | 718 img/s
+	cycle 55/100 octmnist head=0 lr=4.64e-05 m=0.95627 w_cons=0.281 [1524/1524] loss 0.0166 cls 0.0210 cons 0.00560 | 718 img/s
+CYCLE 55 val AUC teacher oct=0.9984 | mean teacher 0.9984 student 0.9977 | best 0.9984 @ 55 | 143s
+	cycle 56/100 octmnist head=0 lr=4.48e-05 m=0.95782 w_cons=0.289 [200/1524] loss 0.0178 cls 0.0228 cons 0.00542 | 712 img/s
+	cycle 56/100 octmnist head=0 lr=4.48e-05 m=0.95782 w_cons=0.289 [400/1524] loss 0.0163 cls 0.0209 cons 0.00526 | 716 img/s
+	cycle 56/100 octmnist head=0 lr=4.48e-05 m=0.95782 w_cons=0.289 [600/1524] loss 0.0152 cls 0.0193 cons 0.00517 | 718 img/s
+	cycle 56/100 octmnist head=0 lr=4.48e-05 m=0.95782 w_cons=0.289 [800/1524] loss 0.0149 cls 0.0188 cons 0.00523 | 718 img/s
+	cycle 56/100 octmnist head=0 lr=4.48e-05 m=0.95782 w_cons=0.289 [1000/1524] loss 0.0152 cls 0.0193 cons 0.00527 | 719 img/s
+	cycle 56/100 octmnist head=0 lr=4.48e-05 m=0.95782 w_cons=0.289 [1200/1524] loss 0.0152 cls 0.0193 cons 0.00528 | 719 img/s
+	cycle 56/100 octmnist head=0 lr=4.48e-05 m=0.95782 w_cons=0.289 [1400/1524] loss 0.0155 cls 0.0196 cons 0.00533 | 719 img/s
+	cycle 56/100 octmnist head=0 lr=4.48e-05 m=0.95782 w_cons=0.289 [1524/1524] loss 0.0156 cls 0.0197 cons 0.00533 | 719 img/s
+CYCLE 56 val AUC teacher oct=0.9984 | mean teacher 0.9984 student 0.9976 | best 0.9984 @ 56 | 143s
+	cycle 57/100 octmnist head=0 lr=4.32e-05 m=0.95937 w_cons=0.297 [200/1524] loss 0.0133 cls 0.0168 cons 0.00504 | 713 img/s
+	cycle 57/100 octmnist head=0 lr=4.32e-05 m=0.95937 w_cons=0.297 [400/1524] loss 0.0133 cls 0.0167 cons 0.00513 | 717 img/s
+	cycle 57/100 octmnist head=0 lr=4.32e-05 m=0.95937 w_cons=0.297 [600/1524] loss 0.0137 cls 0.0172 cons 0.00526 | 718 img/s
+	cycle 57/100 octmnist head=0 lr=4.32e-05 m=0.95937 w_cons=0.297 [800/1524] loss 0.0141 cls 0.0178 cons 0.00530 | 719 img/s
+	cycle 57/100 octmnist head=0 lr=4.32e-05 m=0.95937 w_cons=0.297 [1000/1524] loss 0.0140 cls 0.0176 cons 0.00525 | 719 img/s
+	cycle 57/100 octmnist head=0 lr=4.32e-05 m=0.95937 w_cons=0.297 [1200/1524] loss 0.0144 cls 0.0182 cons 0.00533 | 720 img/s
+	cycle 57/100 octmnist head=0 lr=4.32e-05 m=0.95937 w_cons=0.297 [1400/1524] loss 0.0146 cls 0.0185 cons 0.00539 | 720 img/s
+	cycle 57/100 octmnist head=0 lr=4.32e-05 m=0.95937 w_cons=0.297 [1524/1524] loss 0.0148 cls 0.0188 cons 0.00536 | 720 img/s
+CYCLE 57 val AUC teacher oct=0.9984 | mean teacher 0.9984 student 0.9977 | best 0.9984 @ 57 | 143s
+	cycle 58/100 octmnist head=0 lr=4.15e-05 m=0.96091 w_cons=0.305 [200/1524] loss 0.0138 cls 0.0176 cons 0.00515 | 713 img/s
+	cycle 58/100 octmnist head=0 lr=4.15e-05 m=0.96091 w_cons=0.305 [400/1524] loss 0.0138 cls 0.0177 cons 0.00511 | 716 img/s
+	cycle 58/100 octmnist head=0 lr=4.15e-05 m=0.96091 w_cons=0.305 [600/1524] loss 0.0138 cls 0.0176 cons 0.00508 | 718 img/s
+	cycle 58/100 octmnist head=0 lr=4.15e-05 m=0.96091 w_cons=0.305 [800/1524] loss 0.0139 cls 0.0178 cons 0.00505 | 718 img/s
+	cycle 58/100 octmnist head=0 lr=4.15e-05 m=0.96091 w_cons=0.305 [1000/1524] loss 0.0141 cls 0.0181 cons 0.00504 | 719 img/s
+	cycle 58/100 octmnist head=0 lr=4.15e-05 m=0.96091 w_cons=0.305 [1200/1524] loss 0.0143 cls 0.0183 cons 0.00503 | 719 img/s
+	cycle 58/100 octmnist head=0 lr=4.15e-05 m=0.96091 w_cons=0.305 [1400/1524] loss 0.0140 cls 0.0180 cons 0.00498 | 719 img/s
+	cycle 58/100 octmnist head=0 lr=4.15e-05 m=0.96091 w_cons=0.305 [1524/1524] loss 0.0139 cls 0.0178 cons 0.00494 | 719 img/s
+CYCLE 58 val AUC teacher oct=0.9984 | mean teacher 0.9984 student 0.9975 | best 0.9984 @ 58 | 143s
+	cycle 59/100 octmnist head=0 lr=3.99e-05 m=0.96243 w_cons=0.312 [200/1524] loss 0.0123 cls 0.0157 cons 0.00471 | 711 img/s
+	cycle 59/100 octmnist head=0 lr=3.99e-05 m=0.96243 w_cons=0.312 [400/1524] loss 0.0132 cls 0.0170 cons 0.00484 | 715 img/s
+	cycle 59/100 octmnist head=0 lr=3.99e-05 m=0.96243 w_cons=0.312 [600/1524] loss 0.0129 cls 0.0165 cons 0.00484 | 717 img/s
+	cycle 59/100 octmnist head=0 lr=3.99e-05 m=0.96243 w_cons=0.312 [800/1524] loss 0.0132 cls 0.0169 cons 0.00485 | 717 img/s
+	cycle 59/100 octmnist head=0 lr=3.99e-05 m=0.96243 w_cons=0.312 [1000/1524] loss 0.0134 cls 0.0173 cons 0.00493 | 718 img/s
+	cycle 59/100 octmnist head=0 lr=3.99e-05 m=0.96243 w_cons=0.312 [1200/1524] loss 0.0134 cls 0.0172 cons 0.00492 | 718 img/s
+	cycle 59/100 octmnist head=0 lr=3.99e-05 m=0.96243 w_cons=0.312 [1400/1524] loss 0.0134 cls 0.0173 cons 0.00492 | 718 img/s
+	cycle 59/100 octmnist head=0 lr=3.99e-05 m=0.96243 w_cons=0.312 [1524/1524] loss 0.0134 cls 0.0172 cons 0.00491 | 718 img/s
+CYCLE 59 val AUC teacher oct=0.9984 | mean teacher 0.9984 student 0.9973 | best 0.9984 @ 58 | 143s
+	cycle 60/100 octmnist head=0 lr=3.83e-05 m=0.96395 w_cons=0.320 [200/1524] loss 0.0140 cls 0.0182 cons 0.00491 | 714 img/s
+	cycle 60/100 octmnist head=0 lr=3.83e-05 m=0.96395 w_cons=0.320 [400/1524] loss 0.0130 cls 0.0169 cons 0.00468 | 717 img/s
+	cycle 60/100 octmnist head=0 lr=3.83e-05 m=0.96395 w_cons=0.320 [600/1524] loss 0.0135 cls 0.0176 cons 0.00481 | 718 img/s
+	cycle 60/100 octmnist head=0 lr=3.83e-05 m=0.96395 w_cons=0.320 [800/1524] loss 0.0137 cls 0.0179 cons 0.00478 | 719 img/s
+	cycle 60/100 octmnist head=0 lr=3.83e-05 m=0.96395 w_cons=0.320 [1000/1524] loss 0.0132 cls 0.0172 cons 0.00470 | 719 img/s
+	cycle 60/100 octmnist head=0 lr=3.83e-05 m=0.96395 w_cons=0.320 [1200/1524] loss 0.0128 cls 0.0166 cons 0.00470 | 720 img/s
+	cycle 60/100 octmnist head=0 lr=3.83e-05 m=0.96395 w_cons=0.320 [1400/1524] loss 0.0129 cls 0.0168 cons 0.00470 | 720 img/s
+	cycle 60/100 octmnist head=0 lr=3.83e-05 m=0.96395 w_cons=0.320 [1524/1524] loss 0.0132 cls 0.0172 cons 0.00475 | 720 img/s
+CYCLE 60 val AUC teacher oct=0.9984 | mean teacher 0.9984 student 0.9973 | best 0.9984 @ 58 | 142s
+	cycle 61/100 octmnist head=0 lr=3.68e-05 m=0.96545 w_cons=0.327 [200/1524] loss 0.0151 cls 0.0200 cons 0.00516 | 715 img/s
+	cycle 61/100 octmnist head=0 lr=3.68e-05 m=0.96545 w_cons=0.327 [400/1524] loss 0.0131 cls 0.0171 cons 0.00478 | 719 img/s
+	cycle 61/100 octmnist head=0 lr=3.68e-05 m=0.96545 w_cons=0.327 [600/1524] loss 0.0128 cls 0.0167 cons 0.00484 | 720 img/s
+	cycle 61/100 octmnist head=0 lr=3.68e-05 m=0.96545 w_cons=0.327 [800/1524] loss 0.0126 cls 0.0164 cons 0.00477 | 720 img/s
+	cycle 61/100 octmnist head=0 lr=3.68e-05 m=0.96545 w_cons=0.327 [1000/1524] loss 0.0126 cls 0.0164 cons 0.00473 | 721 img/s
+	cycle 61/100 octmnist head=0 lr=3.68e-05 m=0.96545 w_cons=0.327 [1200/1524] loss 0.0123 cls 0.0160 cons 0.00466 | 721 img/s
+	cycle 61/100 octmnist head=0 lr=3.68e-05 m=0.96545 w_cons=0.327 [1400/1524] loss 0.0123 cls 0.0160 cons 0.00464 | 721 img/s
+	cycle 61/100 octmnist head=0 lr=3.68e-05 m=0.96545 w_cons=0.327 [1524/1524] loss 0.0123 cls 0.0161 cons 0.00466 | 721 img/s
+CYCLE 61 val AUC teacher oct=0.9984 | mean teacher 0.9984 student 0.9970 | best 0.9984 @ 58 | 142s
+	cycle 62/100 octmnist head=0 lr=3.52e-05 m=0.96694 w_cons=0.335 [200/1524] loss 0.0125 cls 0.0165 cons 0.00464 | 711 img/s
+	cycle 62/100 octmnist head=0 lr=3.52e-05 m=0.96694 w_cons=0.335 [400/1524] loss 0.0111 cls 0.0145 cons 0.00446 | 716 img/s
+	cycle 62/100 octmnist head=0 lr=3.52e-05 m=0.96694 w_cons=0.335 [600/1524] loss 0.0120 cls 0.0157 cons 0.00449 | 718 img/s
+	cycle 62/100 octmnist head=0 lr=3.52e-05 m=0.96694 w_cons=0.335 [800/1524] loss 0.0114 cls 0.0150 cons 0.00444 | 718 img/s
+	cycle 62/100 octmnist head=0 lr=3.52e-05 m=0.96694 w_cons=0.335 [1000/1524] loss 0.0111 cls 0.0144 cons 0.00437 | 719 img/s
+	cycle 62/100 octmnist head=0 lr=3.52e-05 m=0.96694 w_cons=0.335 [1200/1524] loss 0.0119 cls 0.0156 cons 0.00451 | 719 img/s
+	cycle 62/100 octmnist head=0 lr=3.52e-05 m=0.96694 w_cons=0.335 [1400/1524] loss 0.0118 cls 0.0155 cons 0.00448 | 719 img/s
+	cycle 62/100 octmnist head=0 lr=3.52e-05 m=0.96694 w_cons=0.335 [1524/1524] loss 0.0119 cls 0.0156 cons 0.00447 | 719 img/s
+CYCLE 62 val AUC teacher oct=0.9984 | mean teacher 0.9984 student 0.9973 | best 0.9984 @ 58 | 143s
+	cycle 63/100 octmnist head=0 lr=3.37e-05 m=0.96841 w_cons=0.342 [200/1524] loss 0.0105 cls 0.0137 cons 0.00443 | 710 img/s
+	cycle 63/100 octmnist head=0 lr=3.37e-05 m=0.96841 w_cons=0.342 [400/1524] loss 0.0106 cls 0.0138 cons 0.00440 | 715 img/s
+	cycle 63/100 octmnist head=0 lr=3.37e-05 m=0.96841 w_cons=0.342 [600/1524] loss 0.0102 cls 0.0132 cons 0.00435 | 717 img/s
+	cycle 63/100 octmnist head=0 lr=3.37e-05 m=0.96841 w_cons=0.342 [800/1524] loss 0.0104 cls 0.0135 cons 0.00438 | 717 img/s
+	cycle 63/100 octmnist head=0 lr=3.37e-05 m=0.96841 w_cons=0.342 [1000/1524] loss 0.0110 cls 0.0145 cons 0.00442 | 718 img/s
+	cycle 63/100 octmnist head=0 lr=3.37e-05 m=0.96841 w_cons=0.342 [1200/1524] loss 0.0109 cls 0.0142 cons 0.00436 | 719 img/s
+	cycle 63/100 octmnist head=0 lr=3.37e-05 m=0.96841 w_cons=0.342 [1400/1524] loss 0.0110 cls 0.0144 cons 0.00433 | 720 img/s
+	cycle 63/100 octmnist head=0 lr=3.37e-05 m=0.96841 w_cons=0.342 [1524/1524] loss 0.0112 cls 0.0147 cons 0.00435 | 720 img/s
+CYCLE 63 val AUC teacher oct=0.9984 | mean teacher 0.9984 student 0.9976 | best 0.9984 @ 58 | 142s
+	cycle 64/100 octmnist head=0 lr=3.21e-05 m=0.96986 w_cons=0.349 [200/1524] loss 0.0106 cls 0.0138 cons 0.00449 | 708 img/s
+	cycle 64/100 octmnist head=0 lr=3.21e-05 m=0.96986 w_cons=0.349 [400/1524] loss 0.0110 cls 0.0145 cons 0.00442 | 712 img/s
+	cycle 64/100 octmnist head=0 lr=3.21e-05 m=0.96986 w_cons=0.349 [600/1524] loss 0.0108 cls 0.0143 cons 0.00434 | 713 img/s
+	cycle 64/100 octmnist head=0 lr=3.21e-05 m=0.96986 w_cons=0.349 [800/1524] loss 0.0106 cls 0.0141 cons 0.00426 | 714 img/s
+	cycle 64/100 octmnist head=0 lr=3.21e-05 m=0.96986 w_cons=0.349 [1000/1524] loss 0.0106 cls 0.0140 cons 0.00421 | 714 img/s
+	cycle 64/100 octmnist head=0 lr=3.21e-05 m=0.96986 w_cons=0.349 [1200/1524] loss 0.0107 cls 0.0141 cons 0.00420 | 715 img/s
+	cycle 64/100 octmnist head=0 lr=3.21e-05 m=0.96986 w_cons=0.349 [1400/1524] loss 0.0105 cls 0.0139 cons 0.00416 | 715 img/s
+	cycle 64/100 octmnist head=0 lr=3.21e-05 m=0.96986 w_cons=0.349 [1524/1524] loss 0.0104 cls 0.0137 cons 0.00415 | 715 img/s
+CYCLE 64 val AUC teacher oct=0.9984 | mean teacher 0.9984 student 0.9969 | best 0.9984 @ 58 | 143s
+	cycle 65/100 octmnist head=0 lr=3.06e-05 m=0.97129 w_cons=0.356 [200/1524] loss 0.0100 cls 0.0132 cons 0.00425 | 713 img/s
+	cycle 65/100 octmnist head=0 lr=3.06e-05 m=0.97129 w_cons=0.356 [400/1524] loss 0.0097 cls 0.0127 cons 0.00417 | 717 img/s
+	cycle 65/100 octmnist head=0 lr=3.06e-05 m=0.97129 w_cons=0.356 [600/1524] loss 0.0098 cls 0.0129 cons 0.00416 | 719 img/s
+	cycle 65/100 octmnist head=0 lr=3.06e-05 m=0.97129 w_cons=0.356 [800/1524] loss 0.0100 cls 0.0132 cons 0.00416 | 720 img/s
+	cycle 65/100 octmnist head=0 lr=3.06e-05 m=0.97129 w_cons=0.356 [1000/1524] loss 0.0105 cls 0.0139 cons 0.00418 | 720 img/s
+	cycle 65/100 octmnist head=0 lr=3.06e-05 m=0.97129 w_cons=0.356 [1200/1524] loss 0.0105 cls 0.0140 cons 0.00416 | 720 img/s
+	cycle 65/100 octmnist head=0 lr=3.06e-05 m=0.97129 w_cons=0.356 [1400/1524] loss 0.0106 cls 0.0142 cons 0.00420 | 721 img/s
+	cycle 65/100 octmnist head=0 lr=3.06e-05 m=0.97129 w_cons=0.356 [1524/1524] loss 0.0105 cls 0.0139 cons 0.00418 | 721 img/s
+CYCLE 65 val AUC teacher oct=0.9984 | mean teacher 0.9984 student 0.9975 | best 0.9984 @ 58 | 142s
+	cycle 66/100 octmnist head=0 lr=2.91e-05 m=0.97270 w_cons=0.363 [200/1524] loss 0.0085 cls 0.0112 cons 0.00392 | 713 img/s
+	cycle 66/100 octmnist head=0 lr=2.91e-05 m=0.97270 w_cons=0.363 [400/1524] loss 0.0089 cls 0.0119 cons 0.00378 | 718 img/s
+	cycle 66/100 octmnist head=0 lr=2.91e-05 m=0.97270 w_cons=0.363 [600/1524] loss 0.0089 cls 0.0118 cons 0.00390 | 720 img/s
+	cycle 66/100 octmnist head=0 lr=2.91e-05 m=0.97270 w_cons=0.363 [800/1524] loss 0.0090 cls 0.0120 cons 0.00389 | 721 img/s
+	cycle 66/100 octmnist head=0 lr=2.91e-05 m=0.97270 w_cons=0.363 [1000/1524] loss 0.0091 cls 0.0120 cons 0.00387 | 721 img/s
+	cycle 66/100 octmnist head=0 lr=2.91e-05 m=0.97270 w_cons=0.363 [1200/1524] loss 0.0093 cls 0.0125 cons 0.00391 | 721 img/s
+	cycle 66/100 octmnist head=0 lr=2.91e-05 m=0.97270 w_cons=0.363 [1400/1524] loss 0.0092 cls 0.0123 cons 0.00390 | 722 img/s
+	cycle 66/100 octmnist head=0 lr=2.91e-05 m=0.97270 w_cons=0.363 [1524/1524] loss 0.0092 cls 0.0122 cons 0.00388 | 722 img/s
+CYCLE 66 val AUC teacher oct=0.9984 | mean teacher 0.9984 student 0.9976 | best 0.9984 @ 58 | 142s
+	cycle 67/100 octmnist head=0 lr=2.77e-05 m=0.97409 w_cons=0.370 [200/1524] loss 0.0089 cls 0.0120 cons 0.00368 | 715 img/s
+	cycle 67/100 octmnist head=0 lr=2.77e-05 m=0.97409 w_cons=0.370 [400/1524] loss 0.0088 cls 0.0119 cons 0.00363 | 719 img/s
+	cycle 67/100 octmnist head=0 lr=2.77e-05 m=0.97409 w_cons=0.370 [600/1524] loss 0.0095 cls 0.0128 cons 0.00380 | 720 img/s
+	cycle 67/100 octmnist head=0 lr=2.77e-05 m=0.97409 w_cons=0.370 [800/1524] loss 0.0093 cls 0.0125 cons 0.00379 | 721 img/s
+	cycle 67/100 octmnist head=0 lr=2.77e-05 m=0.97409 w_cons=0.370 [1000/1524] loss 0.0093 cls 0.0125 cons 0.00384 | 721 img/s
+	cycle 67/100 octmnist head=0 lr=2.77e-05 m=0.97409 w_cons=0.370 [1200/1524] loss 0.0097 cls 0.0131 cons 0.00387 | 722 img/s
+	cycle 67/100 octmnist head=0 lr=2.77e-05 m=0.97409 w_cons=0.370 [1400/1524] loss 0.0096 cls 0.0130 cons 0.00385 | 722 img/s
+	cycle 67/100 octmnist head=0 lr=2.77e-05 m=0.97409 w_cons=0.370 [1524/1524] loss 0.0095 cls 0.0129 cons 0.00386 | 722 img/s
+CYCLE 67 val AUC teacher oct=0.9984 | mean teacher 0.9984 student 0.9975 | best 0.9984 @ 58 | 142s
+	cycle 68/100 octmnist head=0 lr=2.62e-05 m=0.97545 w_cons=0.377 [200/1524] loss 0.0092 cls 0.0122 cons 0.00434 | 712 img/s
+	cycle 68/100 octmnist head=0 lr=2.62e-05 m=0.97545 w_cons=0.377 [400/1524] loss 0.0085 cls 0.0112 cons 0.00398 | 716 img/s
+	cycle 68/100 octmnist head=0 lr=2.62e-05 m=0.97545 w_cons=0.377 [600/1524] loss 0.0089 cls 0.0119 cons 0.00390 | 718 img/s
+	cycle 68/100 octmnist head=0 lr=2.62e-05 m=0.97545 w_cons=0.377 [800/1524] loss 0.0088 cls 0.0118 cons 0.00390 | 719 img/s
+	cycle 68/100 octmnist head=0 lr=2.62e-05 m=0.97545 w_cons=0.377 [1000/1524] loss 0.0091 cls 0.0123 cons 0.00391 | 719 img/s
+	cycle 68/100 octmnist head=0 lr=2.62e-05 m=0.97545 w_cons=0.377 [1200/1524] loss 0.0094 cls 0.0127 cons 0.00389 | 719 img/s
+	cycle 68/100 octmnist head=0 lr=2.62e-05 m=0.97545 w_cons=0.377 [1400/1524] loss 0.0093 cls 0.0126 cons 0.00385 | 720 img/s
+	cycle 68/100 octmnist head=0 lr=2.62e-05 m=0.97545 w_cons=0.377 [1524/1524] loss 0.0093 cls 0.0126 cons 0.00384 | 720 img/s
+CYCLE 68 val AUC teacher oct=0.9984 | mean teacher 0.9984 student 0.9974 | best 0.9984 @ 58 | 142s
+	cycle 69/100 octmnist head=0 lr=2.48e-05 m=0.97679 w_cons=0.384 [200/1524] loss 0.0078 cls 0.0105 cons 0.00362 | 712 img/s
+	cycle 69/100 octmnist head=0 lr=2.48e-05 m=0.97679 w_cons=0.384 [400/1524] loss 0.0081 cls 0.0108 cons 0.00361 | 717 img/s
+	cycle 69/100 octmnist head=0 lr=2.48e-05 m=0.97679 w_cons=0.384 [600/1524] loss 0.0087 cls 0.0117 cons 0.00371 | 718 img/s
+	cycle 69/100 octmnist head=0 lr=2.48e-05 m=0.97679 w_cons=0.384 [800/1524] loss 0.0084 cls 0.0113 cons 0.00368 | 719 img/s
+	cycle 69/100 octmnist head=0 lr=2.48e-05 m=0.97679 w_cons=0.384 [1000/1524] loss 0.0082 cls 0.0110 cons 0.00365 | 719 img/s
+	cycle 69/100 octmnist head=0 lr=2.48e-05 m=0.97679 w_cons=0.384 [1200/1524] loss 0.0081 cls 0.0109 cons 0.00362 | 720 img/s
+	cycle 69/100 octmnist head=0 lr=2.48e-05 m=0.97679 w_cons=0.384 [1400/1524] loss 0.0081 cls 0.0108 cons 0.00359 | 720 img/s
+	cycle 69/100 octmnist head=0 lr=2.48e-05 m=0.97679 w_cons=0.384 [1524/1524] loss 0.0081 cls 0.0110 cons 0.00360 | 720 img/s
+CYCLE 69 val AUC teacher oct=0.9984 | mean teacher 0.9984 student 0.9975 | best 0.9984 @ 58 | 142s
+	cycle 70/100 octmnist head=0 lr=2.34e-05 m=0.97810 w_cons=0.391 [200/1524] loss 0.0084 cls 0.0115 cons 0.00360 | 715 img/s
+	cycle 70/100 octmnist head=0 lr=2.34e-05 m=0.97810 w_cons=0.391 [400/1524] loss 0.0083 cls 0.0113 cons 0.00363 | 719 img/s
+	cycle 70/100 octmnist head=0 lr=2.34e-05 m=0.97810 w_cons=0.391 [600/1524] loss 0.0083 cls 0.0114 cons 0.00357 | 720 img/s
+	cycle 70/100 octmnist head=0 lr=2.34e-05 m=0.97810 w_cons=0.391 [800/1524] loss 0.0083 cls 0.0113 cons 0.00356 | 721 img/s
+	cycle 70/100 octmnist head=0 lr=2.34e-05 m=0.97810 w_cons=0.391 [1000/1524] loss 0.0087 cls 0.0119 cons 0.00363 | 721 img/s
+	cycle 70/100 octmnist head=0 lr=2.34e-05 m=0.97810 w_cons=0.391 [1200/1524] loss 0.0086 cls 0.0118 cons 0.00364 | 721 img/s
+	cycle 70/100 octmnist head=0 lr=2.34e-05 m=0.97810 w_cons=0.391 [1400/1524] loss 0.0084 cls 0.0114 cons 0.00364 | 721 img/s
+	cycle 70/100 octmnist head=0 lr=2.34e-05 m=0.97810 w_cons=0.391 [1524/1524] loss 0.0082 cls 0.0111 cons 0.00361 | 721 img/s
+CYCLE 70 val AUC teacher oct=0.9984 | mean teacher 0.9984 student 0.9972 | best 0.9984 @ 58 | 142s
+	cycle 71/100 octmnist head=0 lr=2.21e-05 m=0.97939 w_cons=0.397 [200/1524] loss 0.0077 cls 0.0105 cons 0.00361 | 711 img/s
+	cycle 71/100 octmnist head=0 lr=2.21e-05 m=0.97939 w_cons=0.397 [400/1524] loss 0.0079 cls 0.0105 cons 0.00378 | 716 img/s
+	cycle 71/100 octmnist head=0 lr=2.21e-05 m=0.97939 w_cons=0.397 [600/1524] loss 0.0079 cls 0.0107 cons 0.00367 | 718 img/s
+	cycle 71/100 octmnist head=0 lr=2.21e-05 m=0.97939 w_cons=0.397 [800/1524] loss 0.0078 cls 0.0105 cons 0.00358 | 719 img/s
+	cycle 71/100 octmnist head=0 lr=2.21e-05 m=0.97939 w_cons=0.397 [1000/1524] loss 0.0076 cls 0.0103 cons 0.00356 | 719 img/s
+	cycle 71/100 octmnist head=0 lr=2.21e-05 m=0.97939 w_cons=0.397 [1200/1524] loss 0.0077 cls 0.0104 cons 0.00354 | 719 img/s
+	cycle 71/100 octmnist head=0 lr=2.21e-05 m=0.97939 w_cons=0.397 [1400/1524] loss 0.0080 cls 0.0110 cons 0.00355 | 720 img/s
+	cycle 71/100 octmnist head=0 lr=2.21e-05 m=0.97939 w_cons=0.397 [1524/1524] loss 0.0080 cls 0.0109 cons 0.00355 | 719 img/s
+CYCLE 71 val AUC teacher oct=0.9984 | mean teacher 0.9984 student 0.9975 | best 0.9984 @ 58 | 142s
+	cycle 72/100 octmnist head=0 lr=2.07e-05 m=0.98065 w_cons=0.403 [200/1524] loss 0.0069 cls 0.0093 cons 0.00329 | 712 img/s
+	cycle 72/100 octmnist head=0 lr=2.07e-05 m=0.98065 w_cons=0.403 [400/1524] loss 0.0075 cls 0.0102 cons 0.00342 | 716 img/s
+	cycle 72/100 octmnist head=0 lr=2.07e-05 m=0.98065 w_cons=0.403 [600/1524] loss 0.0077 cls 0.0106 cons 0.00344 | 718 img/s
+	cycle 72/100 octmnist head=0 lr=2.07e-05 m=0.98065 w_cons=0.403 [800/1524] loss 0.0076 cls 0.0105 cons 0.00343 | 719 img/s
+	cycle 72/100 octmnist head=0 lr=2.07e-05 m=0.98065 w_cons=0.403 [1000/1524] loss 0.0077 cls 0.0106 cons 0.00343 | 719 img/s
+	cycle 72/100 octmnist head=0 lr=2.07e-05 m=0.98065 w_cons=0.403 [1200/1524] loss 0.0076 cls 0.0103 cons 0.00345 | 720 img/s
+	cycle 72/100 octmnist head=0 lr=2.07e-05 m=0.98065 w_cons=0.403 [1400/1524] loss 0.0075 cls 0.0103 cons 0.00343 | 720 img/s
+	cycle 72/100 octmnist head=0 lr=2.07e-05 m=0.98065 w_cons=0.403 [1524/1524] loss 0.0076 cls 0.0104 cons 0.00342 | 720 img/s
+CYCLE 72 val AUC teacher oct=0.9984 | mean teacher 0.9984 student 0.9975 | best 0.9984 @ 58 | 142s
+	cycle 73/100 octmnist head=0 lr=1.95e-05 m=0.98187 w_cons=0.409 [200/1524] loss 0.0079 cls 0.0108 cons 0.00352 | 713 img/s
+	cycle 73/100 octmnist head=0 lr=1.95e-05 m=0.98187 w_cons=0.409 [400/1524] loss 0.0080 cls 0.0112 cons 0.00345 | 718 img/s
+	cycle 73/100 octmnist head=0 lr=1.95e-05 m=0.98187 w_cons=0.409 [600/1524] loss 0.0081 cls 0.0113 cons 0.00348 | 719 img/s
+	cycle 73/100 octmnist head=0 lr=1.95e-05 m=0.98187 w_cons=0.409 [800/1524] loss 0.0077 cls 0.0108 cons 0.00336 | 720 img/s
+	cycle 73/100 octmnist head=0 lr=1.95e-05 m=0.98187 w_cons=0.409 [1000/1524] loss 0.0075 cls 0.0104 cons 0.00333 | 721 img/s
+	cycle 73/100 octmnist head=0 lr=1.95e-05 m=0.98187 w_cons=0.409 [1200/1524] loss 0.0075 cls 0.0105 cons 0.00330 | 721 img/s
+	cycle 73/100 octmnist head=0 lr=1.95e-05 m=0.98187 w_cons=0.409 [1400/1524] loss 0.0075 cls 0.0105 cons 0.00331 | 721 img/s
+	cycle 73/100 octmnist head=0 lr=1.95e-05 m=0.98187 w_cons=0.409 [1524/1524] loss 0.0074 cls 0.0102 cons 0.00329 | 721 img/s
+CYCLE 73 val AUC teacher oct=0.9984 | mean teacher 0.9984 student 0.9977 | best 0.9984 @ 58 | 142s
+	cycle 74/100 octmnist head=0 lr=1.82e-05 m=0.98307 w_cons=0.415 [200/1524] loss 0.0064 cls 0.0088 cons 0.00318 | 712 img/s
+	cycle 74/100 octmnist head=0 lr=1.82e-05 m=0.98307 w_cons=0.415 [400/1524] loss 0.0065 cls 0.0088 cons 0.00324 | 717 img/s
+	cycle 74/100 octmnist head=0 lr=1.82e-05 m=0.98307 w_cons=0.415 [600/1524] loss 0.0064 cls 0.0087 cons 0.00323 | 719 img/s
+	cycle 74/100 octmnist head=0 lr=1.82e-05 m=0.98307 w_cons=0.415 [800/1524] loss 0.0064 cls 0.0087 cons 0.00321 | 720 img/s
+	cycle 74/100 octmnist head=0 lr=1.82e-05 m=0.98307 w_cons=0.415 [1000/1524] loss 0.0064 cls 0.0086 cons 0.00323 | 720 img/s
+	cycle 74/100 octmnist head=0 lr=1.82e-05 m=0.98307 w_cons=0.415 [1200/1524] loss 0.0065 cls 0.0088 cons 0.00322 | 720 img/s
+	cycle 74/100 octmnist head=0 lr=1.82e-05 m=0.98307 w_cons=0.415 [1400/1524] loss 0.0065 cls 0.0089 cons 0.00324 | 721 img/s
+	cycle 74/100 octmnist head=0 lr=1.82e-05 m=0.98307 w_cons=0.415 [1524/1524] loss 0.0065 cls 0.0089 cons 0.00327 | 721 img/s
+CYCLE 74 val AUC teacher oct=0.9984 | mean teacher 0.9984 student 0.9975 | best 0.9984 @ 58 | 142s
+	cycle 75/100 octmnist head=0 lr=1.70e-05 m=0.98423 w_cons=0.421 [200/1524] loss 0.0063 cls 0.0088 cons 0.00290 | 713 img/s
+	cycle 75/100 octmnist head=0 lr=1.70e-05 m=0.98423 w_cons=0.421 [400/1524] loss 0.0054 cls 0.0072 cons 0.00298 | 718 img/s
+	cycle 75/100 octmnist head=0 lr=1.70e-05 m=0.98423 w_cons=0.421 [600/1524] loss 0.0060 cls 0.0081 cons 0.00309 | 719 img/s
+	cycle 75/100 octmnist head=0 lr=1.70e-05 m=0.98423 w_cons=0.421 [800/1524] loss 0.0064 cls 0.0088 cons 0.00313 | 720 img/s
+	cycle 75/100 octmnist head=0 lr=1.70e-05 m=0.98423 w_cons=0.421 [1000/1524] loss 0.0063 cls 0.0086 cons 0.00312 | 721 img/s
+	cycle 75/100 octmnist head=0 lr=1.70e-05 m=0.98423 w_cons=0.421 [1200/1524] loss 0.0063 cls 0.0086 cons 0.00311 | 721 img/s
+	cycle 75/100 octmnist head=0 lr=1.70e-05 m=0.98423 w_cons=0.421 [1400/1524] loss 0.0064 cls 0.0087 cons 0.00317 | 721 img/s
+	cycle 75/100 octmnist head=0 lr=1.70e-05 m=0.98423 w_cons=0.421 [1524/1524] loss 0.0064 cls 0.0087 cons 0.00318 | 721 img/s
+CYCLE 75 val AUC teacher oct=0.9984 | mean teacher 0.9984 student 0.9977 | best 0.9984 @ 58 | 142s
+	cycle 76/100 octmnist head=0 lr=1.58e-05 m=0.98536 w_cons=0.427 [200/1524] loss 0.0052 cls 0.0067 cons 0.00317 | 715 img/s
+	cycle 76/100 octmnist head=0 lr=1.58e-05 m=0.98536 w_cons=0.427 [400/1524] loss 0.0056 cls 0.0075 cons 0.00309 | 720 img/s
+	cycle 76/100 octmnist head=0 lr=1.58e-05 m=0.98536 w_cons=0.427 [600/1524] loss 0.0058 cls 0.0078 cons 0.00304 | 722 img/s
+	cycle 76/100 octmnist head=0 lr=1.58e-05 m=0.98536 w_cons=0.427 [800/1524] loss 0.0056 cls 0.0075 cons 0.00299 | 722 img/s
+	cycle 76/100 octmnist head=0 lr=1.58e-05 m=0.98536 w_cons=0.427 [1000/1524] loss 0.0058 cls 0.0079 cons 0.00299 | 723 img/s
+	cycle 76/100 octmnist head=0 lr=1.58e-05 m=0.98536 w_cons=0.427 [1200/1524] loss 0.0061 cls 0.0083 cons 0.00308 | 723 img/s
+	cycle 76/100 octmnist head=0 lr=1.58e-05 m=0.98536 w_cons=0.427 [1400/1524] loss 0.0060 cls 0.0082 cons 0.00309 | 724 img/s
+	cycle 76/100 octmnist head=0 lr=1.58e-05 m=0.98536 w_cons=0.427 [1524/1524] loss 0.0060 cls 0.0082 cons 0.00308 | 724 img/s
+CYCLE 76 val AUC teacher oct=0.9984 | mean teacher 0.9984 student 0.9976 | best 0.9984 @ 58 | 142s
+	cycle 77/100 octmnist head=0 lr=1.46e-05 m=0.98645 w_cons=0.432 [200/1524] loss 0.0069 cls 0.0099 cons 0.00306 | 715 img/s
+	cycle 77/100 octmnist head=0 lr=1.46e-05 m=0.98645 w_cons=0.432 [400/1524] loss 0.0065 cls 0.0091 cons 0.00302 | 719 img/s
+	cycle 77/100 octmnist head=0 lr=1.46e-05 m=0.98645 w_cons=0.432 [600/1524] loss 0.0065 cls 0.0092 cons 0.00302 | 721 img/s
+	cycle 77/100 octmnist head=0 lr=1.46e-05 m=0.98645 w_cons=0.432 [800/1524] loss 0.0062 cls 0.0087 cons 0.00298 | 722 img/s
+	cycle 77/100 octmnist head=0 lr=1.46e-05 m=0.98645 w_cons=0.432 [1000/1524] loss 0.0065 cls 0.0091 cons 0.00300 | 722 img/s
+	cycle 77/100 octmnist head=0 lr=1.46e-05 m=0.98645 w_cons=0.432 [1200/1524] loss 0.0062 cls 0.0086 cons 0.00299 | 723 img/s
+	cycle 77/100 octmnist head=0 lr=1.46e-05 m=0.98645 w_cons=0.432 [1400/1524] loss 0.0061 cls 0.0085 cons 0.00295 | 723 img/s
+	cycle 77/100 octmnist head=0 lr=1.46e-05 m=0.98645 w_cons=0.432 [1524/1524] loss 0.0060 cls 0.0084 cons 0.00294 | 723 img/s
+CYCLE 77 val AUC teacher oct=0.9984 | mean teacher 0.9984 student 0.9976 | best 0.9984 @ 58 | 142s
+	cycle 78/100 octmnist head=0 lr=1.35e-05 m=0.98751 w_cons=0.438 [200/1524] loss 0.0054 cls 0.0072 cons 0.00305 | 711 img/s
+	cycle 78/100 octmnist head=0 lr=1.35e-05 m=0.98751 w_cons=0.438 [400/1524] loss 0.0051 cls 0.0068 cons 0.00294 | 717 img/s
+	cycle 78/100 octmnist head=0 lr=1.35e-05 m=0.98751 w_cons=0.438 [600/1524] loss 0.0052 cls 0.0070 cons 0.00292 | 719 img/s
+	cycle 78/100 octmnist head=0 lr=1.35e-05 m=0.98751 w_cons=0.438 [800/1524] loss 0.0054 cls 0.0073 cons 0.00292 | 721 img/s
+	cycle 78/100 octmnist head=0 lr=1.35e-05 m=0.98751 w_cons=0.438 [1000/1524] loss 0.0056 cls 0.0076 cons 0.00291 | 722 img/s
+	cycle 78/100 octmnist head=0 lr=1.35e-05 m=0.98751 w_cons=0.438 [1200/1524] loss 0.0056 cls 0.0077 cons 0.00293 | 722 img/s
+	cycle 78/100 octmnist head=0 lr=1.35e-05 m=0.98751 w_cons=0.438 [1400/1524] loss 0.0056 cls 0.0076 cons 0.00292 | 723 img/s
+	cycle 78/100 octmnist head=0 lr=1.35e-05 m=0.98751 w_cons=0.438 [1524/1524] loss 0.0057 cls 0.0078 cons 0.00291 | 723 img/s
+CYCLE 78 val AUC teacher oct=0.9984 | mean teacher 0.9984 student 0.9972 | best 0.9984 @ 58 | 142s
+	cycle 79/100 octmnist head=0 lr=1.25e-05 m=0.98853 w_cons=0.443 [200/1524] loss 0.0052 cls 0.0069 cons 0.00310 | 713 img/s
+	cycle 79/100 octmnist head=0 lr=1.25e-05 m=0.98853 w_cons=0.443 [400/1524] loss 0.0058 cls 0.0081 cons 0.00300 | 717 img/s
+	cycle 79/100 octmnist head=0 lr=1.25e-05 m=0.98853 w_cons=0.443 [600/1524] loss 0.0056 cls 0.0077 cons 0.00294 | 719 img/s
+	cycle 79/100 octmnist head=0 lr=1.25e-05 m=0.98853 w_cons=0.443 [800/1524] loss 0.0057 cls 0.0079 cons 0.00293 | 719 img/s
+	cycle 79/100 octmnist head=0 lr=1.25e-05 m=0.98853 w_cons=0.443 [1000/1524] loss 0.0057 cls 0.0078 cons 0.00293 | 720 img/s
+	cycle 79/100 octmnist head=0 lr=1.25e-05 m=0.98853 w_cons=0.443 [1200/1524] loss 0.0057 cls 0.0079 cons 0.00293 | 720 img/s
+	cycle 79/100 octmnist head=0 lr=1.25e-05 m=0.98853 w_cons=0.443 [1400/1524] loss 0.0057 cls 0.0079 cons 0.00293 | 720 img/s
+	cycle 79/100 octmnist head=0 lr=1.25e-05 m=0.98853 w_cons=0.443 [1524/1524] loss 0.0056 cls 0.0078 cons 0.00292 | 720 img/s
+CYCLE 79 val AUC teacher oct=0.9984 | mean teacher 0.9984 student 0.9974 | best 0.9984 @ 58 | 142s
+	cycle 80/100 octmnist head=0 lr=1.14e-05 m=0.98951 w_cons=0.448 [200/1524] loss 0.0052 cls 0.0071 cons 0.00275 | 714 img/s
+	cycle 80/100 octmnist head=0 lr=1.14e-05 m=0.98951 w_cons=0.448 [400/1524] loss 0.0048 cls 0.0065 cons 0.00276 | 718 img/s
+	cycle 80/100 octmnist head=0 lr=1.14e-05 m=0.98951 w_cons=0.448 [600/1524] loss 0.0051 cls 0.0069 cons 0.00274 | 719 img/s
+	cycle 80/100 octmnist head=0 lr=1.14e-05 m=0.98951 w_cons=0.448 [800/1524] loss 0.0053 cls 0.0074 cons 0.00279 | 720 img/s
+	cycle 80/100 octmnist head=0 lr=1.14e-05 m=0.98951 w_cons=0.448 [1000/1524] loss 0.0051 cls 0.0071 cons 0.00278 | 720 img/s
+	cycle 80/100 octmnist head=0 lr=1.14e-05 m=0.98951 w_cons=0.448 [1200/1524] loss 0.0052 cls 0.0072 cons 0.00280 | 721 img/s
+	cycle 80/100 octmnist head=0 lr=1.14e-05 m=0.98951 w_cons=0.448 [1400/1524] loss 0.0053 cls 0.0072 cons 0.00283 | 721 img/s
+	cycle 80/100 octmnist head=0 lr=1.14e-05 m=0.98951 w_cons=0.448 [1524/1524] loss 0.0052 cls 0.0071 cons 0.00282 | 721 img/s
+CYCLE 80 val AUC teacher oct=0.9984 | mean teacher 0.9984 student 0.9975 | best 0.9984 @ 58 | 142s
+	cycle 81/100 octmnist head=0 lr=1.05e-05 m=0.99045 w_cons=0.452 [200/1524] loss 0.0051 cls 0.0069 cons 0.00281 | 713 img/s
+	cycle 81/100 octmnist head=0 lr=1.05e-05 m=0.99045 w_cons=0.452 [400/1524] loss 0.0051 cls 0.0070 cons 0.00285 | 718 img/s
+	cycle 81/100 octmnist head=0 lr=1.05e-05 m=0.99045 w_cons=0.452 [600/1524] loss 0.0051 cls 0.0070 cons 0.00281 | 720 img/s
+	cycle 81/100 octmnist head=0 lr=1.05e-05 m=0.99045 w_cons=0.452 [800/1524] loss 0.0053 cls 0.0074 cons 0.00277 | 721 img/s
+	cycle 81/100 octmnist head=0 lr=1.05e-05 m=0.99045 w_cons=0.452 [1000/1524] loss 0.0050 cls 0.0069 cons 0.00272 | 722 img/s
+	cycle 81/100 octmnist head=0 lr=1.05e-05 m=0.99045 w_cons=0.452 [1200/1524] loss 0.0050 cls 0.0069 cons 0.00269 | 723 img/s
+	cycle 81/100 octmnist head=0 lr=1.05e-05 m=0.99045 w_cons=0.452 [1400/1524] loss 0.0049 cls 0.0068 cons 0.00270 | 723 img/s
+	cycle 81/100 octmnist head=0 lr=1.05e-05 m=0.99045 w_cons=0.452 [1524/1524] loss 0.0050 cls 0.0069 cons 0.00270 | 723 img/s
+CYCLE 81 val AUC teacher oct=0.9984 | mean teacher 0.9984 student 0.9974 | best 0.9984 @ 58 | 142s
+	cycle 82/100 octmnist head=0 lr=9.51e-06 m=0.99135 w_cons=0.457 [200/1524] loss 0.0057 cls 0.0080 cons 0.00290 | 716 img/s
+	cycle 82/100 octmnist head=0 lr=9.51e-06 m=0.99135 w_cons=0.457 [400/1524] loss 0.0052 cls 0.0074 cons 0.00267 | 720 img/s
+	cycle 82/100 octmnist head=0 lr=9.51e-06 m=0.99135 w_cons=0.457 [600/1524] loss 0.0052 cls 0.0072 cons 0.00270 | 722 img/s
+	cycle 82/100 octmnist head=0 lr=9.51e-06 m=0.99135 w_cons=0.457 [800/1524] loss 0.0050 cls 0.0069 cons 0.00270 | 723 img/s
+	cycle 82/100 octmnist head=0 lr=9.51e-06 m=0.99135 w_cons=0.457 [1000/1524] loss 0.0049 cls 0.0068 cons 0.00270 | 724 img/s
+	cycle 82/100 octmnist head=0 lr=9.51e-06 m=0.99135 w_cons=0.457 [1200/1524] loss 0.0050 cls 0.0069 cons 0.00270 | 724 img/s
+	cycle 82/100 octmnist head=0 lr=9.51e-06 m=0.99135 w_cons=0.457 [1400/1524] loss 0.0050 cls 0.0069 cons 0.00273 | 724 img/s
+	cycle 82/100 octmnist head=0 lr=9.51e-06 m=0.99135 w_cons=0.457 [1524/1524] loss 0.0050 cls 0.0069 cons 0.00274 | 724 img/s
+CYCLE 82 val AUC teacher oct=0.9984 | mean teacher 0.9984 student 0.9976 | best 0.9984 @ 58 | 141s
+	cycle 83/100 octmnist head=0 lr=8.62e-06 m=0.99222 w_cons=0.461 [200/1524] loss 0.0048 cls 0.0064 cons 0.00283 | 715 img/s
+	cycle 83/100 octmnist head=0 lr=8.62e-06 m=0.99222 w_cons=0.461 [400/1524] loss 0.0046 cls 0.0062 cons 0.00271 | 720 img/s
+	cycle 83/100 octmnist head=0 lr=8.62e-06 m=0.99222 w_cons=0.461 [600/1524] loss 0.0047 cls 0.0065 cons 0.00271 | 721 img/s
+	cycle 83/100 octmnist head=0 lr=8.62e-06 m=0.99222 w_cons=0.461 [800/1524] loss 0.0047 cls 0.0064 cons 0.00272 | 722 img/s
+	cycle 83/100 octmnist head=0 lr=8.62e-06 m=0.99222 w_cons=0.461 [1000/1524] loss 0.0046 cls 0.0063 cons 0.00275 | 723 img/s
+	cycle 83/100 octmnist head=0 lr=8.62e-06 m=0.99222 w_cons=0.461 [1200/1524] loss 0.0047 cls 0.0063 cons 0.00276 | 723 img/s
+	cycle 83/100 octmnist head=0 lr=8.62e-06 m=0.99222 w_cons=0.461 [1400/1524] loss 0.0048 cls 0.0066 cons 0.00277 | 723 img/s
+	cycle 83/100 octmnist head=0 lr=8.62e-06 m=0.99222 w_cons=0.461 [1524/1524] loss 0.0048 cls 0.0066 cons 0.00278 | 723 img/s
+CYCLE 83 val AUC teacher oct=0.9984 | mean teacher 0.9984 student 0.9975 | best 0.9984 @ 58 | 142s
+	cycle 84/100 octmnist head=0 lr=7.77e-06 m=0.99304 w_cons=0.465 [200/1524] loss 0.0042 cls 0.0056 cons 0.00263 | 711 img/s
+	cycle 84/100 octmnist head=0 lr=7.77e-06 m=0.99304 w_cons=0.465 [400/1524] loss 0.0047 cls 0.0064 cons 0.00271 | 716 img/s
+	cycle 84/100 octmnist head=0 lr=7.77e-06 m=0.99304 w_cons=0.465 [600/1524] loss 0.0048 cls 0.0067 cons 0.00268 | 718 img/s
+	cycle 84/100 octmnist head=0 lr=7.77e-06 m=0.99304 w_cons=0.465 [800/1524] loss 0.0046 cls 0.0063 cons 0.00266 | 719 img/s
+	cycle 84/100 octmnist head=0 lr=7.77e-06 m=0.99304 w_cons=0.465 [1000/1524] loss 0.0045 cls 0.0062 cons 0.00267 | 719 img/s
+	cycle 84/100 octmnist head=0 lr=7.77e-06 m=0.99304 w_cons=0.465 [1200/1524] loss 0.0044 cls 0.0059 cons 0.00264 | 719 img/s
+	cycle 84/100 octmnist head=0 lr=7.77e-06 m=0.99304 w_cons=0.465 [1400/1524] loss 0.0044 cls 0.0059 cons 0.00263 | 719 img/s
+	cycle 84/100 octmnist head=0 lr=7.77e-06 m=0.99304 w_cons=0.465 [1524/1524] loss 0.0046 cls 0.0062 cons 0.00263 | 719 img/s
+CYCLE 84 val AUC teacher oct=0.9984 | mean teacher 0.9984 student 0.9976 | best 0.9984 @ 58 | 142s
+	cycle 85/100 octmnist head=0 lr=6.97e-06 m=0.99382 w_cons=0.469 [200/1524] loss 0.0047 cls 0.0066 cons 0.00254 | 714 img/s
+	cycle 85/100 octmnist head=0 lr=6.97e-06 m=0.99382 w_cons=0.469 [400/1524] loss 0.0044 cls 0.0061 cons 0.00258 | 720 img/s
+	cycle 85/100 octmnist head=0 lr=6.97e-06 m=0.99382 w_cons=0.469 [600/1524] loss 0.0044 cls 0.0060 cons 0.00263 | 722 img/s
+	cycle 85/100 octmnist head=0 lr=6.97e-06 m=0.99382 w_cons=0.469 [800/1524] loss 0.0045 cls 0.0062 cons 0.00263 | 722 img/s
+	cycle 85/100 octmnist head=0 lr=6.97e-06 m=0.99382 w_cons=0.469 [1000/1524] loss 0.0045 cls 0.0062 cons 0.00259 | 723 img/s
+	cycle 85/100 octmnist head=0 lr=6.97e-06 m=0.99382 w_cons=0.469 [1200/1524] loss 0.0046 cls 0.0063 cons 0.00262 | 723 img/s
+	cycle 85/100 octmnist head=0 lr=6.97e-06 m=0.99382 w_cons=0.469 [1400/1524] loss 0.0046 cls 0.0064 cons 0.00261 | 724 img/s
+	cycle 85/100 octmnist head=0 lr=6.97e-06 m=0.99382 w_cons=0.469 [1524/1524] loss 0.0046 cls 0.0064 cons 0.00261 | 724 img/s
+CYCLE 85 val AUC teacher oct=0.9984 | mean teacher 0.9984 student 0.9975 | best 0.9984 @ 58 | 142s
+	cycle 86/100 octmnist head=0 lr=6.21e-06 m=0.99455 w_cons=0.473 [200/1524] loss 0.0061 cls 0.0090 cons 0.00275 | 710 img/s
+	cycle 86/100 octmnist head=0 lr=6.21e-06 m=0.99455 w_cons=0.473 [400/1524] loss 0.0055 cls 0.0080 cons 0.00272 | 716 img/s
+	cycle 86/100 octmnist head=0 lr=6.21e-06 m=0.99455 w_cons=0.473 [600/1524] loss 0.0052 cls 0.0074 cons 0.00269 | 718 img/s
+	cycle 86/100 octmnist head=0 lr=6.21e-06 m=0.99455 w_cons=0.473 [800/1524] loss 0.0051 cls 0.0073 cons 0.00275 | 719 img/s
+	cycle 86/100 octmnist head=0 lr=6.21e-06 m=0.99455 w_cons=0.473 [1000/1524] loss 0.0051 cls 0.0072 cons 0.00274 | 719 img/s
+	cycle 86/100 octmnist head=0 lr=6.21e-06 m=0.99455 w_cons=0.473 [1200/1524] loss 0.0050 cls 0.0070 cons 0.00271 | 720 img/s
+	cycle 86/100 octmnist head=0 lr=6.21e-06 m=0.99455 w_cons=0.473 [1400/1524] loss 0.0049 cls 0.0069 cons 0.00267 | 720 img/s
+	cycle 86/100 octmnist head=0 lr=6.21e-06 m=0.99455 w_cons=0.473 [1524/1524] loss 0.0048 cls 0.0067 cons 0.00264 | 720 img/s
+CYCLE 86 val AUC teacher oct=0.9984 | mean teacher 0.9984 student 0.9976 | best 0.9984 @ 58 | 142s
+	cycle 87/100 octmnist head=0 lr=5.50e-06 m=0.99524 w_cons=0.476 [200/1524] loss 0.0042 cls 0.0057 cons 0.00255 | 716 img/s
+	cycle 87/100 octmnist head=0 lr=5.50e-06 m=0.99524 w_cons=0.476 [400/1524] loss 0.0042 cls 0.0056 cons 0.00260 | 719 img/s
+	cycle 87/100 octmnist head=0 lr=5.50e-06 m=0.99524 w_cons=0.476 [600/1524] loss 0.0041 cls 0.0055 cons 0.00260 | 721 img/s
+	cycle 87/100 octmnist head=0 lr=5.50e-06 m=0.99524 w_cons=0.476 [800/1524] loss 0.0043 cls 0.0058 cons 0.00258 | 721 img/s
+	cycle 87/100 octmnist head=0 lr=5.50e-06 m=0.99524 w_cons=0.476 [1000/1524] loss 0.0043 cls 0.0060 cons 0.00256 | 722 img/s
+	cycle 87/100 octmnist head=0 lr=5.50e-06 m=0.99524 w_cons=0.476 [1200/1524] loss 0.0044 cls 0.0060 cons 0.00256 | 722 img/s
+	cycle 87/100 octmnist head=0 lr=5.50e-06 m=0.99524 w_cons=0.476 [1400/1524] loss 0.0043 cls 0.0059 cons 0.00257 | 722 img/s
+	cycle 87/100 octmnist head=0 lr=5.50e-06 m=0.99524 w_cons=0.476 [1524/1524] loss 0.0043 cls 0.0059 cons 0.00257 | 722 img/s
+CYCLE 87 val AUC teacher oct=0.9984 | mean teacher 0.9984 student 0.9975 | best 0.9984 @ 58 | 142s
+	cycle 88/100 octmnist head=0 lr=4.85e-06 m=0.99589 w_cons=0.479 [200/1524] loss 0.0050 cls 0.0072 cons 0.00257 | 716 img/s
+	cycle 88/100 octmnist head=0 lr=4.85e-06 m=0.99589 w_cons=0.479 [400/1524] loss 0.0045 cls 0.0063 cons 0.00252 | 720 img/s
+	cycle 88/100 octmnist head=0 lr=4.85e-06 m=0.99589 w_cons=0.479 [600/1524] loss 0.0043 cls 0.0059 cons 0.00256 | 721 img/s
+	cycle 88/100 octmnist head=0 lr=4.85e-06 m=0.99589 w_cons=0.479 [800/1524] loss 0.0044 cls 0.0060 cons 0.00253 | 721 img/s
+	cycle 88/100 octmnist head=0 lr=4.85e-06 m=0.99589 w_cons=0.479 [1000/1524] loss 0.0044 cls 0.0062 cons 0.00252 | 722 img/s
+	cycle 88/100 octmnist head=0 lr=4.85e-06 m=0.99589 w_cons=0.479 [1200/1524] loss 0.0045 cls 0.0062 cons 0.00253 | 722 img/s
+	cycle 88/100 octmnist head=0 lr=4.85e-06 m=0.99589 w_cons=0.479 [1400/1524] loss 0.0044 cls 0.0061 cons 0.00253 | 722 img/s
+	cycle 88/100 octmnist head=0 lr=4.85e-06 m=0.99589 w_cons=0.479 [1524/1524] loss 0.0043 cls 0.0060 cons 0.00252 | 722 img/s
+CYCLE 88 val AUC teacher oct=0.9984 | mean teacher 0.9984 student 0.9975 | best 0.9984 @ 58 | 142s
+	cycle 89/100 octmnist head=0 lr=4.24e-06 m=0.99649 w_cons=0.482 [200/1524] loss 0.0043 cls 0.0058 cons 0.00274 | 712 img/s
+	cycle 89/100 octmnist head=0 lr=4.24e-06 m=0.99649 w_cons=0.482 [400/1524] loss 0.0045 cls 0.0062 cons 0.00268 | 717 img/s
+	cycle 89/100 octmnist head=0 lr=4.24e-06 m=0.99649 w_cons=0.482 [600/1524] loss 0.0044 cls 0.0061 cons 0.00260 | 718 img/s
+	cycle 89/100 octmnist head=0 lr=4.24e-06 m=0.99649 w_cons=0.482 [800/1524] loss 0.0043 cls 0.0059 cons 0.00257 | 719 img/s
+	cycle 89/100 octmnist head=0 lr=4.24e-06 m=0.99649 w_cons=0.482 [1000/1524] loss 0.0043 cls 0.0059 cons 0.00256 | 720 img/s
+	cycle 89/100 octmnist head=0 lr=4.24e-06 m=0.99649 w_cons=0.482 [1200/1524] loss 0.0042 cls 0.0057 cons 0.00254 | 720 img/s
+	cycle 89/100 octmnist head=0 lr=4.24e-06 m=0.99649 w_cons=0.482 [1400/1524] loss 0.0041 cls 0.0056 cons 0.00252 | 720 img/s
+	cycle 89/100 octmnist head=0 lr=4.24e-06 m=0.99649 w_cons=0.482 [1524/1524] loss 0.0042 cls 0.0057 cons 0.00251 | 720 img/s
+CYCLE 89 val AUC teacher oct=0.9984 | mean teacher 0.9984 student 0.9976 | best 0.9984 @ 58 | 142s
+	cycle 90/100 octmnist head=0 lr=3.68e-06 m=0.99704 w_cons=0.485 [200/1524] loss 0.0041 cls 0.0057 cons 0.00239 | 715 img/s
+	cycle 90/100 octmnist head=0 lr=3.68e-06 m=0.99704 w_cons=0.485 [400/1524] loss 0.0043 cls 0.0059 cons 0.00247 | 720 img/s
+	cycle 90/100 octmnist head=0 lr=3.68e-06 m=0.99704 w_cons=0.485 [600/1524] loss 0.0043 cls 0.0060 cons 0.00242 | 721 img/s
+	cycle 90/100 octmnist head=0 lr=3.68e-06 m=0.99704 w_cons=0.485 [800/1524] loss 0.0041 cls 0.0056 cons 0.00244 | 722 img/s
+	cycle 90/100 octmnist head=0 lr=3.68e-06 m=0.99704 w_cons=0.485 [1000/1524] loss 0.0041 cls 0.0057 cons 0.00245 | 722 img/s
+	cycle 90/100 octmnist head=0 lr=3.68e-06 m=0.99704 w_cons=0.485 [1200/1524] loss 0.0043 cls 0.0060 cons 0.00247 | 722 img/s
+	cycle 90/100 octmnist head=0 lr=3.68e-06 m=0.99704 w_cons=0.485 [1400/1524] loss 0.0042 cls 0.0058 cons 0.00249 | 723 img/s
+	cycle 90/100 octmnist head=0 lr=3.68e-06 m=0.99704 w_cons=0.485 [1524/1524] loss 0.0042 cls 0.0059 cons 0.00250 | 723 img/s
+CYCLE 90 val AUC teacher oct=0.9984 | mean teacher 0.9984 student 0.9977 | best 0.9984 @ 58 | 142s
+	cycle 91/100 octmnist head=0 lr=3.18e-06 m=0.99755 w_cons=0.488 [200/1524] loss 0.0041 cls 0.0057 cons 0.00242 | 713 img/s
+	cycle 91/100 octmnist head=0 lr=3.18e-06 m=0.99755 w_cons=0.488 [400/1524] loss 0.0040 cls 0.0055 cons 0.00248 | 718 img/s
+	cycle 91/100 octmnist head=0 lr=3.18e-06 m=0.99755 w_cons=0.488 [600/1524] loss 0.0042 cls 0.0059 cons 0.00248 | 719 img/s
+	cycle 91/100 octmnist head=0 lr=3.18e-06 m=0.99755 w_cons=0.488 [800/1524] loss 0.0043 cls 0.0060 cons 0.00247 | 720 img/s
+	cycle 91/100 octmnist head=0 lr=3.18e-06 m=0.99755 w_cons=0.488 [1000/1524] loss 0.0044 cls 0.0062 cons 0.00248 | 721 img/s
+	cycle 91/100 octmnist head=0 lr=3.18e-06 m=0.99755 w_cons=0.488 [1200/1524] loss 0.0043 cls 0.0060 cons 0.00247 | 721 img/s
+	cycle 91/100 octmnist head=0 lr=3.18e-06 m=0.99755 w_cons=0.488 [1400/1524] loss 0.0042 cls 0.0059 cons 0.00244 | 720 img/s
+	cycle 91/100 octmnist head=0 lr=3.18e-06 m=0.99755 w_cons=0.488 [1524/1524] loss 0.0042 cls 0.0059 cons 0.00244 | 720 img/s
+CYCLE 91 val AUC teacher oct=0.9984 | mean teacher 0.9984 student 0.9977 | best 0.9984 @ 58 | 142s
+	cycle 92/100 octmnist head=0 lr=2.72e-06 m=0.99801 w_cons=0.490 [200/1524] loss 0.0041 cls 0.0058 cons 0.00238 | 711 img/s
+	cycle 92/100 octmnist head=0 lr=2.72e-06 m=0.99801 w_cons=0.490 [400/1524] loss 0.0040 cls 0.0055 cons 0.00238 | 716 img/s
+	cycle 92/100 octmnist head=0 lr=2.72e-06 m=0.99801 w_cons=0.490 [600/1524] loss 0.0039 cls 0.0053 cons 0.00239 | 717 img/s
+	cycle 92/100 octmnist head=0 lr=2.72e-06 m=0.99801 w_cons=0.490 [800/1524] loss 0.0039 cls 0.0052 cons 0.00241 | 718 img/s
+	cycle 92/100 octmnist head=0 lr=2.72e-06 m=0.99801 w_cons=0.490 [1000/1524] loss 0.0039 cls 0.0053 cons 0.00241 | 718 img/s
+	cycle 92/100 octmnist head=0 lr=2.72e-06 m=0.99801 w_cons=0.490 [1200/1524] loss 0.0038 cls 0.0051 cons 0.00240 | 718 img/s
+	cycle 92/100 octmnist head=0 lr=2.72e-06 m=0.99801 w_cons=0.490 [1400/1524] loss 0.0039 cls 0.0053 cons 0.00242 | 719 img/s
+	cycle 92/100 octmnist head=0 lr=2.72e-06 m=0.99801 w_cons=0.490 [1524/1524] loss 0.0039 cls 0.0053 cons 0.00242 | 719 img/s
+CYCLE 92 val AUC teacher oct=0.9984 | mean teacher 0.9984 student 0.9978 | best 0.9984 @ 58 | 143s
+	cycle 93/100 octmnist head=0 lr=2.32e-06 m=0.99843 w_cons=0.492 [200/1524] loss 0.0041 cls 0.0057 cons 0.00241 | 712 img/s
+	cycle 93/100 octmnist head=0 lr=2.32e-06 m=0.99843 w_cons=0.492 [400/1524] loss 0.0038 cls 0.0052 cons 0.00233 | 717 img/s
+	cycle 93/100 octmnist head=0 lr=2.32e-06 m=0.99843 w_cons=0.492 [600/1524] loss 0.0038 cls 0.0051 cons 0.00238 | 718 img/s
+	cycle 93/100 octmnist head=0 lr=2.32e-06 m=0.99843 w_cons=0.492 [800/1524] loss 0.0038 cls 0.0052 cons 0.00241 | 719 img/s
+	cycle 93/100 octmnist head=0 lr=2.32e-06 m=0.99843 w_cons=0.492 [1000/1524] loss 0.0039 cls 0.0053 cons 0.00242 | 719 img/s
+	cycle 93/100 octmnist head=0 lr=2.32e-06 m=0.99843 w_cons=0.492 [1200/1524] loss 0.0040 cls 0.0055 cons 0.00242 | 720 img/s
+	cycle 93/100 octmnist head=0 lr=2.32e-06 m=0.99843 w_cons=0.492 [1400/1524] loss 0.0039 cls 0.0054 cons 0.00242 | 720 img/s
+	cycle 93/100 octmnist head=0 lr=2.32e-06 m=0.99843 w_cons=0.492 [1524/1524] loss 0.0040 cls 0.0055 cons 0.00242 | 720 img/s
+CYCLE 93 val AUC teacher oct=0.9984 | mean teacher 0.9984 student 0.9977 | best 0.9984 @ 58 | 142s
+	cycle 94/100 octmnist head=0 lr=1.97e-06 m=0.99880 w_cons=0.494 [200/1524] loss 0.0037 cls 0.0049 cons 0.00251 | 703 img/s
+	cycle 94/100 octmnist head=0 lr=1.97e-06 m=0.99880 w_cons=0.494 [400/1524] loss 0.0037 cls 0.0048 cons 0.00248 | 709 img/s
+	cycle 94/100 octmnist head=0 lr=1.97e-06 m=0.99880 w_cons=0.494 [600/1524] loss 0.0039 cls 0.0053 cons 0.00251 | 712 img/s
+	cycle 94/100 octmnist head=0 lr=1.97e-06 m=0.99880 w_cons=0.494 [800/1524] loss 0.0042 cls 0.0058 cons 0.00252 | 712 img/s
+	cycle 94/100 octmnist head=0 lr=1.97e-06 m=0.99880 w_cons=0.494 [1000/1524] loss 0.0042 cls 0.0059 cons 0.00251 | 713 img/s
+	cycle 94/100 octmnist head=0 lr=1.97e-06 m=0.99880 w_cons=0.494 [1200/1524] loss 0.0041 cls 0.0057 cons 0.00250 | 714 img/s
+	cycle 94/100 octmnist head=0 lr=1.97e-06 m=0.99880 w_cons=0.494 [1400/1524] loss 0.0041 cls 0.0057 cons 0.00247 | 714 img/s
+	cycle 94/100 octmnist head=0 lr=1.97e-06 m=0.99880 w_cons=0.494 [1524/1524] loss 0.0041 cls 0.0056 cons 0.00246 | 715 img/s
+CYCLE 94 val AUC teacher oct=0.9984 | mean teacher 0.9984 student 0.9978 | best 0.9984 @ 58 | 143s
+	cycle 95/100 octmnist head=0 lr=1.68e-06 m=0.99911 w_cons=0.496 [200/1524] loss 0.0038 cls 0.0051 cons 0.00245 | 712 img/s
+	cycle 95/100 octmnist head=0 lr=1.68e-06 m=0.99911 w_cons=0.496 [400/1524] loss 0.0037 cls 0.0049 cons 0.00238 | 715 img/s
+	cycle 95/100 octmnist head=0 lr=1.68e-06 m=0.99911 w_cons=0.496 [600/1524] loss 0.0037 cls 0.0049 cons 0.00242 | 715 img/s
+	cycle 95/100 octmnist head=0 lr=1.68e-06 m=0.99911 w_cons=0.496 [800/1524] loss 0.0036 cls 0.0048 cons 0.00239 | 716 img/s
+	cycle 95/100 octmnist head=0 lr=1.68e-06 m=0.99911 w_cons=0.496 [1000/1524] loss 0.0038 cls 0.0052 cons 0.00238 | 716 img/s
+	cycle 95/100 octmnist head=0 lr=1.68e-06 m=0.99911 w_cons=0.496 [1200/1524] loss 0.0038 cls 0.0053 cons 0.00241 | 716 img/s
+	cycle 95/100 octmnist head=0 lr=1.68e-06 m=0.99911 w_cons=0.496 [1400/1524] loss 0.0039 cls 0.0053 cons 0.00241 | 715 img/s
+	cycle 95/100 octmnist head=0 lr=1.68e-06 m=0.99911 w_cons=0.496 [1524/1524] loss 0.0038 cls 0.0052 cons 0.00242 | 715 img/s
+CYCLE 95 val AUC teacher oct=0.9984 | mean teacher 0.9984 student 0.9977 | best 0.9984 @ 58 | 143s
+	cycle 96/100 octmnist head=0 lr=1.43e-06 m=0.99938 w_cons=0.497 [200/1524] loss 0.0045 cls 0.0065 cons 0.00247 | 707 img/s
+	cycle 96/100 octmnist head=0 lr=1.43e-06 m=0.99938 w_cons=0.497 [400/1524] loss 0.0041 cls 0.0058 cons 0.00242 | 711 img/s
+	cycle 96/100 octmnist head=0 lr=1.43e-06 m=0.99938 w_cons=0.497 [600/1524] loss 0.0042 cls 0.0059 cons 0.00244 | 712 img/s
+	cycle 96/100 octmnist head=0 lr=1.43e-06 m=0.99938 w_cons=0.497 [800/1524] loss 0.0040 cls 0.0055 cons 0.00241 | 713 img/s
+	cycle 96/100 octmnist head=0 lr=1.43e-06 m=0.99938 w_cons=0.497 [1000/1524] loss 0.0039 cls 0.0054 cons 0.00240 | 714 img/s
+	cycle 96/100 octmnist head=0 lr=1.43e-06 m=0.99938 w_cons=0.497 [1200/1524] loss 0.0039 cls 0.0055 cons 0.00238 | 715 img/s
+	cycle 96/100 octmnist head=0 lr=1.43e-06 m=0.99938 w_cons=0.497 [1400/1524] loss 0.0038 cls 0.0052 cons 0.00236 | 715 img/s
+	cycle 96/100 octmnist head=0 lr=1.43e-06 m=0.99938 w_cons=0.497 [1524/1524] loss 0.0037 cls 0.0051 cons 0.00238 | 715 img/s
+CYCLE 96 val AUC teacher oct=0.9984 | mean teacher 0.9984 student 0.9977 | best 0.9984 @ 58 | 143s
+	cycle 97/100 octmnist head=0 lr=1.24e-06 m=0.99961 w_cons=0.498 [200/1524] loss 0.0045 cls 0.0065 cons 0.00238 | 710 img/s
+	cycle 97/100 octmnist head=0 lr=1.24e-06 m=0.99961 w_cons=0.498 [400/1524] loss 0.0039 cls 0.0055 cons 0.00231 | 715 img/s
+	cycle 97/100 octmnist head=0 lr=1.24e-06 m=0.99961 w_cons=0.498 [600/1524] loss 0.0039 cls 0.0054 cons 0.00232 | 717 img/s
+	cycle 97/100 octmnist head=0 lr=1.24e-06 m=0.99961 w_cons=0.498 [800/1524] loss 0.0038 cls 0.0052 cons 0.00234 | 718 img/s
+	cycle 97/100 octmnist head=0 lr=1.24e-06 m=0.99961 w_cons=0.498 [1000/1524] loss 0.0038 cls 0.0053 cons 0.00235 | 719 img/s
+	cycle 97/100 octmnist head=0 lr=1.24e-06 m=0.99961 w_cons=0.498 [1200/1524] loss 0.0038 cls 0.0053 cons 0.00236 | 719 img/s
+	cycle 97/100 octmnist head=0 lr=1.24e-06 m=0.99961 w_cons=0.498 [1400/1524] loss 0.0038 cls 0.0053 cons 0.00236 | 719 img/s
+	cycle 97/100 octmnist head=0 lr=1.24e-06 m=0.99961 w_cons=0.498 [1524/1524] loss 0.0038 cls 0.0053 cons 0.00237 | 719 img/s
+CYCLE 97 val AUC teacher oct=0.9984 | mean teacher 0.9984 student 0.9977 | best 0.9984 @ 58 | 142s
+	cycle 98/100 octmnist head=0 lr=1.11e-06 m=0.99978 w_cons=0.499 [200/1524] loss 0.0041 cls 0.0058 cons 0.00234 | 706 img/s
+	cycle 98/100 octmnist head=0 lr=1.11e-06 m=0.99978 w_cons=0.499 [400/1524] loss 0.0040 cls 0.0056 cons 0.00246 | 714 img/s
+	cycle 98/100 octmnist head=0 lr=1.11e-06 m=0.99978 w_cons=0.499 [600/1524] loss 0.0039 cls 0.0054 cons 0.00246 | 716 img/s
+	cycle 98/100 octmnist head=0 lr=1.11e-06 m=0.99978 w_cons=0.499 [800/1524] loss 0.0040 cls 0.0055 cons 0.00245 | 717 img/s
+	cycle 98/100 octmnist head=0 lr=1.11e-06 m=0.99978 w_cons=0.499 [1000/1524] loss 0.0040 cls 0.0055 cons 0.00243 | 718 img/s
+	cycle 98/100 octmnist head=0 lr=1.11e-06 m=0.99978 w_cons=0.499 [1200/1524] loss 0.0039 cls 0.0053 cons 0.00243 | 719 img/s
+	cycle 98/100 octmnist head=0 lr=1.11e-06 m=0.99978 w_cons=0.499 [1400/1524] loss 0.0038 cls 0.0052 cons 0.00243 | 719 img/s
+	cycle 98/100 octmnist head=0 lr=1.11e-06 m=0.99978 w_cons=0.499 [1524/1524] loss 0.0039 cls 0.0053 cons 0.00243 | 720 img/s
+CYCLE 98 val AUC teacher oct=0.9984 | mean teacher 0.9984 student 0.9977 | best 0.9984 @ 58 | 142s
+	cycle 99/100 octmnist head=0 lr=1.03e-06 m=0.99990 w_cons=0.500 [200/1524] loss 0.0040 cls 0.0056 cons 0.00238 | 703 img/s
+	cycle 99/100 octmnist head=0 lr=1.03e-06 m=0.99990 w_cons=0.500 [400/1524] loss 0.0039 cls 0.0053 cons 0.00244 | 709 img/s
+	cycle 99/100 octmnist head=0 lr=1.03e-06 m=0.99990 w_cons=0.500 [600/1524] loss 0.0040 cls 0.0056 cons 0.00239 | 712 img/s
+	cycle 99/100 octmnist head=0 lr=1.03e-06 m=0.99990 w_cons=0.500 [800/1524] loss 0.0038 cls 0.0051 cons 0.00240 | 713 img/s
+	cycle 99/100 octmnist head=0 lr=1.03e-06 m=0.99990 w_cons=0.500 [1000/1524] loss 0.0038 cls 0.0052 cons 0.00243 | 714 img/s
+	cycle 99/100 octmnist head=0 lr=1.03e-06 m=0.99990 w_cons=0.500 [1200/1524] loss 0.0038 cls 0.0052 cons 0.00245 | 715 img/s
+	cycle 99/100 octmnist head=0 lr=1.03e-06 m=0.99990 w_cons=0.500 [1400/1524] loss 0.0039 cls 0.0053 cons 0.00244 | 715 img/s
+	cycle 99/100 octmnist head=0 lr=1.03e-06 m=0.99990 w_cons=0.500 [1524/1524] loss 0.0038 cls 0.0053 cons 0.00242 | 715 img/s
+CYCLE 99 val AUC teacher oct=0.9984 | mean teacher 0.9984 student 0.9977 | best 0.9984 @ 58 | 143s
+	cycle 100/100 octmnist head=0 lr=1.00e-06 m=0.99998 w_cons=0.500 [200/1524] loss 0.0042 cls 0.0061 cons 0.00243 | 712 img/s
+	cycle 100/100 octmnist head=0 lr=1.00e-06 m=0.99998 w_cons=0.500 [400/1524] loss 0.0041 cls 0.0058 cons 0.00242 | 717 img/s
+	cycle 100/100 octmnist head=0 lr=1.00e-06 m=0.99998 w_cons=0.500 [600/1524] loss 0.0041 cls 0.0057 cons 0.00240 | 718 img/s
+	cycle 100/100 octmnist head=0 lr=1.00e-06 m=0.99998 w_cons=0.500 [800/1524] loss 0.0039 cls 0.0053 cons 0.00239 | 717 img/s
+	cycle 100/100 octmnist head=0 lr=1.00e-06 m=0.99998 w_cons=0.500 [1000/1524] loss 0.0039 cls 0.0054 cons 0.00242 | 718 img/s
+	cycle 100/100 octmnist head=0 lr=1.00e-06 m=0.99998 w_cons=0.500 [1200/1524] loss 0.0038 cls 0.0052 cons 0.00239 | 719 img/s
+	cycle 100/100 octmnist head=0 lr=1.00e-06 m=0.99998 w_cons=0.500 [1400/1524] loss 0.0038 cls 0.0052 cons 0.00240 | 719 img/s
+	cycle 100/100 octmnist head=0 lr=1.00e-06 m=0.99998 w_cons=0.500 [1524/1524] loss 0.0039 cls 0.0055 cons 0.00241 | 719 img/s
+CYCLE 100 val AUC teacher oct=0.9984 | mean teacher 0.9984 student 0.9978 | best 0.9984 @ 58 | 143s
+
+TEST (%)  AUC / ACC, delta vs single-dataset ViT-B/16 (10-seed mean)
+dataset                         teacher_best(c58)               teacher_last(c100)               student_last(c100)          single
+octmnist           99.74 ( +0.74)   94.60 ( +6.47)   99.65 ( +0.65)   94.20 ( +6.07)   99.41 ( +0.41)   93.70 ( +5.57)   99.00   88.13
+CYCLIC DONE in 14477s this job; results in /scratch/nugra/medmnistplus_runs/cyclic/ablation2d_octmnist_seed115149041

@@ -1,0 +1,109 @@
+RUN dataset=chestmnist seed=252139603 node=sg016 gpu=NVIDIA A100-SXM4-80GB
+weights tag: augreg2_in21k_ft_in1k
+	Run Details:
+		Dataset: chestmnist
+		Image size: 224
+		Training procedure: endToEnd
+		Architecture: vit_base_patch16_224
+		Seed: 252139603
+	Seed:
+	Start training ...
+	Create the model ...
+	Initialize the model for the given training procedure ...
+	Create the optimizer and the learning rate scheduler ...
+	Define the loss function ...
+	Initialize helper variables ...
+	Run the training for 100 epochs ...
+		Epoch 0 of 100:
+			 Train:
+			 Evaluate:
+			Train Loss: 0.16551209408744333
+			Val Loss: 0.15649126673286612
+			ACC: 0.9494416360001529
+			AUC: 0.7881302265316787
+			Current best Val Loss: 0.15649126673286612
+			Current best Epoch: 0
+			Elapsed time for epoch: 00:08:58.09
+		Epoch 1 of 100:
+			 Train:
+			 Evaluate:
+			Train Loss: 0.153554328107795
+			Val Loss: 0.15359499203887853
+			ACC: 0.9497981740160188
+			AUC: 0.8020143370993008
+			Current best Val Loss: 0.15359499203887853
+			Current best Epoch: 1
+			Elapsed time for epoch: 00:08:58.69
+		Epoch 2 of 100:
+			 Train:
+			 Evaluate:
+			Train Loss: 0.14763256761730445
+			Val Loss: 0.15255094895308668
+			ACC: 0.9496581055097856
+			AUC: 0.804199136312593
+			Current best Val Loss: 0.15255094895308668
+			Current best Epoch: 2
+			Elapsed time for epoch: 00:09:00.76
+		Epoch 3 of 100:
+			 Train:
+			 Evaluate:
+			Train Loss: 0.1410767271653267
+			Val Loss: 0.15387446196241814
+			ACC: 0.9485057237085047
+			AUC: 0.8021557549570454
+			Current best Val Loss: 0.15255094895308668
+			Current best Epoch: 2
+			Elapsed time for epoch: 00:08:58.37
+		Epoch 4 of 100:
+			 Train:
+			 Evaluate:
+			Train Loss: 0.13262945334650972
+			Val Loss: 0.15724324299530548
+			ACC: 0.9487603937198376
+			AUC: 0.7944853324391008
+			Current best Val Loss: 0.15255094895308668
+			Current best Epoch: 2
+			Elapsed time for epoch: 00:08:58.38
+		Epoch 5 of 100:
+			 Train:
+			 Evaluate:
+			Train Loss: 0.12056424441430855
+			Val Loss: 0.16439407420429317
+			ACC: 0.9477926476767727
+			AUC: 0.7832086400062794
+			Current best Val Loss: 0.15255094895308668
+			Current best Epoch: 2
+			Elapsed time for epoch: 00:08:58.10
+		Epoch 6 of 100:
+			 Train:
+			 Evaluate:
+			Train Loss: 0.10339815380277921
+			Val Loss: 0.1816625835543329
+			ACC: 0.9426037461958668
+			AUC: 0.7753970938356197
+			Current best Val Loss: 0.15255094895308668
+			Current best Epoch: 2
+			Elapsed time for epoch: 00:08:59.85
+		Epoch 7 of 100:
+			 Train:
+			 Evaluate:
+			Train Loss: 0.08278219768596842
+			Val Loss: 0.20904810184782202
+			ACC: 0.9369118714425783
+			AUC: 0.7600278561493135
+			Current best Val Loss: 0.15255094895308668
+			Current best Epoch: 2
+	Early stopping!
+	Save the trained model ...
+	Finished training.
+	Elapsed time for training: 01:11:49.64
+	Load the trained model ...
+/scratch/nugra/rethinking-model-prototyping-MedMNISTPlus/evaluate.py:64: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  checkpoint = torch.load(checkpoint_file, map_location='cpu')
+	Run the evaluation ...
+			ACC: 0.9479720564729257
+			AUC: 0.8016434962700292
+	Finished evaluation.
+	Elapsed time for evaluation: 00:00:49.02
+	Finished current run.
+	Elapsed time: 01:13:14.33
